@@ -61,7 +61,8 @@
         },
         "he": {
           "text": "על",
-          "roman": "al"
+          "roman": "al",
+          "speech": "עַל"
         }
       }
     },
@@ -88,7 +89,8 @@
         },
         "he": {
           "text": "מעל",
-          "roman": "me’al"
+          "roman": "me’al",
+          "speech": "מֵעַל"
         }
       }
     },
@@ -115,7 +117,8 @@
         },
         "he": {
           "text": "שוחק",
-          "roman": "shokheq"
+          "roman": "shokheq",
+          "speech": "שׁוֹחֵק"
         }
       }
     },
@@ -142,7 +145,8 @@
         },
         "he": {
           "text": "לספוג; להפחית את ההשפעה של",
-          "roman": "lisfog; lehafḥit et hahashpa’ah shel"
+          "roman": "lisfog; lehafḥit et hahashpa’ah shel",
+          "speech": "לִסְפּוֹג; לְהַפְחִית אֶת הַהַשְׁפָּעָה שֶׁל"
         }
       }
     },
@@ -169,7 +173,8 @@
         },
         "he": {
           "text": "לקבוע שמשהו משביע רצון",
-          "roman": "likvoa shemashehu masbi’a ratzon"
+          "roman": "likvoa shemashehu masbi’a ratzon",
+          "speech": "לִקְבּוֹעַ שֶׁמַּשֶּׁהוּ מַשְׂבִּיעַ רָצוֹן"
         }
       }
     },
@@ -196,7 +201,8 @@
         },
         "he": {
           "text": "היכולת להיכנס או להתקרב",
-          "roman": "hayekholet lehikanes o lehitqarev"
+          "roman": "hayekholet lehikanes o lehitqarev",
+          "speech": "הַיְכוֹלֶת לְהִכָּנֵס אוֹ לְהִתְקָרֵב"
         }
       }
     },
@@ -223,7 +229,8 @@
         },
         "he": {
           "text": "אירוע שגורם לפציעה או לנזק",
-          "roman": "iru’a shegorem liftsi’ah o lenzeq"
+          "roman": "iru’a shegorem liftsi’ah o lenzeq",
+          "speech": "אֵרוּעַ שֶׁגּוֹרֵם לִפְצִיעָה אוֹ לְנֵזֶק"
         }
       }
     },
@@ -250,7 +257,8 @@
         },
         "he": {
           "text": "מדויק",
-          "roman": "meduyaq"
+          "roman": "meduyaq",
+          "speech": "מְדוּיָּק"
         }
       }
     },
@@ -277,7 +285,8 @@
         },
         "he": {
           "text": "מצד אחד לצד השני",
-          "roman": "mitsad eḥad letsad hasheni"
+          "roman": "mitsad eḥad letsad hasheni",
+          "speech": "מִצַּד אֶחָד לְצַד הַשֵּׁנִי"
         }
       }
     },
@@ -304,7 +313,8 @@
         },
         "he": {
           "text": "להכין מערכת, פעולה או תכונה להפעלה",
-          "roman": "lehakhin ma’arekhet, pe’ulah o tkhu nah leha’afalah"
+          "roman": "lehakhin ma’arekhet, pe’ulah o tkhu nah leha’afalah",
+          "speech": "לְהָכִין מַעֲרֶכֶת, פְּעֻלָּה אוֹ תְּכוּנָה לְהַפְעָלָה"
         }
       }
     },
@@ -331,7 +341,8 @@
         },
         "he": {
           "text": "מערכת, פעולה או תכונה במצב פעולה",
-          "roman": "ma’arekhet, pe’ulah o tkhu nah bematsav pe’ulah"
+          "roman": "ma’arekhet, pe’ulah o tkhu nah bematsav pe’ulah",
+          "speech": "מַעֲרֶכֶת, פְּעֻלָּה אוֹ תְּכוּנָה בְּמַצַּב פְּעִילָה"
         }
       }
     },
@@ -358,7 +369,8 @@
         },
         "he": {
           "text": "לשנות או להתאים לפי הצורך",
-          "roman": "leshanot o lehat’im lefi hatsorekh"
+          "roman": "leshanot o lehat’im lefi hatsorekh",
+          "speech": "לְשַׁנּוֹת אוֹ לְהַתְאִים לְפִי הַצֹּרֶךְ"
         }
       }
     },
@@ -385,7 +397,8 @@
         },
         "he": {
           "text": "להגדיל את המספר, הממד או הכמות",
-          "roman": "lehagdil et hamispar, hamamad o hakamut"
+          "roman": "lehagdil et hamispar, hamamad o hakamut",
+          "speech": "לְהַגְדִּיל אֶת הַמִּסְפָּר, הַמֵּמַד אוֹ הַכַּמּוּת"
         }
       }
     },
@@ -412,7 +425,8 @@
         },
         "he": {
           "text": "צמוד לעצם, בלי עצם אחר מאותו סוג ביניהם",
-          "roman": "tsamud laatsem, bli etsem aḥer me’oto sug beneihem"
+          "roman": "tsamud laatsem, bli etsem aḥer me’oto sug beneihem",
+          "speech": "צָמוּד לְעֶצֶם, בְּלִי עֶצֶם אַחֵר מֵאוֹתוֹ סוּג בֵּינֵיהֶם"
         }
       }
     }
