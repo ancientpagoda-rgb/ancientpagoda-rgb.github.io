@@ -54,8 +54,9 @@ const items=LANGS.map(lang=>{const t=entry.translations[lang.code];return{lang,t
 let etymology="Etymology is separate from the controlled STE definition. Open Wiktionary for historical details.";const url="https://en.wiktionary.org/wiki/"+encodeURIComponent(entry.word);
 try{etymology=etymologyFrom(await wiki(entry.word))}catch{}
 render({word:entry.word,pos:entry.pos,definition:entry.definition,items,etymology,url});
-}catch(e){$("#error").textContent=e.message||"Something went wrong.";}
-finally{busy(false);$("#error").hidden=false;$("#empty-state").hidden=true;}
+$("#error").hidden=true;
+}catch(e){$("#error").textContent=e.message||"Something went wrong.";$("#error").hidden=false;}
+finally{busy(false);$("#empty-state").hidden=true;}
 }
 function renderSaved(){
 $("#saved-count").textContent=saved.length+(saved.length===1?" WORD":" WORDS");
