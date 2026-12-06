@@ -1,0 +1,150 @@
+{
+  "standard": "ASD-STE100 Simplified Technical English",
+  "issue": 9,
+  "date": "2025-01-15",
+  "scope": "Initial curated batch; the complete 875-word corpus is not yet present.",
+  "languages": [
+    "zh-CN",
+    "hi",
+    "es",
+    "ar",
+    "he"
+  ],
+  "entries": [
+    {
+      "word": "A",
+      "pos": "art",
+      "definition": "Function word: indefinite article",
+      "translations": {
+        "zh-CN": {
+          "text": "不定冠词",
+          "roman": "bùdìng guàncí"
+        },
+        "hi": {
+          "text": "अनिश्चित उपपद",
+          "roman": "aniścit upapad"
+        },
+        "es": {
+          "text": "artículo indefinido",
+          "roman": "un / una"
+        },
+        "ar": {
+          "text": "أداة نكرة",
+          "roman": "adāt nakira"
+        },
+        "he": {
+          "text": "אין מילת יידוע בלתי־מוגדר",
+          "roman": "—"
+        }
+      }
+    },
+    {
+      "word": "ABOUT",
+      "pos": "prep",
+      "definition": "Concerned with",
+      "translations": {
+        "zh-CN": {
+          "text": "关于",
+          "roman": "guānyú"
+        },
+        "hi": {
+          "text": "के बारे में",
+          "roman": "ke bāre meṃ"
+        },
+        "es": {
+          "text": "sobre / acerca de",
+          "roman": "sobre / acerca de"
+        },
+        "ar": {
+          "text": "بشأن",
+          "roman": "bi-sha’n"
+        },
+        "he": {
+          "text": "על",
+          "roman": "al"
+        }
+      }
+    },
+    {
+      "word": "ABOVE",
+      "pos": "prep",
+      "definition": "In (or to) a position farther up than something",
+      "translations": {
+        "zh-CN": {
+          "text": "在……上方",
+          "roman": "zài … shàngfāng"
+        },
+        "hi": {
+          "text": "के ऊपर",
+          "roman": "ke ūpar"
+        },
+        "es": {
+          "text": "por encima de",
+          "roman": "por encima de"
+        },
+        "ar": {
+          "text": "فوق",
+          "roman": "fawq"
+        },
+        "he": {
+          "text": "מעל",
+          "roman": "me’al"
+        }
+      }
+    },
+    {
+      "word": "ABRASIVE",
+      "pos": "adj",
+      "definition": "That can remove material by friction",
+      "translations": {
+        "zh-CN": {
+          "text": "磨蚀性的",
+          "roman": "móshíxìng de"
+        },
+        "hi": {
+          "text": "घर्षण से पदार्थ हटाने वाला",
+          "roman": "gharṣaṇ se padārth haṭāne vālā"
+        },
+        "es": {
+          "text": "abrasivo",
+          "roman": "abrasivo"
+        },
+        "ar": {
+          "text": "كاشط",
+          "roman": "kāshiṭ"
+        },
+        "he": {
+          "text": "שוחק",
+          "roman": "shokheq"
+        }
+      }
+    },
+    {
+      "word": "ABSORB",
+      "pos": "v",
+      "definition": "1. To take up or into. 2. To decrease the effect of.",
+      "translations": {
+        "zh-CN": {
+          "text": "吸收；减弱……的影响",
+          "roman": "xīshōu; jiǎnruò … de yǐngxiǎng"
+        },
+        "hi": {
+          "text": "अवशोषित करना; प्रभाव कम करना",
+          "roman": "avaśoṣit karnā; prabhāv kam karnā"
+        },
+        "es": {
+          "text": "absorber; reducir el efecto de",
+          "roman": "absorber; reducir el efecto de"
+        },
+        "ar": {
+          "text": "يمتصّ؛ يقلّل تأثير",
+          "roman": "yamtass; yuqallilu ta’thīr"
+        },
+        "he": {
+          "text": "לספוג; להפחית את ההשפעה של",
+          "roman": "lisfog; lehafḥit et hahashpa’ah shel"
+        }
+      }
+    }
+  ]
+}
