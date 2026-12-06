@@ -21,12 +21,15 @@ return{translation:choices[0]||d.responseData.translatedText,alternatives:choice
 }
 async function wiki(term){const u="https://en.wiktionary.org/api/rest_v1/page/html/"+encodeURIComponent(term);const r=await fetch(u);if(!r.ok)throw Error("Wiktionary unavailable");return new DOMParser().parseFromString(await r.text(),"text/html")}
 function textOf(el){const c=el.cloneNode(true);c.querySelectorAll("sup,.reference,.mw-editsection,style,script").forEach(x=>x.remove());return c.textContent.replace(/\s+/g," ").trim()}
-function ipaFor(doc,language){
-const h=[...doc.querySelectorAll("h2")].find(x=>textOf(x).toLowerCase().includes(language.toLowerCase()));let scope=doc;
-if(h){const box=document.createElement("div");let n=h.nextElementSibling;while(n&&n.tagName!=="H2"){box.append(n.cloneNode(true));n=n.nextElementSibling}scope=box}
-return uniq([...scope.querySelectorAll(".IPA")].map(textOf)).slice(0,2).join(" · ");
+function languageScope(doc,language){
+const h=[...doc.querySelectorAll("h2")].find(x=>textOf(x).toLowerCase().includes(language.toLowerCase()));if(!h)return doc;
+const box=document.createElement("div");let n=h.nextElementSibling;while(n&&n.tagName!=="H2"){box.append(n.cloneNode(true));n=n.nextElementSibling}return box;
 }
-async function getIpa(term,lang){try{const d=await wiki(term);const name=({ "zh-CN":"Chinese",hi:"Hindi",es:"Spanish",ar:"Arabic",he:"Hebrew"})[lang.code];return ipaFor(d,name)}catch{return""}}
+function ipaFor(doc,language){return uniq([...languageScope(doc,language).querySelectorAll(".IPA")].map(textOf)).slice(0,2).join(" · ")}
+function romanFor(doc,language){return uniq([...languageScope(doc,language).querySelectorAll(".tr,.transliteration")].map(textOf)).slice(0,1).join("")}
+async function getPronunciation(term,lang){
+try{const d=await wiki(term);const name=({"zh-CN":"Chinese",hi:"Hindi",es:"Spanish",ar:"Arabic",he:"Hebrew"})[lang.code];return{ipa:ipaFor(d,name),roman:romanFor(d,name)}}catch{return{ipa:"",roman:""}}
+}
 function etymologyFrom(doc){
 const h=[...doc.querySelectorAll("h3,h4")].find(x=>/^etymology(\s+\d+)?$/i.test(textOf(x)));if(!h)return"No etymology section was available in the retrieved entry. Open Wiktionary to inspect its full language and history sections.";
 const parts=[];let n=h.nextElementSibling;while(n&&!/^H[234]$/.test(n.tagName)&&parts.join(" ").length<850){const t=textOf(n);if(t)parts.push(t);n=n.nextElementSibling}
@@ -36,7 +39,8 @@ function speak(text,lang){if(!("speechSynthesis"in window)){alert("Speech playba
 function card(lang,item){
 const ipa=item.ipa?'<p class="ipa">/'+esc(item.ipa.replace(/^\/+|\/+$/g,""))+'/</p>':'<p class="ipa missing">IPA not found in Wiktionary</p>';
 const alt=item.alternatives.length?'<div class="alts">Also found: '+item.alternatives.map(esc).join(" · ")+'</div>':'<div class="alts">Primary translation</div>';
-return '<article class="card"><div class="card-top"><span class="lang">'+esc(lang.name)+'</span><span class="region">'+esc(lang.region)+'</span></div><p class="native" lang="'+esc(lang.speech)+'" dir="'+lang.dir+'">'+esc(item.translation)+'</p><p class="roman">Native script</p>'+ipa+'<div class="card-bottom">'+alt+'<button class="listen" data-listen="'+lang.code+'" data-text="'+esc(item.translation)+'">▶ Listen</button></div></article>';
+const roman=item.roman||(lang.code==="es"?"Latin script":"Romanization not found in Wiktionary");
+return '<article class="card"><div class="card-top"><span class="lang">'+esc(lang.name)+'</span><span class="region">'+esc(lang.region)+'</span></div><p class="native" lang="'+esc(lang.speech)+'" dir="'+lang.dir+'">'+esc(item.translation)+'</p><p class="roman">'+esc(roman)+'</p>'+ipa+'<div class="card-bottom">'+alt+'<button class="listen" data-listen="'+lang.code+'" data-text="'+esc(item.translation)+'">▶ Listen</button></div></article>';
 }
 function render(result){
 current=result;$("#result-word").textContent=result.word;$("#cards").innerHTML=result.items.map(x=>card(x.lang,x)).join("");$("#etymology-text").textContent=result.etymology;$("#etymology-link").href=result.url;
@@ -47,7 +51,7 @@ word=word.trim();if(!word)return;busy(true);
 try{
 const translated=await Promise.all(LANGS.map(async lang=>{try{return{lang,...await translate(word,lang.code),ipa:""}}catch(e){return{lang,translation:"",alternatives:[],ipa:"",error:e.message}}}));
 const valid=translated.filter(x=>x.translation);if(!valid.length)throw Error("No translations were returned. Try another word or try again shortly.");
-const items=await Promise.all(valid.map(async x=>({...x,ipa:await getIpa(x.translation,x.lang)})));
+const items=await Promise.all(valid.map(async x=>({...x,...await getPronunciation(x.translation,x.lang)})));
 let etymology="The English Wiktionary entry could not be loaded.";const url="https://en.wiktionary.org/wiki/"+encodeURIComponent(word);
 try{etymology=etymologyFrom(await wiki(word))}catch{}
 render({word,items,etymology,url});
