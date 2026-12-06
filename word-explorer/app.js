@@ -15,7 +15,20 @@ function busy(v){$("#search-button").disabled=v;$("#search-button").textContent=
 let dictionaryPromise=null;
 async function loadDictionary(){
   if(!dictionaryPromise) dictionaryPromise=fetch("data/ste-dictionary.json").then(r=>{if(!r.ok)throw Error("The local STE dictionary could not be loaded.");return r.json()}).then(d=>{const el=$("#dictionary-status");if(el)el.textContent=d.entries.length+" of 875 approved entries populated · Issue 9";return d});
-  return dictionaryPromise;
+  return dictionaryPromise.then(d=>{renderWordList(d.entries);return d;});
+}
+let activeLetter="all";
+function renderWordList(entries){
+ const sorted=[...entries].sort((a,b)=>a.word.localeCompare(b.word));
+ const letters=[...new Set(sorted.map(x=>x.word[0].toUpperCase()))].sort();
+ $("#browse-count").textContent=sorted.length+" / 875";
+ $("#letter-filters").innerHTML=['all',...letters].map(l=>'<button class="letter-filter'+(activeLetter===l?' active':'')+'" data-letter="'+l+'">'+(l==="all"?"All":esc(l))+'</button>').join("");
+ filterWordList(sorted);
+}
+function filterWordList(entries){
+ const q=($("#browse-filter")?.value||"").trim().toLowerCase();
+ const filtered=entries.filter(x=>(activeLetter==="all"||x.word[0].toUpperCase()===activeLetter)&&(!q||x.word.toLowerCase().includes(q)||x.definition.toLowerCase().includes(q)));
+ $("#word-list").innerHTML=filtered.length?filtered.map(x=>'<button class="word-list-item" data-open="'+esc(x.word)+'"><span>'+esc(x.word)+'</span><small>'+esc(x.pos)+' · '+esc(x.definition)+'</small></button>').join(""):'<p class="muted">No matching approved words in the current dataset.</p>';
 }
 async function wiki(term){const u="https://en.wiktionary.org/api/rest_v1/page/html/"+encodeURIComponent(term);const r=await fetch(u);if(!r.ok)throw Error("Wiktionary unavailable");return new DOMParser().parseFromString(await r.text(),"text/html")}
 function textOf(el){const c=el.cloneNode(true);c.querySelectorAll("sup,.reference,.mw-editsection,style,script").forEach(x=>x.remove());return c.textContent.replace(/\s+/g," ").trim()}
@@ -71,3 +84,6 @@ const open=e.target.closest("[data-open]");if(open){$("#word-input").value=open.
 const remove=e.target.closest("[data-remove]");if(remove){saved=saved.filter(x=>x.word.toLowerCase()!==remove.dataset.remove.toLowerCase());saveSaved();if(current?.word.toLowerCase()===remove.dataset.remove.toLowerCase()){$("#save-word").setAttribute("aria-pressed","false");$("#save-word").textContent="☆ Save word"}}
 });
 renderSaved();
+loadDictionary().catch(e=>{$("#browse-count").textContent="UNAVAILABLE";$("#word-list").innerHTML="<p class=\"muted\">"+esc(e.message)+"</p>"});
+$("#browse-filter").addEventListener("input",()=>loadDictionary().then(d=>filterWordList(d.entries)).catch(()=>{}));
+$("#letter-filters").addEventListener("click",e=>{const b=e.target.closest("[data-letter]");if(!b)return;activeLetter=b.dataset.letter;loadDictionary().then(d=>renderWordList(d.entries)).catch(()=>{})});
