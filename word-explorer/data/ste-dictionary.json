@@ -145,6 +145,276 @@
           "roman": "lisfog; lehafḥit et hahashpa’ah shel"
         }
       }
+    },
+    {
+      "word": "ACCEPT",
+      "pos": "v",
+      "definition": "To make a decision that something is satisfactory",
+      "translations": {
+        "zh-CN": {
+          "text": "判定某事合格",
+          "roman": "pàndìng mǒu shì hégé"
+        },
+        "hi": {
+          "text": "किसी चीज़ को संतोषजनक मानने का निर्णय लेना",
+          "roman": "kisī cīz ko santoṣjanak mānne kā nirṇay lenā"
+        },
+        "es": {
+          "text": "decidir que algo es satisfactorio",
+          "roman": "decidir que algo es satisfactorio"
+        },
+        "ar": {
+          "text": "يقرّر أن شيئًا ما مُرضٍ",
+          "roman": "yuqarriru anna shay’an mā murḍin"
+        },
+        "he": {
+          "text": "לקבוע שמשהו משביע רצון",
+          "roman": "likvoa shemashehu masbi’a ratzon"
+        }
+      }
+    },
+    {
+      "word": "ACCESS",
+      "pos": "n",
+      "definition": "The ability to go into or near",
+      "translations": {
+        "zh-CN": {
+          "text": "进入或接近的能力",
+          "roman": "jìnrù huò jiējìn de nénglì"
+        },
+        "hi": {
+          "text": "अंदर जाने या पास जाने की क्षमता",
+          "roman": "andar jāne yā pās jāne kī kṣamtā"
+        },
+        "es": {
+          "text": "posibilidad de entrar o acercarse",
+          "roman": "posibilidad de entrar o acercarse"
+        },
+        "ar": {
+          "text": "إمكانية الدخول أو الاقتراب",
+          "roman": "imkāniyyat ad-dukhūl aw al-iqtirāb"
+        },
+        "he": {
+          "text": "היכולת להיכנס או להתקרב",
+          "roman": "hayekholet lehikanes o lehitqarev"
+        }
+      }
+    },
+    {
+      "word": "ACCIDENT",
+      "pos": "n",
+      "definition": "An occurrence that causes injury or damage",
+      "translations": {
+        "zh-CN": {
+          "text": "造成伤害或损坏的事件",
+          "roman": "zàochéng shānghài huò sǔnhuài de shìjiàn"
+        },
+        "hi": {
+          "text": "चोट या क्षति का कारण बनने वाली घटना",
+          "roman": "choṭ yā kṣati kā kāraṇ banne vālī ghaṭnā"
+        },
+        "es": {
+          "text": "suceso que causa lesiones o daños",
+          "roman": "suceso que causa lesiones o daños"
+        },
+        "ar": {
+          "text": "حادث يسبّب إصابة أو ضررًا",
+          "roman": "ḥādith yusabbibu iṣābah aw ḍararan"
+        },
+        "he": {
+          "text": "אירוע שגורם לפציעה או לנזק",
+          "roman": "iru’a shegorem liftsi’ah o lenzeq"
+        }
+      }
+    },
+    {
+      "word": "ACCURATE",
+      "pos": "adj",
+      "definition": "Exact",
+      "translations": {
+        "zh-CN": {
+          "text": "准确的",
+          "roman": "zhǔnquè de"
+        },
+        "hi": {
+          "text": "सटीक",
+          "roman": "saṭīk"
+        },
+        "es": {
+          "text": "exacto",
+          "roman": "exacto"
+        },
+        "ar": {
+          "text": "دقيق",
+          "roman": "daqīq"
+        },
+        "he": {
+          "text": "מדויק",
+          "roman": "meduyaq"
+        }
+      }
+    },
+    {
+      "word": "ACROSS",
+      "pos": "prep",
+      "definition": "From one side to the other side",
+      "translations": {
+        "zh-CN": {
+          "text": "从一侧到另一侧",
+          "roman": "cóng yī cè dào lìng yī cè"
+        },
+        "hi": {
+          "text": "एक ओर से दूसरी ओर",
+          "roman": "ek or se dūsrī or"
+        },
+        "es": {
+          "text": "de un lado al otro",
+          "roman": "de un lado al otro"
+        },
+        "ar": {
+          "text": "من جانب إلى الجانب الآخر",
+          "roman": "min jānib ilā al-jānib al-ākhar"
+        },
+        "he": {
+          "text": "מצד אחד לצד השני",
+          "roman": "mitsad eḥad letsad hasheni"
+        }
+      }
+    },
+    {
+      "word": "ACTIVATE",
+      "pos": "v",
+      "definition": "To make a system, function, or feature ready for operation",
+      "translations": {
+        "zh-CN": {
+          "text": "使系统、功能或特性准备好运行",
+          "roman": "shǐ xìtǒng, gōngnéng huò tèxìng zhǔnbèi hǎo yùnxíng"
+        },
+        "hi": {
+          "text": "किसी प्रणाली, कार्य या सुविधा को संचालन के लिए तैयार करना",
+          "roman": "kisī praṇālī, kārya yā suvidhā ko saṃcālan ke lie taiyār karnā"
+        },
+        "es": {
+          "text": "hacer que un sistema, función o característica esté listo para funcionar",
+          "roman": "hacer que un sistema, función o característica esté listo para funcionar"
+        },
+        "ar": {
+          "text": "يجعل نظامًا أو وظيفة أو ميزة جاهزة للتشغيل",
+          "roman": "yaj‘alu niẓāman aw waẓīfatan aw mīzatan jāhizatan lit-tashghīl"
+        },
+        "he": {
+          "text": "להכין מערכת, פעולה או תכונה להפעלה",
+          "roman": "lehakhin ma’arekhet, pe’ulah o tkhu nah leha’afalah"
+        }
+      }
+    },
+    {
+      "word": "ACTIVE",
+      "pos": "adj",
+      "definition": "A system, function, or feature in a state of action",
+      "translations": {
+        "zh-CN": {
+          "text": "处于运行状态的系统、功能或特性",
+          "roman": "chǔyú yùnxíng zhuàngtài de xìtǒng, gōngnéng huò tèxìng"
+        },
+        "hi": {
+          "text": "कार्यरत अवस्था में प्रणाली, कार्य या सुविधा",
+          "roman": "kāryarat avasthā meṃ praṇālī, kārya yā suvidhā"
+        },
+        "es": {
+          "text": "sistema, función o característica en estado de actividad",
+          "roman": "sistema, función o característica en estado de actividad"
+        },
+        "ar": {
+          "text": "نظام أو وظيفة أو ميزة في حالة عمل",
+          "roman": "niẓām aw waẓīfah aw mīzah fī ḥālat ‘amal"
+        },
+        "he": {
+          "text": "מערכת, פעולה או תכונה במצב פעולה",
+          "roman": "ma’arekhet, pe’ulah o tkhu nah bematsav pe’ulah"
+        }
+      }
+    },
+    {
+      "word": "ADAPT",
+      "pos": "v",
+      "definition": "To change or adjust to that which is necessary",
+      "translations": {
+        "zh-CN": {
+          "text": "根据需要改变或调整",
+          "roman": "gēnjù xūyào gǎibiàn huò tiáozhěng"
+        },
+        "hi": {
+          "text": "आवश्यकता के अनुसार बदलना या समायोजित करना",
+          "roman": "āvaśyaktā ke anusār badalnā yā samāyojit karnā"
+        },
+        "es": {
+          "text": "cambiar o ajustar según sea necesario",
+          "roman": "cambiar o ajustar según sea necesario"
+        },
+        "ar": {
+          "text": "يغيّر أو يضبط وفقًا لما هو ضروري",
+          "roman": "yughayyiru aw yaḍbiṭu wafqan limā huwa ḍarūrī"
+        },
+        "he": {
+          "text": "לשנות או להתאים לפי הצורך",
+          "roman": "leshanot o lehat’im lefi hatsorekh"
+        }
+      }
+    },
+    {
+      "word": "ADD",
+      "pos": "v",
+      "definition": "To increase the number, dimension, or quantity",
+      "translations": {
+        "zh-CN": {
+          "text": "增加数量、尺寸或量",
+          "roman": "zēngjiā shùliàng, chǐcùn huò liàng"
+        },
+        "hi": {
+          "text": "संख्या, आयाम या मात्रा बढ़ाना",
+          "roman": "saṃkhyā, āyām yā mātrā baṛhānā"
+        },
+        "es": {
+          "text": "aumentar el número, la dimensión o la cantidad",
+          "roman": "aumentar el número, la dimensión o la cantidad"
+        },
+        "ar": {
+          "text": "يزيد العدد أو البُعد أو الكمية",
+          "roman": "yazīdu al-‘adad aw al-bu‘d aw al-kammiyyah"
+        },
+        "he": {
+          "text": "להגדיל את המספר, הממד או הכמות",
+          "roman": "lehagdil et hamispar, hamamad o hakamut"
+        }
+      }
+    },
+    {
+      "word": "ADJACENT",
+      "pos": "adj",
+      "definition": "That which is near to an object, with no other object of the same type between the two",
+      "translations": {
+        "zh-CN": {
+          "text": "紧邻某物且两者之间没有同类物体的",
+          "roman": "jǐnlín mǒu wù qiě liǎngzhě zhījiān méiyǒu tónglèi wùtǐ de"
+        },
+        "hi": {
+          "text": "किसी वस्तु के पास, और दोनों के बीच उसी प्रकार की कोई दूसरी वस्तु न हो",
+          "roman": "kisī vastu ke pās, aur donoṃ ke bīc usī prakār kī koī dūsrī vastu na ho"
+        },
+        "es": {
+          "text": "que está cerca de un objeto sin que haya otro objeto del mismo tipo entre ambos",
+          "roman": "que está cerca de un objeto sin que haya otro objeto del mismo tipo entre ambos"
+        },
+        "ar": {
+          "text": "قريب من جسم دون وجود جسم آخر من النوع نفسه بينهما",
+          "roman": "qarīb min jism dūna wujūd jism ākhar min an-naw‘ nafsihi baynahumā"
+        },
+        "he": {
+          "text": "צמוד לעצם, בלי עצם אחר מאותו סוג ביניהם",
+          "roman": "tsamud laatsem, bli etsem aḥer me’oto sug beneihem"
+        }
+      }
     }
   ]
 }
