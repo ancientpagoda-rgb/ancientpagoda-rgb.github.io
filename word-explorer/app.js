@@ -68,7 +68,9 @@ async function speak(text,lang){
   candidates=voices.filter(v=>v.lang.toLowerCase()===base);
  }
  if(lang.code==="zh-CN"&&!candidates.length){
-  candidates=voices.filter(v=>["zh","zh-hans","zh-cn"].includes(v.lang.toLowerCase()));
+  // Firefox/eSpeak may expose Mandarin as "cmn" instead of "zh-CN".
+  // Never accept Cantonese ("yue").
+  candidates=voices.filter(v=>["zh","zh-hans","zh-cn","cmn"].includes(v.lang.toLowerCase()));
  }
  if(!candidates.length){
   const available=voices.length?voices.map(v=>v.lang).filter(Boolean):[];
