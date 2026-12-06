@@ -14,7 +14,7 @@ function uniq(a){return [...new Set(a.map(x=>String(x||"").trim()).filter(Boolea
 function busy(v){$("#search-button").disabled=v;$("#search-button").textContent=v?"Looking…":"Explore ↗";$("#loading").hidden=!v;if(v){$("#empty-state").hidden=true;$("#result").hidden=true;$("#error").hidden=true}}
 let dictionaryPromise=null;
 async function loadDictionary(){
-  if(!dictionaryPromise) dictionaryPromise=fetch("data/ste-dictionary.json").then(r=>{if(!r.ok)throw Error("The local STE dictionary could not be loaded.");return r.json()});
+  if(!dictionaryPromise) dictionaryPromise=fetch("data/ste-dictionary.json").then(r=>{if(!r.ok)throw Error("The local STE dictionary could not be loaded.");return r.json()}).then(d=>{const el=$("#dictionary-status");if(el)el.textContent=d.entries.length+" of 875 approved entries populated · Issue 9";return d});
   return dictionaryPromise;
 }
 async function wiki(term){const u="https://en.wiktionary.org/api/rest_v1/page/html/"+encodeURIComponent(term);const r=await fetch(u);if(!r.ok)throw Error("Wiktionary unavailable");return new DOMParser().parseFromString(await r.text(),"text/html")}
