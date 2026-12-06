@@ -47,7 +47,7 @@ const parts=[];let n=h.nextElementSibling;while(n&&!/^H[234]$/.test(n.tagName)&&
 return parts.join(" ").slice(0,850)||"The etymology heading exists, but its text could not be extracted. Open the full entry for details.";
 }
 async function speak(text,lang){
- if(!("speechSynthesis"in window)){alert("Speech playback is not supported by this browser.");return}
+ if(!("speechSynthesis" in window)){alert("Speech playback is not supported by this browser.");return}
  const synth=window.speechSynthesis;
  synth.cancel();
  let voices=synth.getVoices();
@@ -56,27 +56,30 @@ async function speak(text,lang){
    let finished=false;
    const done=()=>{if(finished)return;finished=true;synth.removeEventListener("voiceschanged",done);resolve()};
    synth.addEventListener("voiceschanged",done);
-   setTimeout(done,1200);
+   setTimeout(done,1500);
   });
   voices=synth.getVoices();
  }
  const locale=lang.speech.toLowerCase();
  const base=locale.split("-")[0];
- const matching=voices.filter(v=>v.lang.toLowerCase()===locale);
- const baseMatches=voices.filter(v=>v.lang.toLowerCase()===base);
- let candidates=matching.length?matching:baseMatches;
- // Mandarin must not silently fall back to Cantonese or a different regional reading.
- if(lang.code==="zh-CN"&&!matching.length){
+ let candidates=voices.filter(v=>v.lang.toLowerCase()===locale);
+ // Allow a base-language voice for Hebrew, but never substitute Cantonese or another Chinese locale for Mandarin.
+ if(!candidates.length&&lang.code!=="zh-CN"){
+  candidates=voices.filter(v=>v.lang.toLowerCase()===base);
+ }
+ if(lang.code==="zh-CN"&&!candidates.length){
   candidates=voices.filter(v=>["zh","zh-hans","zh-cn"].includes(v.lang.toLowerCase()));
+ }
+ if(!candidates.length){
+  const available=voices.length?voices.map(v=>v.lang).filter(Boolean):[];
+  const detail=available.length?" Browser voices detected: "+[...new Set(available)].join(", "):" Firefox has not exposed any system speech voices.";
+  alert("No compatible "+lang.region+" voice is available to this page."+detail+" Playback was stopped to avoid incorrect pronunciation.");
+  return;
  }
  const u=new SpeechSynthesisUtterance(text);
  u.lang=lang.speech;
  u.rate=lang.code==="zh-CN"||lang.code==="he"?0.82:0.88;
- if(candidates.length){
-  u.voice=candidates.find(v=>v.localService)||candidates[0];
- }else if(lang.code==="zh-CN"||lang.code==="he"){
-  alert("No matching "+lang.name+" speech voice was found in your browser. The browser may use a fallback voice, which can sound incorrect. Install or enable a "+lang.region+" voice in your system/browser for better playback.");
- }
+ u.voice=candidates.find(v=>v.localService)||candidates[0];
  synth.speak(u);
 }
 function card(lang,item){
