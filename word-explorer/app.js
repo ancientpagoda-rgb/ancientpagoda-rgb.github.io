@@ -46,7 +46,39 @@ const h=[...doc.querySelectorAll("h3,h4")].find(x=>/^etymology(\s+\d+)?$/i.test(
 const parts=[];let n=h.nextElementSibling;while(n&&!/^H[234]$/.test(n.tagName)&&parts.join(" ").length<850){const t=textOf(n);if(t)parts.push(t);n=n.nextElementSibling}
 return parts.join(" ").slice(0,850)||"The etymology heading exists, but its text could not be extracted. Open the full entry for details.";
 }
-function speak(text,lang){if(!("speechSynthesis"in window)){alert("Speech playback is not supported by this browser.");return}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang.speech;u.rate=.88;const voices=speechSynthesis.getVoices();u.voice=voices.find(v=>v.lang.toLowerCase()===lang.speech.toLowerCase())||voices.find(v=>v.lang.toLowerCase().startsWith(lang.code.split("-")[0]))||null;speechSynthesis.speak(u)}
+async function speak(text,lang){
+ if(!("speechSynthesis"in window)){alert("Speech playback is not supported by this browser.");return}
+ const synth=window.speechSynthesis;
+ synth.cancel();
+ let voices=synth.getVoices();
+ if(!voices.length){
+  await new Promise(resolve=>{
+   let finished=false;
+   const done=()=>{if(finished)return;finished=true;synth.removeEventListener("voiceschanged",done);resolve()};
+   synth.addEventListener("voiceschanged",done);
+   setTimeout(done,1200);
+  });
+  voices=synth.getVoices();
+ }
+ const locale=lang.speech.toLowerCase();
+ const base=locale.split("-")[0];
+ const matching=voices.filter(v=>v.lang.toLowerCase()===locale);
+ const baseMatches=voices.filter(v=>v.lang.toLowerCase()===base);
+ let candidates=matching.length?matching:baseMatches;
+ // Mandarin must not silently fall back to Cantonese or a different regional reading.
+ if(lang.code==="zh-CN"&&!matching.length){
+  candidates=voices.filter(v=>["zh","zh-hans","zh-cn"].includes(v.lang.toLowerCase()));
+ }
+ const u=new SpeechSynthesisUtterance(text);
+ u.lang=lang.speech;
+ u.rate=lang.code==="zh-CN"||lang.code==="he"?0.82:0.88;
+ if(candidates.length){
+  u.voice=candidates.find(v=>v.localService)||candidates[0];
+ }else if(lang.code==="zh-CN"||lang.code==="he"){
+  alert("No matching "+lang.name+" speech voice was found in your browser. The browser may use a fallback voice, which can sound incorrect. Install or enable a "+lang.region+" voice in your system/browser for better playback.");
+ }
+ synth.speak(u);
+}
 function card(lang,item){
 const ipa=item.ipa?'<p class="ipa">/'+esc(item.ipa.replace(/^\/+|\/+$/g,""))+'/</p>':'<p class="ipa missing">IPA not found in Wiktionary</p>';
 const alt=item.alternatives.length?'<div class="alts">Also found: '+item.alternatives.map(esc).join(" · ")+'</div>':'<div class="alts">Primary translation</div>';
