@@ -86,7 +86,7 @@ async function speak(text,lang){
 }
 function card(lang,item){
 const ipa=item.ipa?'<p class="ipa">/'+esc(item.ipa.replace(/^\/+|\/+$/g,""))+'/</p>':'<p class="ipa missing">IPA not found in Wiktionary</p>';
-const alt=item.alternatives.length?'<div class="alts">Also found: '+item.alternatives.map(esc).join(" · ")+'</div>':'<div class="alts">Primary translation</div>';
+const alt=item.alternatives.length?'<div class="alts">Alternatives: '+item.alternatives.map(esc).join(" · ")+'</div>':'<div class="alts">Primary equivalent</div>';
 const roman=item.roman||(lang.code==="es"?"Latin script":"Romanization not found in Wiktionary");
 return '<article class="card"><div class="card-top"><span class="lang">'+esc(lang.name)+'</span><span class="region">'+esc(lang.region)+'</span></div><p class="native" lang="'+esc(lang.speech)+'" dir="'+lang.dir+'">'+esc(item.translation)+'</p><p class="roman">'+esc(roman)+'</p>'+ipa+'<div class="card-bottom">'+alt+'<button class="listen" data-listen="'+lang.code+'" data-text="'+esc(lang.code==="he"?(item.speech||item.translation):item.translation)+'">▶ Listen</button></div></article>';
 }
@@ -100,7 +100,7 @@ try{
 const dictionary=await loadDictionary();
 const entry=dictionary.entries.find(x=>x.word.toLowerCase()===word.toLowerCase());
 if(!entry) throw Error("This word is not in the currently loaded ASD-STE100 approved-word batch. The dictionary is being expanded; no general-purpose translation will be substituted.");
-const items=LANGS.map(lang=>{const t=entry.translations[lang.code];return{lang,translation:t.text,speech:t.speech||"",roman:t.roman,ipa:"",alternatives:[]}});
+const items=LANGS.map(lang=>{const t=entry.translations[lang.code];const translations=String(t.text||"").split(/\\s*;\\s*/).filter(Boolean);const romans=String(t.roman||"").split(/\\s*;\\s*/).filter(Boolean);const speech=String(t.speech||t.text||"").split(/\\s*;\\s*/).filter(Boolean);return{lang,translation:translations[0]||"",alternatives:translations.slice(1),speech:speech[0]||translations[0]||"",roman:romans[0]||"",ipa:""}});
 let etymology="Etymology is separate from the controlled STE definition. Open Wiktionary for historical details.";const url="https://en.wiktionary.org/wiki/"+encodeURIComponent(entry.word);
 try{etymology=etymologyFrom(await wiki(entry.word))}catch{}
 render({word:entry.word,pos:entry.pos,definition:entry.definition,items,etymology,url});
