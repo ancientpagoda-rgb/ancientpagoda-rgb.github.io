@@ -1,31 +1,41 @@
 # Word Explorer
 
-Standalone multilingual vocabulary explorer, published at:
+Standalone multilingual vocabulary explorer:
 
 https://ancientpagoda-rgb.github.io/word-explorer/
 
+## ASD-STE100 dictionary
+
+The dictionary is being rebuilt around ASD-STE100 Issue 9 (2025-01-15).
+
+- Only approved uppercase STE entries are in scope.
+- The English definition shown is the approved meaning from the standard.
+- Chinese (Mandarin, Simplified), Hindi, Spanish, Arabic and Hebrew translations are generated against that meaning, not against an unrestricted English headword.
+- No generic translation API is used as a fallback.
+- The local JSON corpus is being populated and checked in batches. The current dataset is an initial five-entry batch, not the complete 875-word list.
+- Translation status is model-generated and not independently certified. Review is still required.
+
 ## Features
-- English lookup into Mandarin Chinese (Simplified), Hindi, Spanish, Arabic and Hebrew
+
+- Local controlled-vocabulary lookup
 - Native-script display and right-to-left layout for Arabic and Hebrew
-- Alternative translations when supplied by the translation provider
-- IPA lookup from Wiktionary where available
-- Speech playback through the browser Web Speech API
-- English etymology extraction with a link to the full Wiktionary entry
+- Browser speech playback through the Web Speech API
+- English etymology lookup through Wiktionary, separate from the STE definition
 - Saved vocabulary stored locally in the browser
 - Responsive desktop and mobile layout
 
-## Data sources and limitations
-- Translations: MyMemory Translation API (https://mymemory.translated.net/doc/spec.php)
-- Pronunciation and etymology: Wiktionary (https://www.wiktionary.org/)
+## Sources and limitations
+
+- English approved meanings: ASD-STE100 Issue 9, Part 2 — Dictionary
+- Etymology: Wiktionary (https://www.wiktionary.org/)
 - Audio: browser-native speech synthesis; available voices depend on the user's browser and operating system
 
-Machine translation can miss context and sense distinctions. IPA availability varies by entry. Browser speech is synthetic and may use a fallback voice if a matching voice is not installed. Saved words are stored in local browser storage and are not synchronized between devices.
+The current translation batch is not independently certified. IPA and detailed pronunciation data have not yet been added to the local STE entries. Saved words are stored in local browser storage and are not synchronized between devices.
 
 ## Local development
+
 From the repository root, run:
 
     python3 -m http.server 8000
 
 Then visit http://localhost:8000/word-explorer/
-
-This directory is served by the root ancientpagoda-rgb.github.io GitHub Pages site.
