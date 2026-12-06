@@ -33,7 +33,7 @@
           "roman": "tanwīn"
         },
         "he": {
-          "text": "אין מילת יידוע בלתי־מוגדרת",
+          "text": "אֵין מִילַת יִידוּעַ בִּלְתִּי־מוּגְדֶּרֶת",
           "roman": "—",
           "speech": "אֵין מִילַת יִידוּעַ בִּלְתִּי־מוּגְדֶּרֶת"
         }
@@ -61,7 +61,7 @@
           "roman": "bi-sha’n"
         },
         "he": {
-          "text": "על",
+          "text": "עַל",
           "roman": "al",
           "speech": "עַל"
         }
@@ -89,7 +89,7 @@
           "roman": "fawq"
         },
         "he": {
-          "text": "מעל",
+          "text": "מֵעַל",
           "roman": "me’al",
           "speech": "מֵעַל"
         }
@@ -117,7 +117,7 @@
           "roman": "kāshiṭ"
         },
         "he": {
-          "text": "שוחק",
+          "text": "שׁוֹחֵק",
           "roman": "shokheq",
           "speech": "שׁוֹחֵק"
         }
@@ -145,7 +145,7 @@
           "roman": "yamtass; yukhaffif"
         },
         "he": {
-          "text": "לספוג; לבלום",
+          "text": "לִסְפּוֹג; לִבְלוֹם",
           "roman": "lisfog; livlom",
           "speech": "לִסְפּוֹג; לִבְלוֹם"
         }
@@ -173,7 +173,7 @@
           "roman": "yaqbal; ya‘tamid"
         },
         "he": {
-          "text": "לקבל; לאשר",
+          "text": "לְקַבֵּל; לְאַשֵּׁר",
           "roman": "lekabel; le’asher",
           "speech": "לְקַבֵּל; לְאַשֵּׁר"
         }
@@ -201,7 +201,7 @@
           "roman": "wuṣūl; dukhūl"
         },
         "he": {
-          "text": "גישה",
+          "text": "גִּישָׁה",
           "roman": "gishah",
           "speech": "גִּישָׁה"
         }
@@ -229,7 +229,7 @@
           "roman": "ḥādith"
         },
         "he": {
-          "text": "תאונה",
+          "text": "תְּאוּנָה",
           "roman": "te’unah",
           "speech": "תְּאוּנָה"
         }
@@ -257,7 +257,7 @@
           "roman": "daqīq"
         },
         "he": {
-          "text": "מדויק",
+          "text": "מְדוּיָּק",
           "roman": "meduyaq",
           "speech": "מְדוּיָּק"
         }
@@ -285,7 +285,7 @@
           "roman": "‘abr"
         },
         "he": {
-          "text": "מצד לצד",
+          "text": "מִצַּד לְצַד",
           "roman": "mitsad letsad",
           "speech": "מִצַּד לְצַד"
         }
@@ -313,7 +313,7 @@
           "roman": "yufa‘‘il"
         },
         "he": {
-          "text": "להפעיל",
+          "text": "לְהַפְעִיל",
           "roman": "lehaf’il",
           "speech": "לְהַפְעִיל"
         }
@@ -341,7 +341,7 @@
           "roman": "nashiṭ"
         },
         "he": {
-          "text": "פעיל",
+          "text": "פָּעִיל",
           "roman": "pa‘il",
           "speech": "פָּעִיל"
         }
@@ -369,7 +369,7 @@
           "roman": "yukayyif; yatakayyaf"
         },
         "he": {
-          "text": "להתאים; להסתגל",
+          "text": "לְהַתְאִים; לְהִסְתַּגֵּל",
           "roman": "lehat’im; lehistagel",
           "speech": "לְהַתְאִים; לְהִסְתַּגֵּל"
         }
@@ -397,7 +397,7 @@
           "roman": "yazīd"
         },
         "he": {
-          "text": "להגדיל",
+          "text": "לְהַגְדִּיל",
           "roman": "lehagdil",
           "speech": "לְהַגְדִּיל"
         }
@@ -425,7 +425,7 @@
           "roman": "mujāwir"
         },
         "he": {
-          "text": "סמוך; צמוד",
+          "text": "סָמוּךְ; צָמוּד",
           "roman": "samukh; tsamud",
           "speech": "סָמוּךְ; צָמוּד"
         }
