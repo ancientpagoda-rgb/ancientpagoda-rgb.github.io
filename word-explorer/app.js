@@ -94,7 +94,7 @@ function render(result){
 current=result;$("#result-word").textContent=result.word;$("#ste-definition").innerHTML="<span>"+esc(result.pos)+"</span><p>"+esc(result.definition)+"</p><small>ASD-STE100 Issue 9 · approved meaning</small>";$("#cards").innerHTML=result.items.map(x=>card(x.lang,x)).join("");$("#etymology-text").textContent=result.etymology;$("#etymology-link").href=result.url;
 const exists=saved.some(x=>x.word.toLowerCase()===result.word.toLowerCase());$("#save-word").setAttribute("aria-pressed",String(exists));$("#save-word").textContent=exists?"★ Saved":"☆ Save word";$("#result").hidden=false;$("#empty-state").hidden=true;
 }
-async function lookup(word){
+async function lookup(word,focusResult=false){
 word=word.trim();if(!word)return;busy(true);
 try{
 const dictionary=await loadDictionary();
@@ -104,6 +104,7 @@ const items=LANGS.map(lang=>{const t=entry.translations[lang.code];return{lang,t
 let etymology="Etymology is separate from the controlled STE definition. Open Wiktionary for historical details.";const url="https://en.wiktionary.org/wiki/"+encodeURIComponent(entry.word);
 try{etymology=etymologyFrom(await wiki(entry.word))}catch{}
 render({word:entry.word,pos:entry.pos,definition:entry.definition,items,etymology,url});
+if(focusResult) $("#result").scrollIntoView({behavior:"smooth",block:"start"});
 $("#error").hidden=true;
 }catch(e){$("#error").textContent=e.message||"Something went wrong.";$("#error").hidden=false;}
 finally{busy(false);$("#empty-state").hidden=true;}
@@ -117,7 +118,7 @@ $("#save-word").addEventListener("click",()=>{if(!current)return;const found=sav
 document.addEventListener("click",e=>{
 const suggestion=e.target.closest("[data-word]");if(suggestion){$("#word-input").value=suggestion.dataset.word;lookup(suggestion.dataset.word)}
 const listen=e.target.closest("[data-listen]");if(listen){const lang=LANGS.find(x=>x.code===listen.dataset.listen);if(lang)speak(listen.dataset.text,lang)}
-const open=e.target.closest("[data-open]");if(open){$("#word-input").value=open.dataset.open;lookup(open.dataset.open);scrollTo({top:0,behavior:"smooth"})}
+const open=e.target.closest("[data-open]");if(open){$("#word-input").value=open.dataset.open;lookup(open.dataset.open,true)}
 const remove=e.target.closest("[data-remove]");if(remove){saved=saved.filter(x=>x.word.toLowerCase()!==remove.dataset.remove.toLowerCase());saveSaved();if(current?.word.toLowerCase()===remove.dataset.remove.toLowerCase()){$("#save-word").setAttribute("aria-pressed","false");$("#save-word").textContent="☆ Save word"}}
 });
 renderSaved();
