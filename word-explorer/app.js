@@ -182,7 +182,7 @@ const previous=dictionaryEntries[wordIndex-1],next=dictionaryEntries[wordIndex+1
 $("#previous-word").disabled=!previous;$("#next-word").disabled=!next;
 $("#previous-word").textContent=previous?"← "+previous.word:"← Previous";
 $("#next-word").textContent=next?next.word+" →":"Next →";
-$("#word-position").textContent=wordIndex>=0?(wordIndex+1)+" / "+dictionaryEntries.length:"";$("#ste-definition").innerHTML="<span>"+esc(result.pos)+"</span><p>"+esc(result.definition)+"</p><small>ASD-STE100 Issue 9 · approved meaning</small>";$("#cards").innerHTML=result.items.map(x=>card(x.lang,x)).join("");$("#etymology-text").textContent=result.etymology;$("#etymology-link").href=result.url;
+$("#word-position").textContent=wordIndex>=0?(wordIndex+1)+" / "+dictionaryEntries.length:"";$("#ste-definition").innerHTML="<span>"+esc(result.pos)+"</span><p>"+esc(result.definition)+"</p><small>ASD-STE100 Issue 9 · approved meaning</small>"+(result.usageNote?'<p class="usage-note">'+esc(result.usageNote)+'</p>':"");$("#cards").innerHTML=result.items.map(x=>card(x.lang,x)).join("");$("#etymology-text").textContent=result.etymology;$("#etymology-link").href=result.url;
 const exists=saved.some(x=>x.word.toLowerCase()===result.word.toLowerCase());$("#save-word").setAttribute("aria-pressed",String(exists));$("#save-word").textContent=exists?"★ Saved":"☆ Save word";$("#result").hidden=false;$("#empty-state").hidden=true;
 }
 async function lookup(word,focusResult=false){
