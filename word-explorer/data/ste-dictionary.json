@@ -6,7 +6,7 @@
   "scope": "All 875 approved dictionary records are imported and grouped under 801 unique headwords. 15 headwords have draft translations. Other translations are pending.",
   "approvedEntryCount": 875,
   "uniqueHeadwordCount": 801,
-  "translatedHeadwords": 155,
+  "translatedHeadwords": 180,
   "languages": [
     "zh-CN",
     "hi",
@@ -5496,27 +5496,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "凉的；温度适中的冷",
+          "roman": "liáng de; wēndù shìzhōng de lěng"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "ठंडा; मध्यम रूप से ठंडा",
+          "roman": "ṭhaṇḍā; madhyam rūp se ṭhaṇḍā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "fresco; moderadamente frío",
+          "roman": "fresco; moderadamente frío"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "مَائِلٌ إِلَى البُرُودَة؛ بَارِدٌ اِعْتِدَالًا",
+          "roman": "māʾilun ilā al-burūdah; bāridun iʿtidālan"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "צַנִּיר; קַר בְּמִידָה בֵּינוֹנִית",
+          "roman": "tsanir; qar bemidah beinonit",
+          "speech": "צַנִּיר; קַר בְּמִידָה בֵּינוֹנִית"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "COPY",
@@ -5530,27 +5531,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "副本；复制品",
+          "roman": "fùběn; fùzhìpǐn"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "प्रतिलिपि; नकल",
+          "roman": "pratilipi; nakal"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "copia; reproducción",
+          "roman": "copia; reproducción"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "نُسْخَة؛ صُورَةٌ مُطَابِقَة",
+          "roman": "nuskha; ṣūratun muṭābiqah"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "עֲתָק; הֶעְתֵּק",
+          "roman": "ʿataq; heʿteq",
+          "speech": "עֲתָק; הֶעְתֵּק"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "CORNER",
@@ -5564,27 +5566,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "角；线、边或棱相交形成的点或角度",
+          "roman": "jiǎo; xiàn, biān huò léng xiāngjiāo xíngchéng de diǎn huò jiǎodù"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "कोना; कोण",
+          "roman": "konā; koṇ"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "esquina; ángulo",
+          "roman": "esquina; ángulo"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "زَاوِيَة؛ رُكْن",
+          "roman": "zāwiyah; rukn"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "פִּנָּה; זָוִית",
+          "roman": "pinah; zavit",
+          "speech": "פִּנָּה; זָוִית"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "CORRECT",
@@ -5602,27 +5605,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "正确的；纠正",
+          "roman": "zhèngquè de; jiūzhèng"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "सही; ठीक करना",
+          "roman": "sahī; ṭhīk karnā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "correcto; corregir",
+          "roman": "correcto; corregir"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "صَحِيح؛ يُصَحِّح",
+          "roman": "ṣaḥīḥ; yuṣaḥḥiḥ"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "נָכוֹן; לְתַקֵּן",
+          "roman": "nakhon; letaqen",
+          "speech": "נָכוֹן; לְתַקֵּן"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "CORRECTION",
@@ -5636,27 +5640,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "更正；纠正错误的改动",
+          "roman": "gēngzhèng; jiūzhèng cuòwù de gǎidòng"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "सुधार; त्रुटि ठीक करने का बदलाव",
+          "roman": "sudhār; truṭi ṭhīk karne kā badlāv"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "corrección; cambio para corregir algo",
+          "roman": "corrección; cambio para corregir algo"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "تَصْحِيح؛ تَغْيِيرٌ لِإِصْلَاحِ خَطَأ",
+          "roman": "taṣḥīḥ; taghyīrun liʾiṣlāḥ khaṭaʾ"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "תִּיקּוּן; שִׁנּוּי לְתִיקּוּן טָעוּת",
+          "roman": "tiqun; shinui letiqun taʿut",
+          "speech": "תִּיקּוּן; שִׁנּוּי לְתִיקּוּן טָעוּת"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "CORRECTLY",
@@ -5670,27 +5675,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "正确地",
+          "roman": "zhèngquè de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "सही ढंग से",
+          "roman": "sahī ḍhaṅg se"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "correctamente",
+          "roman": "correctamente"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "بِشَكْلٍ صَحِيح",
+          "roman": "bishaklin ṣaḥīḥ"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "בְּצֹרֶךְ נָכוֹן",
+          "roman": "betsorekh nakhon",
+          "speech": "בְּצֹרֶךְ נָכוֹן"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "COUNT",
@@ -5704,27 +5710,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "计数；数出总数",
+          "roman": "jìshù; shǔchū zǒngshù"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "गिनना; कुल संख्या निकालना",
+          "roman": "ginnā; kul saṅkhyā nikālnā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "contar; calcular el total",
+          "roman": "contar; calcular el total"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يَعُدّ؛ يَحْسُبُ المَجْمُوع",
+          "roman": "yaʿudd; yaḥsubu al-majmūʿ"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לִסְפֹּר; לְחַשֵּׁב אֶת הַסַּךְ",
+          "roman": "lispor; leḥashev et hasakh",
+          "speech": "לִסְפֹּר; לְחַשֵּׁב אֶת הַסַּךְ"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "COUNTERCLOCKWISE",
@@ -5738,27 +5745,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "逆时针方向地",
+          "roman": "nìshízhēn fāngxiàng de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "घड़ी की सुइयों की विपरीत दिशा में",
+          "roman": "ghaṛī kī suiyoṃ kī viparīt diśā meṃ"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "en sentido contrario a las agujas del reloj",
+          "roman": "en sentido contrario a las agujas del reloj"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "عَكْسَ اتِّجَاهِ عَقَارِبِ السَّاعَة",
+          "roman": "ʿaksa ittijāhi ʿaqāribi as-sāʿah"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "נֶגֶד כִּוּוּן הַשָּׁעוֹן",
+          "roman": "neged kivun hashaʿon",
+          "speech": "נֶגֶד כִּוּוּן הַשָּׁעוֹן"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "CURVE",
@@ -5772,27 +5780,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "曲线；弯曲且没有角的形状",
+          "roman": "qūxiàn; wānqū qiě méiyǒu jiǎo de xíngzhuàng"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "वक्र; बिना कोण वाला मुड़ा हुआ आकार",
+          "roman": "vakra; binā koṇ vālā muṛā huā ākār"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "curva; forma doblada sin ángulos",
+          "roman": "curva; forma doblada sin ángulos"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "مُنْحَنًى؛ شَكْلٌ مَنْحَنٍ بِلَا زَوَايَا",
+          "roman": "munḥanan; shaklun munḥanin bilā zawāyā"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "עֲקוּמָה; צוּרָה כְּפוּפָה לְלֹא זָוִיּוֹת",
+          "roman": "ʿaqumah; tsurah kefufah lelo zaviyot",
+          "speech": "עֲקוּמָה; צוּרָה כְּפוּפָה לְלֹא זָוִיּוֹת"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "CUT",
@@ -5806,27 +5815,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "切开；用锋利工具去除",
+          "roman": "qiēkāi; yòng fēnglì gōngjù qùchú"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "काटना; धारदार औज़ार से हटाना",
+          "roman": "kāṭnā; dhārdār auzār se haṭānā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "cortar; quitar con una herramienta afilada",
+          "roman": "cortar; quitar con una herramienta afilada"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يَقْطَع؛ يُزِيلُ بِأَدَاةٍ حَادَّة",
+          "roman": "yaqṭaʿ; yuzīlu biʾadātin ḥāddah"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לִגְזֹר; לְהָסִיר בְּכֵלִי חַד",
+          "roman": "ligzor; lehasir bekheli ḥad",
+          "speech": "לִגְזֹר; לְהָסִיר בְּכֵלִי חַד"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "CYCLE",
@@ -5840,27 +5850,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "循环；完整的运行周期",
+          "roman": "xúnhuán; wánzhěng de yùnxíng zhōuqī"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "चक्र; संचालन का एक पूरा क्रम",
+          "roman": "cakra; saṃcālan kā ek pūrā kram"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "ciclo; secuencia completa de funcionamiento",
+          "roman": "ciclo; secuencia completa de funcionamiento"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "دَوْرَة؛ تَسَلْسُلٌ كَامِلٌ لِلتَّشْغِيل",
+          "roman": "dawrah; tasalsulun kāmilun lit-tashghīl"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "מַחְזוֹר; רֶצֶף פְּעֻלָּה מָלֵא",
+          "roman": "maḥzor; retsef peʿulah male",
+          "speech": "מַחְזוֹר; רֶצֶף פְּעֻלָּה מָלֵא"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "DAMAGE",
@@ -5874,27 +5885,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "损坏；造成状况恶化的事件所产生的结果",
+          "roman": "sǔnhuài; zàochéng zhuàngkuàng èhuà de shìjiàn suǒ chǎnshēng de jiéguǒ"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "क्षति; ऐसी घटना का परिणाम जिससे स्थिति बिगड़ती है",
+          "roman": "kṣati; aisī ghaṭnā kā pariṇām jisse sthiti bigaṛtī hai"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "daño; resultado de un suceso que deteriora algo",
+          "roman": "daño; resultado de un suceso que deteriora algo"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "ضَرَر؛ نَتِيجَةُ حَادِثٍ يُسَبِّبُ تَدَهْوُرَ الحَالَة",
+          "roman": "ḍarar; natījatu ḥādithin yusabbibu tadahwura al-ḥālah"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "נֵזֶק; תּוֹצָאָה שֶׁל אֵרוּעַ שֶׁמַּחְמִיר אֶת הַמַּצָּב",
+          "roman": "nezeq; totsaʾah shel erua shemaḥmir et hamatsav",
+          "speech": "נֵזֶק; תּוֹצָאָה שֶׁל אֵרוּעַ שֶׁמַּחְמִיר אֶת הַמַּצָּב"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "DAMAGED",
@@ -5908,27 +5920,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "损坏的；受到或可能受到损坏的",
+          "roman": "sǔnhuài de; shòudào huò kěnéng shòudào sǔnhuài de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "क्षतिग्रस्त; जिसे क्षति हुई हो या हो सकती हो",
+          "roman": "kṣatigrast; jise kṣati huī ho yā ho saktī ho"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "dañado; que tiene daños o puede sufrirlos",
+          "roman": "dañado; que tiene daños o puede sufrirlos"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "مَتَضَرِّر؛ تَعَرَّضَ لِلضَّرَرِ أَوْ قَدْ يَتَعَرَّضُ لَه",
+          "roman": "mutaḍarrir; taʿarraḍa liḍ-ḍarari aw qad yataʿarraḍu lah"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "פָּגוּם; שֶׁנִּפְגַּע אוֹ עָלוּל לְהִפָּגֵעַ",
+          "roman": "pagum; shenifgaʿ o ʿalul lehipagea",
+          "speech": "פָּגוּם; שֶׁנִּפְגַּע אוֹ עָלוּל לְהִפָּגֵעַ"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "DANGEROUS",
@@ -5942,27 +5955,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "危险的；可能造成伤害或危害健康的",
+          "roman": "wēixiǎn de; kěnéng zàochéng shānghài huò wēihài jiànkāng de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "खतरनाक; चोट या स्वास्थ्य को हानि पहुँचा सकने वाला",
+          "roman": "khatarनāk; coṭ yā svāsthya ko hāni pahuñcā sakne vālā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "peligroso; que puede causar lesiones o daños a la salud",
+          "roman": "peligroso; que puede causar lesiones o daños a la salud"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "خَطِير؛ قَدْ يُسَبِّبُ إِصَابَةً أَوْ ضَرَرًا لِلصِّحَّة",
+          "roman": "khaṭīr; qad yusabbibu iṣābatan aw ḍararan liṣ-ṣiḥḥah"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "מְסֻכָּן; עָלוּל לִגְרֹם לִפְצִיעָה אוֹ לְנֵזֶק לַבְּרִיאוּת",
+          "roman": "mesukan; ʿalul ligrom liftsiʿah o lenzeq labriʾut",
+          "speech": "מְסֻכָּן; עָלוּל לִגְרֹם לִפְצִיעָה אוֹ לְנֵזֶק לַבְּרִיאוּת"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "DATA",
@@ -5976,27 +5990,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "数据；已知事实；计算机使用的数字和符号",
+          "roman": "shùjù; yǐzhī shìshí; jìsuànjī shǐyòng de shùzì hé fúhào"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "आँकड़े; ज्ञात तथ्य; कंप्यूटर में प्रयुक्त संख्याएँ और संकेत",
+          "roman": "āṅkaṛe; gyāt tathya; kampyūṭar meṃ prayukt saṅkhyāeṃ aur saṅket"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "datos; hechos conocidos; números y símbolos usados por computadoras",
+          "roman": "datos; hechos conocidos; números y símbolos usados por computadoras"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "بَيَانَات؛ حَقَائِقُ مَعْرُوفَة؛ أَرْقَامٌ وَرُمُوزٌ تَسْتَخْدِمُهَا الحَوَاسِيب",
+          "roman": "bayānāt; ḥaqāʾiqu maʿrūfah; arqāmun wa-rumūzun tastakhdimuhā al-ḥawāsīb"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "נְתוּנִים; עוּבְדוֹת יְדוּעוֹת; מִסְפָּרִים וְסִימָנִים שֶׁמַּחְשֵׁב מִשְׁתַּמֵּשׁ בָּהֶם",
+          "roman": "netunim; ʿuvdot yeduʿot; misparim vesimanim shemaḥshev mishtamesh bahem",
+          "speech": "נְתוּנִים; עוּבְדוֹת יְדוּעוֹת; מִסְפָּרִים וְסִימָנִים שֶׁמַּחְשֵׁב מִשְׁתַּמֵּשׁ בָּהֶם"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "DATE",
@@ -6010,27 +6025,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "日期；事件发生的时间",
+          "roman": "rìqī; shìjiàn fāshēng de shíjiān"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "तिथि; घटना का समय",
+          "roman": "tithi; ghaṭnā kā samay"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "fecha; momento en que ocurre un suceso",
+          "roman": "fecha; momento en que ocurre un suceso"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "تَارِيخ؛ وَقْتُ حُدُوثِ حَدَث",
+          "roman": "tārīkh; waqtu ḥudūthi ḥadath"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "תַּאֲרִיךְ; הַזְּמַן שֶׁבּוֹ מִתְרַחֵשׁ אֵרוּעַ",
+          "roman": "taʾarikh; hazman shebo mitraḥesh erua",
+          "speech": "תַּאֲרִיךְ; הַזְּמַן שֶׁבּוֹ מִתְרַחֵשׁ אֵרוּעַ"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "DE-ENERGIZE",
@@ -6044,27 +6060,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "断电；切断电源",
+          "roman": "duàndiàn; qiēduàn diànyuán"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "विद्युत शक्ति हटाना; बिजली बंद करना",
+          "roman": "vidyut śakti haṭānā; bijlī band karnā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "desenergizar; quitar la alimentación eléctrica",
+          "roman": "desenergizar; quitar la alimentación eléctrica"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يَفْصِلُ الطَّاقَةَ الكَهْرَبَائِيَّة",
+          "roman": "yafṣilu aṭ-ṭāqata al-kahrabāʾiyyah"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לְנַתֵּק מֵהַזָּנָה חַשְׁמַלִּית; לְהָסִיר מֶתַח",
+          "roman": "lenateq mehazzanah ḥashmalit; lehasir metaḥ",
+          "speech": "לְנַתֵּק מֵהַזָּנָה חַשְׁמַלִּית; לְהָסִיר מֶתַח"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "DEACTIVATE",
@@ -6078,27 +6095,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "停用；使系统、功能或特性不能运行",
+          "roman": "tíngyòng; shǐ xìtǒng, gōngnéng huò tèxìng bùnéng yùnxíng"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "निष्क्रिय करना; प्रणाली या सुविधा को संचालन के लिए तैयार न रखना",
+          "roman": "niṣkriya karnā; praṇālī yā suvidhā ko saṃcālan ke liye taiyār na rakhnā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "desactivar; hacer que un sistema o función deje de estar listo para operar",
+          "roman": "desactivar; hacer que un sistema o función deje de estar listo para operar"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يُعَطِّل؛ يَجْعَلُ النِّظَامَ أَوِ الوَظِيفَةَ غَيْرَ جَاهِزَةٍ لِلْعَمَل",
+          "roman": "yuʿaṭṭil; yajʿalu an-niẓāma aw al-waẓīfata ghayra jāhizatin lil-ʿamal"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לְהַשְׁבִּית; לִמְנֹעַ מִמַּעֲרֶכֶת אוֹ מִתְּכוּנָה לִהְיוֹת מוּכָנָה לְהַפְעָלָה",
+          "roman": "lehashbit; limnoaʿ mimmaʿarekhet o mittkhunah lihyot mukhanah lehafʿalah",
+          "speech": "לְהַשְׁבִּית; לִמְנֹעַ מִמַּעֲרֶכֶת אוֹ מִתְּכוּנָה לִהְיוֹת מוּכָנָה לְהַפְעָלָה"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "DECISION",
@@ -6112,27 +6130,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "决定；思考问题后得出的结果",
+          "roman": "juédìng; sīkǎo wèntí hòu déchū de jiéguǒ"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "निर्णय; समस्या पर विचार करने के बाद निकला निष्कर्ष",
+          "roman": "nirṇay; samasyā par vicār karne ke bād niklā niṣkarṣ"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "decisión; resultado de pensar en un problema",
+          "roman": "decisión; resultado de pensar en un problema"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "قَرَار؛ نَتِيجَةُ التَّفْكِيرِ فِي مُشْكِلَة",
+          "roman": "qarār; natījatu at-tafkīri fī mushkilah"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "הַחְלָטָה; תּוֹצָאָה שֶׁל מַחְשָׁבָה עַל בְּעָיָה",
+          "roman": "haḥlatah; totsaʾah shel maḥshavah ʿal beʿayah",
+          "speech": "הַחְלָטָה; תּוֹצָאָה שֶׁל מַחְשָׁבָה עַל בְּעָיָה"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "DECREASE",
@@ -6146,27 +6165,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "减少；变小或降低",
+          "roman": "jiǎnshǎo; biànxiǎo huò jiàngdī"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "कम करना; कम होना",
+          "roman": "kam karnā; kam honā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "disminuir; reducir",
+          "roman": "disminuir; reducir"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يُقَلِّل؛ يَنْخَفِض",
+          "roman": "yuqallil; yankha fiḍ"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לְהַפְחִית; לִפְחוֹת",
+          "roman": "lehafḥit; lifḥot",
+          "speech": "לְהַפְחִית; לִפְחוֹת"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "DEDICATED",
@@ -6180,27 +6200,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "专用的；只用于一个目的",
+          "roman": "zhuānyòng de; zhǐ yòngyú yí ge mùdì"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "समर्पित; केवल एक उद्देश्य के लिए उपयोग किया जाने वाला",
+          "roman": "samarpit; keval ek uddeśya ke liye upayog kiyā jāne vālā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "dedicado; usado para un solo propósito",
+          "roman": "dedicado; usado para un solo propósito"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "مُخَصَّص؛ يُسْتَخْدَمُ لِغَرَضٍ وَاحِد",
+          "roman": "mukhaṣṣaṣ; yustakhdamu ligharaḍin wāḥid"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "מְיֻעָד; מְשַׁמֵּשׁ לְמַטָּרָה אַחַת בִּלְבַד",
+          "roman": "meyuʿad; meshammesh lematara aḥat bilvad",
+          "speech": "מְיֻעָד; מְשַׁמֵּשׁ לְמַטָּרָה אַחַת בִּלְבַד"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "DEEP",
@@ -6214,27 +6235,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "深的；具有规定的深度",
+          "roman": "shēn de; jùyǒu guīdìng de shēndù"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "गहरा; निर्दिष्ट गहराई वाला",
+          "roman": "gahrā; nirdiṣṭ gahrāī vālā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "profundo; que tiene una profundidad especificada",
+          "roman": "profundo; que tiene una profundidad especificada"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "عَمِيق؛ ذُو عُمْقٍ مُحَدَّد",
+          "roman": "ʿamīq; dhū ʿumqin muḥaddad"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "עָמוֹק; בַּעַל עֹמֶק מוּגְדָּר",
+          "roman": "ʿamoq; baʿal ʿomeq mugdar",
+          "speech": "עָמוֹק; בַּעַל עֹמֶק מוּגְדָּר"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "DEFECTIVE",
@@ -6248,27 +6270,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "有缺陷的；不能正常运行的",
+          "roman": "yǒu quēxiàn de; bùnéng zhèngcháng yùnxíng de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "दोषपूर्ण; संचालन के योग्य नहीं",
+          "roman": "doṣpūrṇ; saṃcālan ke yogya nahīṃ"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "defectuoso; no apto para funcionar",
+          "roman": "defectuoso; no apto para funcionar"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "مَعِيب؛ غَيْرُ صَالِحٍ لِلْعَمَل",
+          "roman": "maʿīb; ghayru ṣāliḥin lil-ʿamal"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "פָּגוּם; לֹא כָּשִׁיר לְהַפְעָלָה",
+          "roman": "pagum; lo kashir lehafʿalah",
+          "speech": "פָּגוּם; לֹא כָּשִׁיר לְהַפְעָלָה"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "DEFLATE",
@@ -6282,27 +6305,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "放气；因减压而缩小",
+          "roman": "fàngqì; yīn jiǎnyā ér suōxiǎo"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "हवा निकालना; दबाव कम होने से छोटा होना",
+          "roman": "havā nikālnā; dabāv kam hone se choṭā honā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "desinflar; reducirse por despresurización",
+          "roman": "desinflar; reducirse por despresurización"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يُفَرِّغُ الهَوَاء؛ يَنْكَمِشُ بِسَبَبِ خَفْضِ الضَّغْط",
+          "roman": "yufarrighu al-hawāʾ; yankamishu bisababi khafḍi aḍ-ḍaghṭ"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לְרַוקֵן אֲוִיר; לְהִתְכַּוֵּץ בִּגְלַל הוֹרָדַת לַחַץ",
+          "roman": "leroqen avir; lehitkavets biglal horadat laḥats",
+          "speech": "לְרַוקֵן אֲוִיר; לְהִתְכַּוֵּץ בִּגְלַל הוֹרָדַת לַחַץ"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "DEFUEL",
@@ -6316,27 +6340,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "排出燃料；移除燃油",
+          "roman": "páichū ránliào; yíchú rányóu"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "ईंधन निकालना",
+          "roman": "īndhan nikālnā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "extraer el combustible; retirar el combustible",
+          "roman": "extraer el combustible; retirar el combustible"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يُفْرِغُ الوُقُود؛ يُزِيلُ الوُقُود",
+          "roman": "yufrighu al-wuqūd; yuzīlu al-wuqūd"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לְרַוקֵן דֶּלֶק; לְהוֹצִיא דֶּלֶק",
+          "roman": "leroqen de-leq; lehotsi de-leq",
+          "speech": "לְרַוקֵן דֶּלֶק; לְהוֹצִיא דֶּלֶק"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "DEPLOY",
