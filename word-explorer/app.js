@@ -14,8 +14,26 @@ function uniq(a){return [...new Set(a.map(x=>String(x||"").trim()).filter(Boolea
 function busy(v){$("#search-button").disabled=v;$("#search-button").textContent=v?"Looking…":"Explore ↗";$("#loading").hidden=!v;if(v){$("#empty-state").hidden=true;$("#result").hidden=true;$("#error").hidden=true}}
 let dictionaryPromise=null;
 async function loadDictionary(){
-  if(!dictionaryPromise) dictionaryPromise=fetch("data/ste-dictionary.json").then(r=>{if(!r.ok)throw Error("The local STE dictionary could not be loaded.");return r.json()}).then(d=>{const el=$("#dictionary-status");if(el)el.textContent=d.uniqueHeadwordCount+" headwords · "+d.approvedEntryCount+" approved records · "+d.translatedHeadwords+" draft translations";return d});
-  return dictionaryPromise.then(d=>{renderWordList(d.entries);return d;});
+  if(!dictionaryPromise) dictionaryPromise=(async()=>{
+    const controller=new AbortController();
+    const timeout=setTimeout(()=>controller.abort(),20000);
+    try{
+      const url=new URL("/word-explorer/data/ste-dictionary.json?v=20261206",location.origin);
+      const response=await fetch(url,{cache:"no-store",signal:controller.signal});
+      if(!response.ok)throw Error("Dictionary request failed (HTTP "+response.status+").");
+      const data=await response.json();
+      if(!Array.isArray(data.entries)||!data.entries.length)throw Error("The dictionary file has no word entries.");
+      const el=$("#dictionary-status");
+      if(el)el.textContent=data.uniqueHeadwordCount+" headwords · "+data.approvedEntryCount+" approved records · "+data.translatedHeadwords+" draft translations";
+      return data;
+    }catch(error){
+      const message=error.name==="AbortError"?"The dictionary request timed out after 20 seconds.":"Dictionary load failed: "+(error.message||"unknown error");
+      const el=$("#dictionary-status");
+      if(el)el.textContent=message;
+      throw error;
+    }finally{clearTimeout(timeout)}
+  })().catch(error=>{dictionaryPromise=null;throw error});
+  return dictionaryPromise.then(data=>{renderWordList(data.entries);return data;});
 }
 let activeLetter="all";
 let browseView="table";
