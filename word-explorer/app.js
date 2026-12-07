@@ -17,7 +17,9 @@ async function loadDictionary(){
   if(!dictionaryPromise) dictionaryPromise=fetch("data/ste-dictionary.json").then(r=>{if(!r.ok)throw Error("The local STE dictionary could not be loaded.");return r.json()}).then(d=>{const el=$("#dictionary-status");if(el)el.textContent=d.uniqueHeadwordCount+" headwords · "+d.approvedEntryCount+" approved records · "+d.translatedHeadwords+" draft translations";return d});
   return dictionaryPromise.then(d=>{renderWordList(d.entries);return d;});
 }
-let activeLetter="all";\nlet browseView="table";\nlet tableSort={key:"word",direction:1};
+let activeLetter="all";
+let browseView="table";
+let tableSort={key:"word",direction:1};
 function renderWordList(entries){
  const sorted=[...entries].sort((a,b)=>a.word.localeCompare(b.word));
  const letters=[...new Set(sorted.map(x=>x.word[0].toUpperCase()))].sort();
