@@ -3,10 +3,10 @@
   "issue": 9,
   "date": "2025-01-15",
   "source": "User-provided ASD-STE100 Issue 9 PDF",
-  "scope": "All 875 approved dictionary records are imported and grouped under 801 unique headwords. Each sense has its approved part of speech and meaning. Existing translations are model-generated and unreviewed. Other translations are pending.",
+  "scope": "All 875 approved dictionary records are imported and grouped under 801 unique headwords. 15 headwords have draft translations. Other translations are pending.",
   "approvedEntryCount": 875,
   "uniqueHeadwordCount": 801,
-  "translatedHeadwords": 795,
+  "translatedHeadwords": 15,
   "languages": [
     "zh-CN",
     "hi",
@@ -327,7 +327,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ACCIDENTALLY",
@@ -361,7 +361,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ACCURATE",
@@ -430,7 +430,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ACROSS",
@@ -674,7 +674,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ADJUST",
@@ -708,7 +708,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ADJUSTABLE",
@@ -742,7 +742,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ADJUSTMENT",
@@ -776,7 +776,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "AFT",
@@ -814,7 +814,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "AFT OF",
@@ -848,7 +848,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "AFTER",
@@ -886,7 +886,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "AGAIN",
@@ -920,7 +920,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "AGAINST",
@@ -954,7 +954,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "AGENT",
@@ -988,7 +988,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "AGREE",
@@ -1022,7 +1022,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "AID",
@@ -1056,7 +1056,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "AIRBORNE",
@@ -1090,7 +1090,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "AIRFLOW",
@@ -1124,7 +1124,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ALIGN",
@@ -1158,7 +1158,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ALL",
@@ -1192,7 +1192,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ALMOST",
@@ -1226,7 +1226,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ALONG",
@@ -1260,7 +1260,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ALSO",
@@ -1294,7 +1294,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ALTERNATIVE",
@@ -1332,7 +1332,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ALTHOUGH",
@@ -1366,7 +1366,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ALWAYS",
@@ -1400,7 +1400,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "AN",
@@ -1434,7 +1434,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ANALOG",
@@ -1468,7 +1468,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "AND",
@@ -1502,7 +1502,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ANGULAR",
@@ -1536,7 +1536,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "APART",
@@ -1570,7 +1570,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "APPLICABLE",
@@ -1604,7 +1604,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "APPLY",
@@ -1638,7 +1638,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "APPROVAL",
@@ -1672,7 +1672,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "APPROVED",
@@ -1706,7 +1706,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "APPROXIMATE",
@@ -1740,7 +1740,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "APPROXIMATELY",
@@ -1774,7 +1774,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "AREA",
@@ -1808,7 +1808,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ARM",
@@ -1842,7 +1842,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "AROUND",
@@ -1876,7 +1876,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ARROW",
@@ -1910,7 +1910,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "AS",
@@ -1944,7 +1944,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ASSEMBLE",
@@ -1978,7 +1978,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ASSEMBLY",
@@ -2012,7 +2012,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "AT",
@@ -2046,7 +2046,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ATTACH",
@@ -2080,7 +2080,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "AUTHORITY",
@@ -2114,7 +2114,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "AUTOMATIC",
@@ -2148,7 +2148,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "AUTOMATICALLY",
@@ -2182,7 +2182,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "AUXILIARY",
@@ -2216,7 +2216,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "AVAILABLE",
@@ -2250,7 +2250,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "AWAY FROM",
@@ -2284,7 +2284,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "AXIAL",
@@ -2318,7 +2318,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "AXIALLY",
@@ -2352,7 +2352,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BACK",
@@ -2386,7 +2386,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BAD",
@@ -2420,7 +2420,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BALANCE",
@@ -2454,7 +2454,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BARE",
@@ -2488,7 +2488,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BASIC",
@@ -2522,7 +2522,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BE",
@@ -2556,7 +2556,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BECAUSE",
@@ -2590,7 +2590,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BECAUSE OF",
@@ -2624,7 +2624,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BECOME",
@@ -2658,7 +2658,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BEFORE",
@@ -2696,7 +2696,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BEHIND",
@@ -2730,7 +2730,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BELOW",
@@ -2764,7 +2764,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BEND",
@@ -2802,7 +2802,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BETWEEN",
@@ -2836,7 +2836,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BLEED",
@@ -2870,7 +2870,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BLOCKAGE",
@@ -2904,7 +2904,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BLOCKED",
@@ -2938,7 +2938,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BLOW",
@@ -2972,7 +2972,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BLUNT",
@@ -3006,7 +3006,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BOND",
@@ -3044,7 +3044,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BOTTOM",
@@ -3082,7 +3082,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BREAK",
@@ -3116,7 +3116,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BREATHE",
@@ -3150,7 +3150,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BRIGHT",
@@ -3184,7 +3184,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BRIGHTLY",
@@ -3218,7 +3218,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BUBBLE",
@@ -3252,7 +3252,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BURN",
@@ -3286,7 +3286,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BUT",
@@ -3320,7 +3320,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BY",
@@ -3354,7 +3354,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "BYPASS",
@@ -3388,7 +3388,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CALCULATE",
@@ -3422,7 +3422,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CALIBRATE",
@@ -3456,7 +3456,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CALIBRATION",
@@ -3490,7 +3490,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CAN",
@@ -3524,7 +3524,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CANCEL",
@@ -3558,7 +3558,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CANNOT",
@@ -3592,7 +3592,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CAPACITY",
@@ -3626,7 +3626,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CAREFUL",
@@ -3660,7 +3660,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CAREFULLY",
@@ -3694,7 +3694,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CATCH",
@@ -3728,7 +3728,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CAUSE",
@@ -3766,7 +3766,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CHANGE",
@@ -3804,7 +3804,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CHARGE",
@@ -3838,7 +3838,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CHECK",
@@ -3872,7 +3872,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CHEMICAL",
@@ -3906,7 +3906,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CHEMICALLY",
@@ -3940,7 +3940,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CIRCULAR",
@@ -3974,7 +3974,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CLEAN",
@@ -4012,7 +4012,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CLEAR",
@@ -4046,7 +4046,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CLEARANCE",
@@ -4080,7 +4080,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CLEARLY",
@@ -4114,7 +4114,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CLICK",
@@ -4148,7 +4148,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CLOCKWISE",
@@ -4182,7 +4182,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CLOGGED",
@@ -4216,7 +4216,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CLOSE",
@@ -4250,7 +4250,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CODE",
@@ -4284,7 +4284,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "COIL",
@@ -4318,7 +4318,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "COLD",
@@ -4352,7 +4352,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "COLLECT",
@@ -4386,7 +4386,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "COLOR",
@@ -4420,7 +4420,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "COME",
@@ -4454,7 +4454,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "COME ON",
@@ -4488,7 +4488,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "COMMUNICATION",
@@ -4522,7 +4522,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "COMPARE",
@@ -4556,7 +4556,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "COMPATIBLE",
@@ -4590,7 +4590,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "COMPLETE",
@@ -4624,7 +4624,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "COMPLETED",
@@ -4658,7 +4658,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "COMPONENT",
@@ -4692,7 +4692,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "COMPRESS",
@@ -4726,7 +4726,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CONCENTRATION",
@@ -4760,7 +4760,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CONCENTRIC",
@@ -4794,7 +4794,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CONDENSATION",
@@ -4828,7 +4828,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CONDITION",
@@ -4862,7 +4862,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CONNECT",
@@ -4896,7 +4896,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CONNECTION",
@@ -4930,7 +4930,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CONSTANT",
@@ -4964,7 +4964,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CONSTANTLY",
@@ -4998,7 +4998,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CONTACT",
@@ -5032,7 +5032,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CONTAIN",
@@ -5066,7 +5066,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CONTAINER",
@@ -5100,7 +5100,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CONTAMINATION",
@@ -5134,7 +5134,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CONTENTS",
@@ -5168,7 +5168,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CONTINUE",
@@ -5202,7 +5202,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CONTINUOUS",
@@ -5236,7 +5236,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CONTINUOUSLY",
@@ -5270,7 +5270,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CONTOUR",
@@ -5304,7 +5304,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CONTROL",
@@ -5342,7 +5342,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "COOL",
@@ -5376,7 +5376,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "COPY",
@@ -5410,7 +5410,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CORNER",
@@ -5444,7 +5444,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CORRECT",
@@ -5482,7 +5482,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CORRECTION",
@@ -5516,7 +5516,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CORRECTLY",
@@ -5550,7 +5550,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "COUNT",
@@ -5584,7 +5584,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "COUNTERCLOCKWISE",
@@ -5652,7 +5652,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CUT",
@@ -5686,7 +5686,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "CYCLE",
@@ -5720,7 +5720,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DAMAGE",
@@ -5754,7 +5754,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DAMAGED",
@@ -5788,7 +5788,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DANGEROUS",
@@ -5822,7 +5822,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DATA",
@@ -5856,7 +5856,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DATE",
@@ -5890,7 +5890,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DE-ENERGIZE",
@@ -5924,7 +5924,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DEACTIVATE",
@@ -5958,7 +5958,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DECISION",
@@ -5992,7 +5992,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DECREASE",
@@ -6026,7 +6026,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DEDICATED",
@@ -6060,7 +6060,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DEEP",
@@ -6094,7 +6094,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DEFECTIVE",
@@ -6128,7 +6128,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DEFLATE",
@@ -6162,7 +6162,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DEFUEL",
@@ -6196,7 +6196,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DEPLOY",
@@ -6230,7 +6230,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DEPTH",
@@ -6264,7 +6264,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DETERIORATION",
@@ -6298,7 +6298,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DEVICE",
@@ -6332,7 +6332,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DIAGONALLY",
@@ -6366,7 +6366,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DIFFERENCE",
@@ -6400,7 +6400,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DIFFERENT",
@@ -6434,7 +6434,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DIFFERENTLY",
@@ -6468,7 +6468,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DIGITAL",
@@ -6502,7 +6502,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DIGITALLY",
@@ -6536,7 +6536,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DIM",
@@ -6570,7 +6570,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DIMENSION",
@@ -6604,7 +6604,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DIMLY",
@@ -6638,7 +6638,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DIRECTION",
@@ -6672,7 +6672,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DIRECTLY",
@@ -6706,7 +6706,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DIRTY",
@@ -6740,7 +6740,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DISARM",
@@ -6774,7 +6774,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DISASSEMBLE",
@@ -6808,7 +6808,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DISCARD",
@@ -6842,7 +6842,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DISCONNECT",
@@ -6876,7 +6876,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DISENGAGE",
@@ -6910,7 +6910,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DISPLAY",
@@ -6944,7 +6944,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DISTANCE",
@@ -6978,7 +6978,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DIVIDE",
@@ -7012,7 +7012,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DO",
@@ -7046,7 +7046,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DOWN",
@@ -7088,7 +7088,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DOWNSTREAM",
@@ -7126,7 +7126,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DRAIN",
@@ -7160,7 +7160,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DRINK",
@@ -7194,7 +7194,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DROP",
@@ -7228,7 +7228,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DRY",
@@ -7266,7 +7266,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "DURING",
@@ -7300,7 +7300,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "EACH",
@@ -7338,7 +7338,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "EACH OTHER",
@@ -7372,7 +7372,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "EASILY",
@@ -7406,7 +7406,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "EASY",
@@ -7440,7 +7440,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "EAT",
@@ -7474,7 +7474,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "EDGE",
@@ -7508,7 +7508,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "EFFECT",
@@ -7542,7 +7542,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "EJECT",
@@ -7576,7 +7576,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ELECTRIC",
@@ -7610,7 +7610,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ELECTRICAL",
@@ -7644,7 +7644,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ELECTRICALLY",
@@ -7678,7 +7678,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ELECTROMAGNETIC",
@@ -7780,7 +7780,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "EMERGENCY",
@@ -7814,7 +7814,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "EMPTY",
@@ -7848,7 +7848,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "END",
@@ -7882,7 +7882,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ENERGIZE",
@@ -7916,7 +7916,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ENGAGE",
@@ -7950,7 +7950,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ENTRANCE",
@@ -7984,7 +7984,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ENTRY",
@@ -8018,7 +8018,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "EQUAL",
@@ -8052,7 +8052,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "EQUALLY",
@@ -8086,7 +8086,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "EQUIPMENT",
@@ -8120,7 +8120,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "EQUIVALENT",
@@ -8158,7 +8158,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ERASE",
@@ -8192,7 +8192,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ERROR",
@@ -8226,7 +8226,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ESTIMATE",
@@ -8260,7 +8260,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "EXAMINE",
@@ -8294,7 +8294,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "EXAMPLE",
@@ -8328,7 +8328,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "EXHAUST",
@@ -8362,7 +8362,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "EXIT",
@@ -8396,7 +8396,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "EXPAND",
@@ -8430,7 +8430,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "EXPIRED",
@@ -8464,7 +8464,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "EXPLOSION",
@@ -8498,7 +8498,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "EXPLOSIVE",
@@ -8532,7 +8532,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "EXTEND",
@@ -8566,7 +8566,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "EXTENSION",
@@ -8600,7 +8600,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "EXTERNAL",
@@ -8634,7 +8634,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "EXTERNALLY",
@@ -8668,7 +8668,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "EXTINGUISH",
@@ -8702,7 +8702,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FACE",
@@ -8736,7 +8736,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FACT",
@@ -8770,7 +8770,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FALL",
@@ -8804,7 +8804,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FAR",
@@ -8838,7 +8838,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FAST",
@@ -8872,7 +8872,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FEATHER",
@@ -8906,7 +8906,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FEEL",
@@ -8940,7 +8940,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FILL",
@@ -8974,7 +8974,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FILTERED",
@@ -9008,7 +9008,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FIND",
@@ -9042,7 +9042,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FINISH",
@@ -9076,7 +9076,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FIRE",
@@ -9114,7 +9114,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FIRST",
@@ -9148,7 +9148,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FIT",
@@ -9182,7 +9182,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FLAME",
@@ -9216,7 +9216,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FLAMMABLE",
@@ -9250,7 +9250,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FLANGE",
@@ -9284,7 +9284,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FLASH",
@@ -9318,7 +9318,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FLAT",
@@ -9352,7 +9352,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FLEXIBLE",
@@ -9386,7 +9386,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FLIGHT",
@@ -9420,7 +9420,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FLOW",
@@ -9458,7 +9458,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FLUID",
@@ -9492,7 +9492,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FLUSH",
@@ -9530,7 +9530,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FOLD",
@@ -9564,7 +9564,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FOLLOW",
@@ -9598,7 +9598,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FOR",
@@ -9632,7 +9632,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FOR EXAMPLE",
@@ -9666,7 +9666,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FORWARD",
@@ -9704,7 +9704,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FORWARD OF",
@@ -9738,7 +9738,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FREE",
@@ -9772,7 +9772,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FREELY",
@@ -9806,7 +9806,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FREEZE",
@@ -9840,7 +9840,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FREQUENT",
@@ -9874,7 +9874,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FREQUENTLY",
@@ -9908,7 +9908,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FROM",
@@ -9942,7 +9942,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FRONT",
@@ -9980,7 +9980,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FULL",
@@ -10014,7 +10014,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FULLY",
@@ -10048,7 +10048,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "FUNCTION",
@@ -10082,7 +10082,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "GAS",
@@ -10116,7 +10116,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "GENERAL",
@@ -10150,7 +10150,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "GET",
@@ -10184,7 +10184,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "GIVE",
@@ -10218,7 +10218,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "GLOSSY",
@@ -10252,7 +10252,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "GO",
@@ -10286,7 +10286,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "GO OFF",
@@ -10320,7 +10320,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "GOOD",
@@ -10354,7 +10354,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "GRADUALLY",
@@ -10388,7 +10388,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "GROOVE",
@@ -10422,7 +10422,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "GROUND",
@@ -10460,7 +10460,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "GROUP",
@@ -10494,7 +10494,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "HANG",
@@ -10528,7 +10528,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "HARD",
@@ -10562,7 +10562,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "HAVE",
@@ -10596,7 +10596,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "HEAD",
@@ -10630,7 +10630,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "HEAR",
@@ -10664,7 +10664,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "HEAT",
@@ -10698,7 +10698,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "HEAVY",
@@ -10732,7 +10732,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "HEIGHT",
@@ -10766,7 +10766,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "HELP",
@@ -10800,7 +10800,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "HERE",
@@ -10834,7 +10834,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "HIGH",
@@ -10868,7 +10868,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "HIT",
@@ -10902,7 +10902,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "HOLD",
@@ -10936,7 +10936,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "HOLE",
@@ -10970,7 +10970,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "HORIZONTAL",
@@ -11004,7 +11004,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "HORIZONTALLY",
@@ -11038,7 +11038,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "HOT",
@@ -11072,7 +11072,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "HOW",
@@ -11106,7 +11106,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "HYDRAULIC",
@@ -11140,7 +11140,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "HYDRAULICALLY",
@@ -11174,7 +11174,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "IDENTIFICATION",
@@ -11208,7 +11208,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "IDENTIFY",
@@ -11242,7 +11242,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "IF",
@@ -11276,7 +11276,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "IGNORE",
@@ -11310,7 +11310,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ILLUMINATE",
@@ -11344,7 +11344,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "IMMEDIATELY",
@@ -11378,7 +11378,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "IMPORTANT",
@@ -11412,7 +11412,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "IN",
@@ -11450,7 +11450,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "IN FRONT OF",
@@ -11484,7 +11484,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "IN PROGRESS",
@@ -11518,7 +11518,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INBOARD",
@@ -11556,7 +11556,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INBOARD OF",
@@ -11590,7 +11590,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INCIDENT",
@@ -11624,7 +11624,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INCLUDE",
@@ -11658,7 +11658,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INCORRECT",
@@ -11692,7 +11692,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INCORRECTLY",
@@ -11726,7 +11726,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INCREASE",
@@ -11760,7 +11760,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INCREMENT",
@@ -11794,7 +11794,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INDEPENDENTLY",
@@ -11828,7 +11828,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INDICATION",
@@ -11862,7 +11862,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INFLATE",
@@ -11896,7 +11896,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INFORMATION",
@@ -11930,7 +11930,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INITIAL",
@@ -11964,7 +11964,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INITIALLY",
@@ -11998,7 +11998,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INJURY",
@@ -12032,7 +12032,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INNER",
@@ -12066,7 +12066,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INPUT",
@@ -12100,7 +12100,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INSPECTION",
@@ -12134,7 +12134,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INSTALL",
@@ -12168,7 +12168,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INSTALLATION",
@@ -12202,7 +12202,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INSTRUCTION",
@@ -12236,7 +12236,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INSTRUMENT",
@@ -12270,7 +12270,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INSULATION",
@@ -12304,7 +12304,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INTENSITY",
@@ -12338,7 +12338,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INTERCHANGE",
@@ -12372,7 +12372,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INTERCHANGEABLE",
@@ -12440,7 +12440,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INTERMITTENT",
@@ -12474,7 +12474,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INTERMITTENTLY",
@@ -12508,7 +12508,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INTERNAL",
@@ -12542,7 +12542,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INTERNALLY",
@@ -12576,7 +12576,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INTERVAL",
@@ -12610,7 +12610,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INTO",
@@ -12644,7 +12644,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "INVESTIGATION",
@@ -12678,7 +12678,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "IRREGULAR",
@@ -12712,7 +12712,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "IRREGULARLY",
@@ -12746,7 +12746,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ISOLATE",
@@ -12780,7 +12780,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "IT",
@@ -12814,7 +12814,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ITEM",
@@ -12848,7 +12848,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ITS",
@@ -12882,7 +12882,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "JOINT",
@@ -12916,7 +12916,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "KEEP",
@@ -12950,7 +12950,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "KILL",
@@ -12984,7 +12984,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "KNOW",
@@ -13018,7 +13018,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LAMINATED",
@@ -13052,7 +13052,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LAMINATION",
@@ -13086,7 +13086,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LARGE",
@@ -13120,7 +13120,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LAST",
@@ -13158,7 +13158,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LATCH",
@@ -13192,7 +13192,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LATERAL",
@@ -13226,7 +13226,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LATERALLY",
@@ -13260,7 +13260,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LAYER",
@@ -13294,7 +13294,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LEAK",
@@ -13328,7 +13328,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LEAKAGE",
@@ -13362,7 +13362,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LEFT",
@@ -13396,7 +13396,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LENGTH",
@@ -13430,7 +13430,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LESS",
@@ -13464,7 +13464,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LET",
@@ -13498,7 +13498,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LEVEL",
@@ -13536,7 +13536,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LIFE",
@@ -13570,7 +13570,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LIFT",
@@ -13604,7 +13604,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LIGHT",
@@ -13638,7 +13638,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LIGHTING",
@@ -13672,7 +13672,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LIGHTLY",
@@ -13706,7 +13706,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LIMIT",
@@ -13740,7 +13740,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LINEAR",
@@ -13774,7 +13774,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LINEARLY",
@@ -13808,7 +13808,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LIQUID",
@@ -13846,7 +13846,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LISTEN",
@@ -13880,7 +13880,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LIVE",
@@ -13914,7 +13914,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LOCAL",
@@ -13948,7 +13948,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LOCALLY",
@@ -13982,7 +13982,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LOCATION",
@@ -14016,7 +14016,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LOCK",
@@ -14050,7 +14050,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LONG",
@@ -14084,7 +14084,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LONGITUDINAL",
@@ -14118,7 +14118,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LOOK",
@@ -14152,7 +14152,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LOOP",
@@ -14186,7 +14186,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LOOSE",
@@ -14220,7 +14220,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LOOSELY",
@@ -14254,7 +14254,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LOOSEN",
@@ -14288,7 +14288,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LOW",
@@ -14322,7 +14322,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LOWER",
@@ -14356,7 +14356,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "LUBRICATE",
@@ -14390,7 +14390,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MAGNETIC",
@@ -14424,7 +14424,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MAGNETICALLY",
@@ -14458,7 +14458,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MAINTENANCE",
@@ -14492,7 +14492,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MAKE",
@@ -14526,7 +14526,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MAKE SURE",
@@ -14560,7 +14560,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MALFUNCTION",
@@ -14594,7 +14594,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MANDATORY",
@@ -14628,7 +14628,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MANUAL",
@@ -14666,7 +14666,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MANUALLY",
@@ -14700,7 +14700,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MANY",
@@ -14734,7 +14734,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MARK",
@@ -14768,7 +14768,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MASS",
@@ -14802,7 +14802,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MATERIAL",
@@ -14836,7 +14836,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MATING",
@@ -14870,7 +14870,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MAXIMUM",
@@ -14908,7 +14908,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MEASURE",
@@ -14942,7 +14942,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MECHANICAL",
@@ -14976,7 +14976,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MECHANICALLY",
@@ -15010,7 +15010,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MECHANISM",
@@ -15044,7 +15044,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MEDICAL",
@@ -15078,7 +15078,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MELT",
@@ -15112,7 +15112,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "METHOD",
@@ -15146,7 +15146,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MIDDLE",
@@ -15184,7 +15184,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MINIMUM",
@@ -15222,7 +15222,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MINUS",
@@ -15256,7 +15256,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MISSING",
@@ -15290,7 +15290,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MIX",
@@ -15324,7 +15324,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MIXTURE",
@@ -15358,7 +15358,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MOBILE",
@@ -15392,7 +15392,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MODE",
@@ -15426,7 +15426,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MODERATE",
@@ -15460,7 +15460,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MODERATELY",
@@ -15494,7 +15494,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MOIST",
@@ -15528,7 +15528,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MOMENTARILY",
@@ -15562,7 +15562,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MONITOR",
@@ -15596,7 +15596,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MOOR",
@@ -15630,7 +15630,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MORE",
@@ -15668,7 +15668,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MOST",
@@ -15706,7 +15706,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MOVABLE",
@@ -15740,7 +15740,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MOVE",
@@ -15774,7 +15774,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MOVEMENT",
@@ -15808,7 +15808,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MUCH",
@@ -15846,7 +15846,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MULTIPLY",
@@ -15880,7 +15880,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "MUST",
@@ -15914,7 +15914,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "NAME",
@@ -15948,7 +15948,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "NEAR",
@@ -15986,7 +15986,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "NECESSARY",
@@ -16020,7 +16020,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "NEUTRAL",
@@ -16054,7 +16054,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "NEW",
@@ -16088,7 +16088,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "NEXT",
@@ -16122,7 +16122,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "NO",
@@ -16160,7 +16160,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "NOISE",
@@ -16194,7 +16194,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "NONE",
@@ -16228,7 +16228,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "NOSE",
@@ -16262,7 +16262,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "NOT",
@@ -16296,7 +16296,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "NOTCH",
@@ -16330,7 +16330,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "NUMBER",
@@ -16364,7 +16364,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "OBEY",
@@ -16398,7 +16398,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "OBJECT",
@@ -16432,7 +16432,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "OCCUR",
@@ -16466,7 +16466,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "OF",
@@ -16504,7 +16504,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "OFF",
@@ -16546,7 +16546,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ON",
@@ -16588,7 +16588,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ONE",
@@ -16622,7 +16622,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ONLY",
@@ -16660,7 +16660,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ONTO",
@@ -16694,7 +16694,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "OPEN",
@@ -16732,7 +16732,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "OPENING",
@@ -16766,7 +16766,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "OPERATE",
@@ -16800,7 +16800,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "OPERATION",
@@ -16834,7 +16834,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "OPPOSITE",
@@ -16872,7 +16872,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "OPTIONAL",
@@ -16906,7 +16906,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "OR",
@@ -16940,7 +16940,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "OTHER",
@@ -16978,7 +16978,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "OUT",
@@ -17016,7 +17016,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "OUT OF",
@@ -17050,7 +17050,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "OUTBOARD",
@@ -17088,7 +17088,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "OUTBOARD OF",
@@ -17122,7 +17122,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "OUTDOORS",
@@ -17156,7 +17156,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "OUTER",
@@ -17190,7 +17190,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "OUTPUT",
@@ -17224,7 +17224,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "OVERBOARD",
@@ -17258,7 +17258,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "OVERLAP",
@@ -17292,7 +17292,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "OVERRIDE",
@@ -17326,7 +17326,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PAINT",
@@ -17360,7 +17360,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PAIR",
@@ -17394,7 +17394,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PARALLEL",
@@ -17428,7 +17428,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PARK",
@@ -17462,7 +17462,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PART",
@@ -17496,7 +17496,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PARTICLE",
@@ -17530,7 +17530,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PASTE",
@@ -17564,7 +17564,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PATCH",
@@ -17598,7 +17598,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PERFORMANCE",
@@ -17632,7 +17632,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PERIOD",
@@ -17666,7 +17666,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PERMANENT",
@@ -17700,7 +17700,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PERMANENTLY",
@@ -17734,7 +17734,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PERMITTED",
@@ -17768,7 +17768,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PERPENDICULAR",
@@ -17802,7 +17802,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PERSON",
@@ -17836,7 +17836,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PERSONNEL",
@@ -17870,7 +17870,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PIECE",
@@ -17904,7 +17904,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PLAY",
@@ -17938,7 +17938,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PLUS",
@@ -17972,7 +17972,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PNEUMATIC",
@@ -18006,7 +18006,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PNEUMATICALLY",
@@ -18040,7 +18040,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "POINT",
@@ -18078,7 +18078,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "POISONOUS",
@@ -18112,7 +18112,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "POLISH",
@@ -18146,7 +18146,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "POSITION",
@@ -18180,7 +18180,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "POSSIBLE",
@@ -18214,7 +18214,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "POSSIBLY",
@@ -18248,7 +18248,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PRECAUTION",
@@ -18282,7 +18282,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PRECISION",
@@ -18316,7 +18316,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PREPARE",
@@ -18350,7 +18350,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PRESSURIZATION",
@@ -18384,7 +18384,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PRESSURIZE",
@@ -18418,7 +18418,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PREVENT",
@@ -18452,7 +18452,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PREVIOUS",
@@ -18486,7 +18486,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PREVIOUSLY",
@@ -18520,7 +18520,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PRIMARY",
@@ -18554,7 +18554,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PROBLEM",
@@ -18588,7 +18588,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PROCEDURE",
@@ -18622,7 +18622,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PROPERTY",
@@ -18656,7 +18656,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PROPORTION",
@@ -18690,7 +18690,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PROTECTION",
@@ -18724,7 +18724,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PROTECTIVE",
@@ -18758,7 +18758,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PROTRUDE",
@@ -18792,7 +18792,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PULL",
@@ -18826,7 +18826,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PUSH",
@@ -18860,7 +18860,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PUT",
@@ -18894,7 +18894,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "PUT ON",
@@ -18928,7 +18928,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "QUALITY",
@@ -18962,7 +18962,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "QUANTITY",
@@ -18996,7 +18996,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "QUICKLY",
@@ -19030,7 +19030,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "RADIAL",
@@ -19064,7 +19064,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "RADIALLY",
@@ -19098,7 +19098,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "RADIOACTIVE",
@@ -19132,7 +19132,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "RANDOM",
@@ -19166,7 +19166,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "RANDOMLY",
@@ -19200,7 +19200,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "RANGE",
@@ -19234,7 +19234,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "RATE",
@@ -19268,7 +19268,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "READ",
@@ -19302,7 +19302,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "REAR",
@@ -19340,7 +19340,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "REARWARD",
@@ -19374,7 +19374,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "RECEIVE",
@@ -19408,7 +19408,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "RECESS",
@@ -19442,7 +19442,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "RECOMMEND",
@@ -19476,7 +19476,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "RECORD",
@@ -19510,7 +19510,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "RECYCLE",
@@ -19544,7 +19544,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "REFER",
@@ -19578,7 +19578,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "REFLECTION",
@@ -19612,7 +19612,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "REFUEL",
@@ -19646,7 +19646,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "REGULAR",
@@ -19680,7 +19680,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "REGULARLY",
@@ -19714,7 +19714,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "REJECT",
@@ -19748,7 +19748,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "RELATED",
@@ -19782,7 +19782,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "RELATION",
@@ -19816,7 +19816,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "RELEASE",
@@ -19850,7 +19850,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "REMAINING",
@@ -19884,7 +19884,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "REMOVAL",
@@ -19918,7 +19918,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "REMOVE",
@@ -19952,7 +19952,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "REPAIR",
@@ -19990,7 +19990,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "REPLACE",
@@ -20024,7 +20024,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "REPLACEMENT",
@@ -20058,7 +20058,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "REPORT",
@@ -20092,7 +20092,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "RESISTANT",
@@ -20126,7 +20126,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "RESULT",
@@ -20160,7 +20160,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "RETRACT",
@@ -20194,7 +20194,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "RETRACTION",
@@ -20228,7 +20228,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "RIGHT",
@@ -20262,7 +20262,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "RIGID",
@@ -20296,7 +20296,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "RISK",
@@ -20330,7 +20330,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ROUGH",
@@ -20364,7 +20364,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ROUNDED",
@@ -20398,7 +20398,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ROUTING",
@@ -20432,7 +20432,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "ROW",
@@ -20466,7 +20466,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "RUB",
@@ -20500,7 +20500,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SAFE",
@@ -20534,7 +20534,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SAFELY",
@@ -20568,7 +20568,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SAFETY",
@@ -20606,7 +20606,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SAME",
@@ -20644,7 +20644,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SAMPLE",
@@ -20678,7 +20678,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SATISFACTORILY",
@@ -20712,7 +20712,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SATISFACTORY",
@@ -20746,7 +20746,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SCHEDULE",
@@ -20780,7 +20780,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SEAL",
@@ -20818,7 +20818,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SECONDARY",
@@ -20852,7 +20852,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SEE",
@@ -20886,7 +20886,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SELECT",
@@ -20920,7 +20920,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SELECTION",
@@ -20954,7 +20954,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SEMICIRCULAR",
@@ -20988,7 +20988,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SEND",
@@ -21022,7 +21022,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SENSE",
@@ -21056,7 +21056,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SENSITIVE",
@@ -21090,7 +21090,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SEPARATION",
@@ -21124,7 +21124,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SEQUENCE",
@@ -21158,7 +21158,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SERRATION",
@@ -21192,7 +21192,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SERVICEABLE",
@@ -21226,7 +21226,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SERVICING",
@@ -21260,7 +21260,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SET",
@@ -21298,7 +21298,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SHAKE",
@@ -21332,7 +21332,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SHAPE",
@@ -21366,7 +21366,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SHARP",
@@ -21400,7 +21400,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SHEET",
@@ -21434,7 +21434,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SHINY",
@@ -21468,7 +21468,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SHOCK",
@@ -21502,7 +21502,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SHORT",
@@ -21536,7 +21536,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SHOW",
@@ -21570,7 +21570,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SIDE",
@@ -21604,7 +21604,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SIGN",
@@ -21638,7 +21638,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SIMULATE",
@@ -21672,7 +21672,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SINCE",
@@ -21706,7 +21706,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SLOPE",
@@ -21740,7 +21740,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SLOT",
@@ -21774,7 +21774,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SLOW",
@@ -21808,7 +21808,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SLOWLY",
@@ -21842,7 +21842,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SMALL",
@@ -21876,7 +21876,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SMELL",
@@ -21910,7 +21910,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SMOKE",
@@ -21948,7 +21948,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SMOOTH",
@@ -21982,7 +21982,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SMOOTHLY",
@@ -22016,7 +22016,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SOAK",
@@ -22050,7 +22050,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SOFT",
@@ -22084,7 +22084,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SOLID",
@@ -22122,7 +22122,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SOLUTION",
@@ -22156,7 +22156,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SOME",
@@ -22194,7 +22194,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SOMETHING",
@@ -22228,7 +22228,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SOUND",
@@ -22262,7 +22262,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SOURCE",
@@ -22296,7 +22296,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SPACE",
@@ -22330,7 +22330,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SPARK",
@@ -22364,7 +22364,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SPEAK",
@@ -22398,7 +22398,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SPECIAL",
@@ -22432,7 +22432,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SPECIALLY",
@@ -22466,7 +22466,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SPECIFIED",
@@ -22500,7 +22500,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SPEED",
@@ -22534,7 +22534,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SPHERICAL",
@@ -22568,7 +22568,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SPILL",
@@ -22602,7 +22602,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SPRAY",
@@ -22640,7 +22640,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "STABLE",
@@ -22674,7 +22674,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "STANDARD",
@@ -22708,7 +22708,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "START",
@@ -22746,7 +22746,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "STAY",
@@ -22780,7 +22780,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "STEP",
@@ -22814,7 +22814,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "STOP",
@@ -22848,7 +22848,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "STOW",
@@ -22882,7 +22882,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "STRAIGHT",
@@ -22916,7 +22916,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "STRIP",
@@ -22950,7 +22950,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "STRIPE",
@@ -22984,7 +22984,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "STRONG",
@@ -23018,7 +23018,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "STRUCTURAL",
@@ -23052,7 +23052,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "STRUCTURALLY",
@@ -23086,7 +23086,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "STRUCTURE",
@@ -23120,7 +23120,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SUBASSEMBLY",
@@ -23154,7 +23154,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SUBSEQUENT",
@@ -23188,7 +23188,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SUBSEQUENTLY",
@@ -23222,7 +23222,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SUBTRACT",
@@ -23256,7 +23256,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SUCH",
@@ -23290,7 +23290,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SUDDEN",
@@ -23324,7 +23324,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SUDDENLY",
@@ -23358,7 +23358,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SUFFICIENT",
@@ -23392,7 +23392,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SUFFICIENTLY",
@@ -23426,7 +23426,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SUM",
@@ -23460,7 +23460,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SUPPLY",
@@ -23498,7 +23498,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SURE",
@@ -23532,7 +23532,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SURFACE",
@@ -23566,7 +23566,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SWALLOW",
@@ -23600,7 +23600,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SYMBOL",
@@ -23634,7 +23634,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SYMMETRICAL",
@@ -23668,7 +23668,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SYMMETRICALLY",
@@ -23702,7 +23702,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SYMPTOM",
@@ -23736,7 +23736,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SYNCHRONIZED",
@@ -23770,7 +23770,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "SYSTEM",
@@ -23804,7 +23804,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TACKY",
@@ -23838,7 +23838,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TAG",
@@ -23872,7 +23872,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TAP",
@@ -23906,7 +23906,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TASK",
@@ -23940,7 +23940,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TELESCOPIC",
@@ -23974,7 +23974,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TELL",
@@ -24008,7 +24008,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TEMPORARILY",
@@ -24042,7 +24042,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TEMPORARY",
@@ -24076,7 +24076,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TERTIARY",
@@ -24110,7 +24110,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TEST",
@@ -24144,7 +24144,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "THAN",
@@ -24178,7 +24178,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "THAT",
@@ -24216,7 +24216,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "THE",
@@ -24250,7 +24250,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "THEIR",
@@ -24284,7 +24284,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "THEM",
@@ -24318,7 +24318,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "THEN",
@@ -24352,7 +24352,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "THERE",
@@ -24390,7 +24390,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "THESE",
@@ -24428,7 +24428,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "THEY",
@@ -24462,7 +24462,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "THICK",
@@ -24496,7 +24496,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "THICKNESS",
@@ -24530,7 +24530,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "THIN",
@@ -24564,7 +24564,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "THINK",
@@ -24598,7 +24598,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "THIS",
@@ -24636,7 +24636,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "THOSE",
@@ -24670,7 +24670,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "THROUGH",
@@ -24708,7 +24708,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "THRU",
@@ -24742,7 +24742,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "THUS",
@@ -24776,7 +24776,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TIGHT",
@@ -24810,7 +24810,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TIGHTEN",
@@ -24844,7 +24844,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TIGHTLY",
@@ -24878,7 +24878,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TILT",
@@ -24912,7 +24912,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TIME",
@@ -24946,7 +24946,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TO",
@@ -24980,7 +24980,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TOGETHER",
@@ -25014,7 +25014,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TOLERANCE",
@@ -25048,7 +25048,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TOO",
@@ -25082,7 +25082,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TOOL",
@@ -25116,7 +25116,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TOP",
@@ -25154,7 +25154,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TORQUE",
@@ -25188,7 +25188,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TOTAL",
@@ -25226,7 +25226,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TOUCH",
@@ -25260,7 +25260,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TOW",
@@ -25294,7 +25294,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TRANSMIT",
@@ -25328,7 +25328,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TRANSPARENT",
@@ -25362,7 +25362,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TRAVEL",
@@ -25396,7 +25396,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TRY",
@@ -25430,7 +25430,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TUNE",
@@ -25464,7 +25464,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TURN",
@@ -25502,7 +25502,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TWIST",
@@ -25536,7 +25536,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TYPE",
@@ -25570,7 +25570,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "TYPICAL",
@@ -25604,7 +25604,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "UNDEMANDED",
@@ -25638,7 +25638,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "UNFOLD",
@@ -25672,7 +25672,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "UNIT",
@@ -25706,7 +25706,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "UNKNOWN",
@@ -25740,7 +25740,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "UNLESS",
@@ -25774,7 +25774,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "UNLOCK",
@@ -25808,7 +25808,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "UNSATISFACTORILY",
@@ -25910,7 +25910,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "UNTIL",
@@ -25948,7 +25948,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "UNUSUAL",
@@ -25982,7 +25982,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "UNUSUALLY",
@@ -26016,7 +26016,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "UNWANTED",
@@ -26050,7 +26050,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "UNWIND",
@@ -26084,7 +26084,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "UP",
@@ -26126,7 +26126,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "UPSTREAM",
@@ -26164,7 +26164,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "UPSTREAM OF",
@@ -26198,7 +26198,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "USE",
@@ -26232,7 +26232,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "USUAL",
@@ -26266,7 +26266,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "USUALLY",
@@ -26300,7 +26300,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "VALUE",
@@ -26334,7 +26334,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "VERTICAL",
@@ -26368,7 +26368,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "VERTICALLY",
@@ -26402,7 +26402,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "VERY",
@@ -26436,7 +26436,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "VIBRATION",
@@ -26470,7 +26470,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "VIEW",
@@ -26504,7 +26504,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "VISUAL",
@@ -26538,7 +26538,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "VISUALLY",
@@ -26572,7 +26572,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "VOICE",
@@ -26606,7 +26606,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "VOLUME",
@@ -26640,7 +26640,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "WAIT",
@@ -26674,7 +26674,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "WALK",
@@ -26708,7 +26708,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "WANT",
@@ -26742,7 +26742,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "WARM",
@@ -26776,7 +26776,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "WE",
@@ -26810,7 +26810,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "WEAK",
@@ -26844,7 +26844,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "WEAR",
@@ -26878,7 +26878,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "WEATHER",
@@ -26912,7 +26912,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "WEIGH",
@@ -26946,7 +26946,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "WEIGHT",
@@ -26980,7 +26980,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "WET",
@@ -27014,7 +27014,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "WHEN",
@@ -27048,7 +27048,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "WHERE",
@@ -27082,7 +27082,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "WHICH",
@@ -27116,7 +27116,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "WHILE",
@@ -27150,7 +27150,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "WHO",
@@ -27184,7 +27184,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "WIDE",
@@ -27218,7 +27218,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "WIDTH",
@@ -27252,7 +27252,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "WILL",
@@ -27286,7 +27286,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "WIND",
@@ -27320,7 +27320,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "WITH",
@@ -27354,7 +27354,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "WITHOUT",
@@ -27388,7 +27388,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "WORK",
@@ -27422,7 +27422,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "WRITE",
@@ -27456,7 +27456,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "YES",
@@ -27490,7 +27490,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "YOU",
@@ -27524,7 +27524,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     },
     {
       "word": "YOUR",
@@ -27558,7 +27558,7 @@
           "roman": ""
         }
       },
-      "translationStatus": "model-generated-unreviewed"
+      "translationStatus": "pending"
     }
   ]
 }
