@@ -6380,7 +6380,7 @@
         },
         "hi": {
           "text": "तैनात करना; भंडारण स्थान से संचालन की स्थिति में लाना",
-          "roman": "tैनāt karnā; bhaṇḍāraṇ sthān se saṃcālan kī sthiti meṃ lānā"
+          "roman": "taināt"
         },
         "es": {
           "text": "desplegar; pasar de la posición de almacenamiento a la posición de funcionamiento",
@@ -6493,7 +6493,7 @@
         },
         "ar": {
           "text": "جِهَاز؛ شَيْءٌ يُسْتَخْدَمُ لِأَدَاءِ مُهِمَّة",
-          "roman": "jihāz; shayʾun yustakhdamu liʾadāʾi muhِimmah"
+          "roman": "jihāz; shayʾun yustakhdamu liʾadāʾi muhimmmah"
         },
         "he": {
           "text": "מַכְשִׁיר; דָּבָר שֶׁמִּשְׁתַּמְּשִׁים בּוֹ לְבִיצּוּעַ מְשִׂימָה",
@@ -6519,8 +6519,8 @@
           "roman": "yán duìjiǎoxiàn fāngxiàng de"
         },
         "hi": {
-          "text": "तिरछी दिशा में; विकर्ण के along",
-          "roman": "tirchhī diśā meṃ; vikर्ण ke along"
+          "text": "तिरछी दिशा में; विकर्ण की दिशा में",
+          "roman": "tirchhī diśā meṃ; vikarṇ kī diśā meṃ"
         },
         "es": {
           "text": "en diagonal; en dirección diagonal",
@@ -6987,7 +6987,7 @@
         },
         "he": {
           "text": "לְפָרֵק; לְהַפְרִיד אֶת הַחֲלָקִים",
-          "roman": "lefareq; lehafr id et haḥalaqim",
+          "roman": "lefareq; lehafrid et haḥalaqim",
           "speech": "לְפָרֵק; לְהַפְרִיד אֶת הַחֲלָקִים"
         }
       },
