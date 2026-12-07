@@ -164,7 +164,7 @@ word=word.trim();if(!word)return;busy(true);
 try{
 const dictionary=await loadDictionary();
 const entry=dictionary.entries.find(x=>x.word.toLowerCase()===word.toLowerCase());
-if(!entry) throw Error("This word is not in the currently loaded ASD-STE100 approved-word batch. The dictionary is being expanded; no general-purpose translation will be substituted.");
+if(!entry) throw Error("This word is not in the ASD-STE100 Issue 9 approved dictionary. No general-purpose translation will be substituted.");
 const items=LANGS.map(lang=>{const t=entry.translations[lang.code];const translations=String(t.text||"").split(/\s*;\s*/).filter(Boolean);const romans=String(t.roman||"").split(/\s*;\s*/).filter(Boolean);const speech=String(t.speech||t.text||"").split(/\s*;\s*/).filter(Boolean);return{lang,translation:translations[0]||"",alternatives:translations.slice(1),speech:speech[0]||translations[0]||"",roman:romans[0]||"",ipa:""}});
 let etymology="Etymology is separate from the controlled STE definition. Open Wiktionary for historical details.";const url="https://en.wiktionary.org/wiki/"+encodeURIComponent(entry.word);
 try{etymology=etymologyFrom(await wiki(entry.word))}catch{}
