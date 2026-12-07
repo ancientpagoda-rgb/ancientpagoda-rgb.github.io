@@ -146,6 +146,9 @@ async function speak(text,lang){
  const locale=lang.speech.toLowerCase();
  const base=locale.split("-")[0];
  let candidates=voices.filter(v=>v.lang.toLowerCase()===locale);
+ if(!candidates.length&&lang.code==="ar"){
+  candidates=voices.filter(v=>v.lang.toLowerCase()==="ar"||v.lang.toLowerCase().startsWith("ar-"));
+ }
  if(!candidates.length&&lang.code!=="zh-CN"){
   candidates=voices.filter(v=>v.lang.toLowerCase()===base);
  }
