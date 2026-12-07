@@ -3,3 +3,29 @@
 .ste-definition{margin:0 0 14px;padding:17px 20px;border:1px solid rgba(201,226,160,.28);border-radius:9px;background:rgba(201,226,160,.045)}.ste-definition>span{font:500 .65rem 'DM Mono',monospace;letter-spacing:.12em;color:var(--accent);text-transform:uppercase}.ste-definition p{font:1.05rem/1.55 'DM Sans',sans-serif;margin:8px 0;color:var(--ink)}.ste-definition small{color:var(--muted);font:.65rem 'DM Mono',monospace}
 
 .browse{padding:34px 0 60px;border-top:1px solid var(--line)}.browse .saved-head h2{font:500 2rem 'Playfair Display',serif;margin:0}.browse-tools{display:grid;gap:12px;margin:18px 0}.browse-tools>input{width:100%;border:1px solid var(--line);border-radius:7px;background:var(--panel);padding:12px 14px}.letter-filters{display:flex;flex-wrap:wrap;gap:6px}.letter-filter{border:1px solid var(--line);border-radius:5px;background:transparent;color:var(--muted);padding:6px 9px;font: .68rem 'DM Mono',monospace;cursor:pointer}.letter-filter.active,.letter-filter:hover{color:var(--accent);border-color:#718b65;background:rgba(201,226,160,.06)}.word-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.word-list-item{display:flex;align-items:baseline;gap:12px;text-align:left;padding:12px 14px;border:1px solid var(--line);border-radius:7px;background:var(--panel);color:var(--ink);cursor:pointer;min-width:0}.word-list-item:hover{border-color:#718b65;background:#202b23}.word-list-item span{font:1rem 'Playfair Display',serif;min-width:105px}.word-list-item small{color:var(--muted);font-size:.7rem;line-height:1.4;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.browse-count{font: .62rem 'DM Mono',monospace;color:var(--gold)}@media(max-width:700px){.word-list{grid-template-columns:1fr}.word-list-item span{min-width:92px}}
+
+/* Spreadsheet-style translation browser */
+.browse-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.view-switch{display:flex;gap:5px;padding:4px;border:1px solid var(--line);border-radius:7px;background:var(--panel);flex-shrink:0}
+.view-button{border:0;border-radius:4px;padding:7px 11px;background:transparent;color:var(--muted);font:.68rem 'DM Mono',monospace;cursor:pointer}
+.view-button.active{background:rgba(201,226,160,.13);color:var(--accent)}
+.translation-table-wrap{width:100%;max-height:650px;overflow:auto;border:1px solid var(--line);border-radius:8px;background:#151c17}
+.translation-table{border-collapse:separate;border-spacing:0;width:max-content;min-width:100%;font-size:.78rem}
+.translation-table th,.translation-table td{padding:11px 13px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-align:left;vertical-align:top;max-width:260px;min-width:125px;line-height:1.5}
+.translation-table th{position:sticky;top:0;z-index:2;background:#222d24;color:var(--accent);font:500 .64rem 'DM Mono',monospace;letter-spacing:.04em;white-space:nowrap}
+.translation-table th:first-child{left:0;z-index:4;min-width:110px}
+.translation-table td:first-child{position:sticky;left:0;z-index:1;background:#1b251e;min-width:110px}
+.translation-table tbody tr:hover td{background:#243128}
+.translation-table tbody tr:hover td:first-child{background:#2b392d}
+.translation-table .table-word{border:0;background:none;color:var(--accent);font:600 .85rem 'DM Mono',monospace;cursor:pointer;padding:0;text-align:left}
+.translation-table .table-word:hover{text-decoration:underline}
+.translation-table .definition-cell{min-width:260px;max-width:340px;color:#c4cec2}
+.translation-table .translation-cell{font-family:'Noto Sans SC','Noto Sans Devanagari','Noto Naskh Arabic','Noto Sans Hebrew','DM Sans',sans-serif;font-size:.96rem}
+.translation-table .translation-cell[dir=rtl]{text-align:right}
+.translation-table .translation-cell:lang(hi){font-family:'Noto Sans Devanagari',sans-serif}
+.translation-table .translation-cell:lang(zh-CN){font-family:'Noto Sans SC',sans-serif}
+.translation-table .translation-cell:lang(ar){font-family:'Noto Naskh Arabic',serif}
+.translation-table .translation-cell:lang(he){font-family:'Noto Sans Hebrew',sans-serif}
+.translation-table .roman-cell{display:block;color:var(--muted);font-size:.68rem;margin-top:4px}
+.translation-table .empty-cell{color:#657267}
+@media(max-width:700px){.browse-actions{align-items:flex-start}.translation-table-wrap{max-height:70vh}}
