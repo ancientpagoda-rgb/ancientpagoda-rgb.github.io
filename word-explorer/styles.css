@@ -38,3 +38,6 @@
 .word-nav-button:disabled{opacity:.35;cursor:not-allowed}
 .word-position{color:var(--muted);font:.65rem 'DM Mono',monospace;white-space:nowrap}
 @media(max-width:480px){.word-navigation{gap:6px}.word-nav-button{padding:9px 7px;font-size:.64rem}.word-position{font-size:.58rem}}
+
+/* Dictionary scope and technical-noun notes */
+.usage-note{margin:12px 0 0;padding:11px 13px;border-left:2px solid var(--accent);background:#1a241d;color:#c4cec2;font-size:.82rem;line-height:1.6}
