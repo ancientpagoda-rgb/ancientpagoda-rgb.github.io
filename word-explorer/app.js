@@ -6,7 +6,7 @@ const LANGS=[
 {code:"he",name:"Hebrew",region:"Modern Israeli",speech:"he-IL",dir:"rtl"}
 ];
 const $=s=>document.querySelector(s),KEY="word-explorer-saved-v1";
-let current=null,saved=loadSaved();
+let current=null,saved=loadSaved(),dictionaryEntries=[];
 function loadSaved(){try{return JSON.parse(localStorage.getItem(KEY)||"[]")}catch{return[]}}
 function saveSaved(){localStorage.setItem(KEY,JSON.stringify(saved));renderSaved()}
 function esc(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
@@ -33,7 +33,7 @@ async function loadDictionary(){
       throw error;
     }finally{clearTimeout(timeout)}
   })().catch(error=>{dictionaryPromise=null;throw error});
-  return dictionaryPromise.then(data=>{renderWordList(data.entries);return data;});
+  return dictionaryPromise.then(data=>{dictionaryEntries=data.entries;renderWordList(data.entries);return data;});
 }
 let activeLetter="all";
 let browseView="table";
@@ -176,7 +176,13 @@ const audio=item.translation?'<button class="listen" data-listen="'+lang.code+'"
 return '<article class="card"><div class="card-top"><span class="lang">'+esc(lang.name)+'</span><span class="region">'+esc(lang.region)+'</span></div><p class="native" lang="'+esc(lang.speech)+'" dir="'+lang.dir+'">'+native+'</p><p class="roman">'+esc(roman)+'</p>'+ipa+'<div class="card-bottom">'+alt+audio+'</div></article>';
 }
 function render(result){
-current=result;$("#result-word").textContent=result.word;$("#ste-definition").innerHTML="<span>"+esc(result.pos)+"</span><p>"+esc(result.definition)+"</p><small>ASD-STE100 Issue 9 · approved meaning</small>";$("#cards").innerHTML=result.items.map(x=>card(x.lang,x)).join("");$("#etymology-text").textContent=result.etymology;$("#etymology-link").href=result.url;
+current=result;$("#result-word").textContent=result.word;
+const wordIndex=dictionaryEntries.findIndex(entry=>entry.word.toLowerCase()===result.word.toLowerCase());
+const previous=dictionaryEntries[wordIndex-1],next=dictionaryEntries[wordIndex+1];
+$("#previous-word").disabled=!previous;$("#next-word").disabled=!next;
+$("#previous-word").textContent=previous?"← "+previous.word:"← Previous";
+$("#next-word").textContent=next?next.word+" →":"Next →";
+$("#word-position").textContent=wordIndex>=0?(wordIndex+1)+" / "+dictionaryEntries.length:"";$("#ste-definition").innerHTML="<span>"+esc(result.pos)+"</span><p>"+esc(result.definition)+"</p><small>ASD-STE100 Issue 9 · approved meaning</small>";$("#cards").innerHTML=result.items.map(x=>card(x.lang,x)).join("");$("#etymology-text").textContent=result.etymology;$("#etymology-link").href=result.url;
 const exists=saved.some(x=>x.word.toLowerCase()===result.word.toLowerCase());$("#save-word").setAttribute("aria-pressed",String(exists));$("#save-word").textContent=exists?"★ Saved":"☆ Save word";$("#result").hidden=false;$("#empty-state").hidden=true;
 }
 async function lookup(word,focusResult=false){
@@ -199,6 +205,8 @@ $("#saved-count").textContent=saved.length+(saved.length===1?" WORD":" WORDS");
 $("#saved-list").innerHTML=saved.length?saved.map(x=>'<div class="saved-item"><button class="saved-word" data-open="'+esc(x.word)+'">'+esc(x.word)+'</button><button class="remove" data-remove="'+esc(x.word)+'" aria-label="Remove '+esc(x.word)+'">×</button></div>').join(""):'<p class="muted">Words you save will appear here on this device.</p>';
 }
 $("#lookup-form").addEventListener("submit",e=>{e.preventDefault();lookup($("#word-input").value)});
+$("#previous-word").addEventListener("click",()=>{const i=dictionaryEntries.findIndex(entry=>entry.word.toLowerCase()===current?.word.toLowerCase());if(i>0)lookup(dictionaryEntries[i-1].word,true)});
+$("#next-word").addEventListener("click",()=>{const i=dictionaryEntries.findIndex(entry=>entry.word.toLowerCase()===current?.word.toLowerCase());if(i>=0&&i<dictionaryEntries.length-1)lookup(dictionaryEntries[i+1].word,true)});
 $("#save-word").addEventListener("click",()=>{if(!current)return;const found=saved.some(x=>x.word.toLowerCase()===current.word.toLowerCase());saved=found?saved.filter(x=>x.word.toLowerCase()!==current.word.toLowerCase()):[{word:current.word,savedAt:new Date().toISOString()},...saved];saveSaved();$("#save-word").setAttribute("aria-pressed",String(!found));$("#save-word").textContent=found?"☆ Save word":"★ Saved"});
 document.addEventListener("click",e=>{
 const suggestion=e.target.closest("[data-word]");if(suggestion){$("#word-input").value=suggestion.dataset.word;lookup(suggestion.dataset.word)}
