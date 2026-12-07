@@ -14,14 +14,14 @@ function uniq(a){return [...new Set(a.map(x=>String(x||"").trim()).filter(Boolea
 function busy(v){$("#search-button").disabled=v;$("#search-button").textContent=v?"Looking…":"Explore ↗";$("#loading").hidden=!v;if(v){$("#empty-state").hidden=true;$("#result").hidden=true;$("#error").hidden=true}}
 let dictionaryPromise=null;
 async function loadDictionary(){
-  if(!dictionaryPromise) dictionaryPromise=fetch("data/ste-dictionary.json").then(r=>{if(!r.ok)throw Error("The local STE dictionary could not be loaded.");return r.json()}).then(d=>{const el=$("#dictionary-status");if(el)el.textContent=d.entries.length+" of 875 approved entries populated · Issue 9";return d});
+  if(!dictionaryPromise) dictionaryPromise=fetch("data/ste-dictionary.json").then(r=>{if(!r.ok)throw Error("The local STE dictionary could not be loaded.");return r.json()}).then(d=>{const el=$("#dictionary-status");if(el)el.textContent=d.uniqueHeadwordCount+" headwords · "+d.approvedEntryCount+" approved records · "+d.translatedHeadwords+" draft translations";return d});
   return dictionaryPromise.then(d=>{renderWordList(d.entries);return d;});
 }
 let activeLetter="all";\nlet browseView="table";\nlet tableSort={key:"word",direction:1};
 function renderWordList(entries){
  const sorted=[...entries].sort((a,b)=>a.word.localeCompare(b.word));
  const letters=[...new Set(sorted.map(x=>x.word[0].toUpperCase()))].sort();
- $("#browse-count").textContent=sorted.length+" / 875";
+ $("#browse-count").textContent=sorted.length+" headwords";
  $("#letter-filters").innerHTML=['all',...letters].map(l=>'<button class="letter-filter'+(activeLetter===l?' active':'')+'" data-letter="'+l+'">'+(l==="all"?"All":esc(l))+'</button>').join("");
  filterWordList(sorted);
 }
@@ -145,10 +145,12 @@ async function speak(text,lang){
  synth.speak(u);
 }
 function card(lang,item){
-const ipa=item.ipa?'<p class="ipa">/'+esc(item.ipa.replace(/^\/+|\/+$/g,""))+'/</p>':'<p class="ipa missing">IPA not found in Wiktionary</p>';
-const alt=item.alternatives.length?'<div class="alts">Alternatives: '+item.alternatives.map(esc).join(" · ")+'</div>':'<div class="alts">Primary equivalent</div>';
-const roman=item.roman||(lang.code==="es"?"Latin script":"Romanization not found in Wiktionary");
-return '<article class="card"><div class="card-top"><span class="lang">'+esc(lang.name)+'</span><span class="region">'+esc(lang.region)+'</span></div><p class="native" lang="'+esc(lang.speech)+'" dir="'+lang.dir+'">'+esc(item.translation)+'</p><p class="roman">'+esc(roman)+'</p>'+ipa+'<div class="card-bottom">'+alt+'<button class="listen" data-listen="'+lang.code+'" data-text="'+esc(lang.code==="he"?(item.speech||item.translation):item.translation)+'">▶ Listen</button></div></article>';
+const ipa=item.ipa?'<p class="ipa">/'+esc(item.ipa.replace(/^\\/+|\\/+$/g,""))+'/</p>':'<p class="ipa missing">IPA not found in Wiktionary</p>';
+const alt=item.translation?(item.alternatives.length?'<div class="alts">Alternatives: '+item.alternatives.map(esc).join(" · ")+'</div>':'<div class="alts">Primary equivalent</div>'):'<div class="alts">Translation pending</div>';
+const roman=item.roman||(item.translation?(lang.code==="es"?"Latin script":"Romanization not found in Wiktionary"):"Translation pending");
+const native=item.translation?esc(item.translation):"Translation pending";
+const audio=item.translation?'<button class="listen" data-listen="'+lang.code+'" data-text="'+esc(lang.code==="he"?(item.speech||item.translation):item.translation)+'">▶ Listen</button>':'<span class="muted">Audio pending</span>';
+return '<article class="card"><div class="card-top"><span class="lang">'+esc(lang.name)+'</span><span class="region">'+esc(lang.region)+'</span></div><p class="native" lang="'+esc(lang.speech)+'" dir="'+lang.dir+'">'+native+'</p><p class="roman">'+esc(roman)+'</p>'+ipa+'<div class="card-bottom">'+alt+audio+'</div></article>';
 }
 function render(result){
 current=result;$("#result-word").textContent=result.word;$("#ste-definition").innerHTML="<span>"+esc(result.pos)+"</span><p>"+esc(result.definition)+"</p><small>ASD-STE100 Issue 9 · approved meaning</small>";$("#cards").innerHTML=result.items.map(x=>card(x.lang,x)).join("");$("#etymology-text").textContent=result.etymology;$("#etymology-link").href=result.url;
