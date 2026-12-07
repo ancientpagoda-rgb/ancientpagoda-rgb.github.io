@@ -6,7 +6,7 @@
   "scope": "All 875 approved dictionary records are imported and grouped under 801 unique headwords. 15 headwords have draft translations. Other translations are pending.",
   "approvedEntryCount": 875,
   "uniqueHeadwordCount": 801,
-  "translatedHeadwords": 205,
+  "translatedHeadwords": 230,
   "languages": [
     "zh-CN",
     "hi",
@@ -7258,27 +7258,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "向下；在下方",
+          "roman": "xiàngxià; zài xiàfāng"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "नीचे; नीचे की ओर",
+          "roman": "nīche; nīche kī or"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "abajo; hacia abajo",
+          "roman": "abájo; ásia abájo"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "إلى أسفل؛ في موضع أدنى",
+          "roman": "ilā asfal; fī mawḍiʿin adnā"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לְמַטָּה; בְּמַצָּב נָמוּךְ יוֹתֵר",
+          "roman": "lemattā; bematsāv nāmūkh yōtēr"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "DOWNSTREAM",
@@ -7296,27 +7296,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "顺流方向；沿水流方向",
+          "roman": "shùnliú fāngxiàng; yán shuǐliú fāngxiàng"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "प्रवाह की दिशा में",
+          "roman": "pravāh kī diśā meṃ"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "en la dirección del flujo",
+          "roman": "en la direksión del flújo"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "في اتجاه التدفق",
+          "roman": "fī ittijāh at-tadaffuq"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "בְּכִוּוּן הַזְּרִימָה",
+          "roman": "bekhivvūn hazzerīmā"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "DRAIN",
@@ -7330,27 +7330,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "排出液体",
+          "roman": "páichū yètǐ"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "तरल पदार्थ निकालना",
+          "roman": "taral padārth nikālnā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "drenar; extraer líquido",
+          "roman": "drenár; ekstraér líkido"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يُصَرِّفُ السَّائِلَ",
+          "roman": "yuṣarrifu as-sāʾil"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לְנַקֵּז נוֹזֵל",
+          "roman": "lenakkēz nōzēl"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "DRINK",
@@ -7364,27 +7364,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "饮用液体",
+          "roman": "yǐnyòng yètǐ"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "तरल पदार्थ पीना",
+          "roman": "taral padārth pīnā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "beber un líquido",
+          "roman": "bebér un líkido"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يَشْرَبُ سَائِلًا",
+          "roman": "yashrabu sāʾilan"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לִשְׁתּוֹת נוֹזֵל",
+          "roman": "lishtōt nōzēl"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "DROP",
@@ -7398,27 +7398,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "一滴液体；球形的小量液体",
+          "roman": "yì dī yètǐ; qiúxíng de xiǎoliàng yètǐ"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "तरल की गोलाकार छोटी बूँद",
+          "roman": "taral kī golākār choṭī būnd"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "gota; pequeña cantidad de líquido de forma esférica",
+          "roman": "góta; pekéña kantidád de líkido de fórma esféri ka"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "قَطْرَةٌ مِنْ سَائِلٍ",
+          "roman": "qaṭratun min sāʾil"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "טִפַּת נוֹזֵל",
+          "roman": "ṭippat nōzēl"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "DRY",
@@ -7436,27 +7436,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "干燥的；使干燥；变干",
+          "roman": "gānzào de; shǐ gānzào; biàn gān"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "सूखा; सुखाना; सूखना",
+          "roman": "sūkhā; sukhānā; sūkhnā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "seco; secar",
+          "roman": "séko; sekár"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "جَافّ؛ يُجَفِّفُ؛ يَجِفُّ",
+          "roman": "jāff; yuj affifu; yajiffu"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "יָבֵשׁ; לְיַבֵּשׁ; לְהִתְיַבֵּשׁ",
+          "roman": "yāvēsh; leyabbēsh; lehityabbēsh"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "DURING",
@@ -7470,27 +7470,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "在……期间",
+          "roman": "zài ... qījiān"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "के दौरान",
+          "roman": "ke daurān"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "durante",
+          "roman": "duránte"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "أَثْنَاءَ",
+          "roman": "athnāʾa"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "בְּמֶשֶׁךְ",
+          "roman": "beméshekh"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "EACH",
@@ -7508,27 +7508,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "每一个；各自",
+          "roman": "měi yí ge; gèzì"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "प्रत्येक; हर एक",
+          "roman": "pratyek; har ek"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "cada uno; cada una",
+          "roman": "káda úno; káda úna"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "كُلُّ وَاحِدٍ",
+          "roman": "kullu wāḥid"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "כָּל אֶחָד; כָּל אַחַת",
+          "roman": "kol eḥād; kol aḥat"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "EACH OTHER",
@@ -7542,27 +7542,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "彼此；互相",
+          "roman": "bǐcǐ; hùxiāng"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "एक-दूसरे को; एक-दूसरे से",
+          "roman": "ek-dūsre ko; ek-dūsre se"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "uno al otro; entre sí",
+          "roman": "úno al ót ro; én tre sí"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "بَعْضُهُمْ بَعْضًا",
+          "roman": "baʿḍuhum baʿḍan"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "זֶה אֶת זֶה; זוֹ אֶת זוֹ",
+          "roman": "ze et ze; zo et zo"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "EASILY",
@@ -7576,27 +7576,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "容易地；不费力地",
+          "roman": "róngyì de; bú fèilì de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "आसानी से; बिना कठिनाई के",
+          "roman": "āsānī se; binā kaṭhināī ke"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "fácilmente; sin dificultad",
+          "roman": "fásilmente; sin difikultád"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "بِسُهُولَةٍ؛ بِدُونِ صُعُوبَةٍ",
+          "roman": "bisuhūlatin; bidūni ṣuʿūbah"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "בְּקַלּוּת; לְלֹא קֹשִׁי",
+          "roman": "bekallūt; lelō qōshī"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "EASY",
@@ -7610,27 +7610,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "容易的；不困难的",
+          "roman": "róngyì de; bù kùnnán de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "आसान; कठिनाई रहित",
+          "roman": "āsān; kaṭhināī rahit"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "fácil; sin dificultad",
+          "roman": "fásil; sin difikultád"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "سَهْل؛ بِدُونِ صُعُوبَةٍ",
+          "roman": "sahl; bidūni ṣuʿūbah"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "קַל; לְלֹא קֹשִׁי",
+          "roman": "qal; lelō qōshī"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "EAT",
@@ -7644,27 +7644,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "吃食物",
+          "roman": "chī shíwù"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "भोजन करना; खाना",
+          "roman": "bhojan karnā; khānā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "comer alimentos",
+          "roman": "komér aliméntos"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يَأْكُلُ طَعَامًا",
+          "roman": "yaʾkulu ṭaʿāman"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לֶאֱכוֹל מָזוֹן",
+          "roman": "leʾekhōl māzōn"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "EDGE",
@@ -7678,27 +7678,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "固体物体两个表面相交形成的线",
+          "roman": "gùtǐ wùtǐ liǎng ge biǎomiàn xiāngjiāo xíngchéng de xiàn"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "ठोस वस्तु की दो सतहों के प्रतिच्छेदन की रेखा",
+          "roman": "ṭhos vastu kī do satahoṃ ke praticchedan kī rekhā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "línea de intersección de dos superficies de un objeto sólido",
+          "roman": "línea de intersección de dós superfísies de ún objéto sólido"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "خَطُّ تَقَاطُعِ سَطْحَيْنِ لِجِسْمٍ صُلْبٍ",
+          "roman": "khaṭṭu taqāṭuʿi saṭḥayni lijismin ṣulb"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "קַו הַחִיתּוּךְ שֶׁל שְׁנֵי מַשְׁטָחִים בְּגוּף מוּצָק",
+          "roman": "qav haḥittūkh shel shenē mashtaḥīm begūf mūṣāq"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "EFFECT",
@@ -7712,27 +7712,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "原因产生的结果",
+          "roman": "yuányīn chǎnshēng de jiéguǒ"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "कारण का परिणाम",
+          "roman": "kāraṇ kā pariṇām"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "resultado de una causa",
+          "roman": "resultádo de úna káusa"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "نَتِيجَةُ سَبَبٍ",
+          "roman": "natījatu sabab"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "תּוֹצָאָה שֶׁל סִבָּה",
+          "roman": "tōṣāʾā shel sibbā"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "EJECT",
@@ -7746,27 +7746,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "使人或物体从飞机或设备中用力移出",
+          "roman": "shǐ rén huò wùtǐ cóng fēijī huò shèbèi zhōng yònglì yíchū"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "विमान या उपकरण से व्यक्ति या वस्तु को बलपूर्वक बाहर निकालना",
+          "roman": "vimān yā upkaraṇ se vyakti yā vastu ko balpūrvak bāhar nikālnā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "expulsar con fuerza a una persona o un objeto de una aeronave o equipo",
+          "roman": "ekspulsár kon fuérsa a úna persóna o ún objéto de úna aeronáve o ekípo"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يُخْرِجُ شَخْصًا أَوْ شَيْئًا بِقُوَّةٍ مِنْ طَائِرَةٍ أَوْ مُعَدَّاتٍ",
+          "roman": "yukhriju shakhsan aw shayʾan biquwwatin min ṭāʾiratin aw muʿaddāt"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לְהוֹצִיא אָדָם אוֹ חֵפֶץ בְּכֹחַ מִמְּטוֹס אוֹ מִצִּיּוּד",
+          "roman": "lehōṣīʾ ādām ʾō ḥēfeṣ bekhōaḥ mimmeṭōs ʾō miṣṣiyyūd"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "ELECTRIC",
@@ -7780,27 +7780,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "由电力驱动的",
+          "roman": "yóu diànlì qūdòng de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "बिजली से चलने वाला",
+          "roman": "bijlī se chalne vālā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "accionado por electricidad",
+          "roman": "aksionádo por elektrisidád"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يَعْمَلُ بِالْكَهْرَبَاءِ",
+          "roman": "yaʿmalu bil-kahrabāʾ"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "פּוֹעֵל בְּאֶמְצָעוּת חַשְׁמַל",
+          "roman": "pōʿēl beʾemṣāʿūt ḥashmal"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "ELECTRICAL",
@@ -7814,27 +7814,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "与电有关的",
+          "roman": "yǔ diàn yǒuguān de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "बिजली से संबंधित",
+          "roman": "bijlī se sambandhit"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "relacionado con la electricidad",
+          "roman": "relasionádo kon la elektrisidád"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "مُتَعَلِّقٌ بِالْكَهْرَبَاءِ",
+          "roman": "mutaʿalliqun bil-kahrabāʾ"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "קָשׁוּר לַחַשְׁמַל",
+          "roman": "qāshūr laḥashmal"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "ELECTRICALLY",
@@ -7848,27 +7848,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "以电力方式；与电有关地",
+          "roman": "yǐ diànlì fāngshì; yǔ diàn yǒuguān de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "विद्युत द्वारा; बिजली के संबंध में",
+          "roman": "vidyut dvārā; bijlī ke sambandh meṃ"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "eléctricamente; en relación con la electricidad",
+          "roman": "eléktrikamente; en relasión kon la elektrisidád"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "كَهْرَبَائِيًّا؛ عَلَى نَحْوٍ مُتَعَلِّقٍ بِالْكَهْرَبَاءِ",
+          "roman": "kahrabāʾiyyan; ʿalā naḥwin mutaʿalliqin bil-kahrabāʾ"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "בְּאֹפֶן חַשְׁמַלִּי; בְּקֶשֶׁר לַחַשְׁמַל",
+          "roman": "beʾōfen ḥashmallī; beqesher laḥashmal"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "ELECTROMAGNETIC",
@@ -7882,27 +7882,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "与电磁有关的",
+          "roman": "yǔ diàncí yǒuguān de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "विद्युतचुंबकत्व से संबंधित",
+          "roman": "vidyutcumbaktva se sambandhit"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "relacionado con el electromagnetismo",
+          "roman": "relasionádo kon el elektromagnetísmo"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "مُتَعَلِّقٌ بِالْكَهْرُومَغْنَاطِيسِيَّةِ",
+          "roman": "mutaʿalliqun bil-kahrūmaghnāṭīsiyyah"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "קָשׁוּר לְאֶלֶקְטְרוֹמַגְנֵטִיּוּת",
+          "roman": "qāshūr leʾeleqṭrōmaghnēṭiyyūt"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "ELECTROMAGNETICALLY",
@@ -7916,27 +7916,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "以电磁方式；与电磁有关地",
+          "roman": "yǐ diàncí fāngshì; yǔ diàncí yǒuguān de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "विद्युतचुंबकीय रूप से",
+          "roman": "vidyutcumbakīya rūp se"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "electromagnéticamente",
+          "roman": "elektromagnétikaménte"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "كَهْرُومَغْنَاطِيسِيًّا",
+          "roman": "kahrūmaghnāṭīsiyyan"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "בְּאֹפֶן אֶלֶקְטְרוֹמַגְנֵטִי",
+          "roman": "beʾōfen ʾeleqṭrōmaghnēṭī"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "ELECTRONIC",
@@ -7950,27 +7950,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "与电子学有关的；由电子设备操作的",
+          "roman": "yǔ diànzǐxué yǒuguān de; yóu diànzǐ shèbèi cāozuò de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "इलेक्ट्रॉनिक्स से संबंधित; इलेक्ट्रॉनिक उपकरण से संचालित",
+          "roman": "ilekṭrŏniks se sambandhit; ilekṭrŏnik upkaraṇ se sañcālit"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "relacionado con la electrónica; operado por medios electrónicos",
+          "roman": "relasionádo kon la elektroníka; operádo por médios electrónicos"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "مُتَعَلِّقٌ بِالْإِلِكْتْرُونِيَّاتِ؛ يَعْمَلُ إِلِكْتْرُونِيًّا",
+          "roman": "mutaʿalliqun bil-iliktrūniyyāt; yaʿmalu iliktrūniyyan"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "קָשׁוּר לָאֶלֶקְטְרוֹנִיקָה; פּוֹעֵל בְּאֶמְצָעוּת אֶלֶקְטְרוֹנִיקָה",
+          "roman": "qāshūr lāʾeleqṭrōnīqā; pōʿēl beʾemṣāʿūt ʾeleqṭrōnīqā"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "EMERGENCY",
@@ -7984,27 +7984,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "突然发生且有危险的情况",
+          "roman": "tūrán fāshēng qiě yǒu wēixiǎn de qíngkuàng"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "अचानक उत्पन्न होने वाली खतरनाक स्थिति",
+          "roman": "acānak utpann hone vālī khatar nāk sthiti"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "situación que ocurre de repente y es peligrosa",
+          "roman": "situasión ke okúre de repénte i es peligrosa"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "حَالَةٌ تَحْدُثُ فَجْأَةً وَتَكُونُ خَطِيرَةً",
+          "roman": "ḥālatun taḥduthu fajʾatan wa-takūnu khaṭīrah"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "מַצָּב שֶׁמִּתְרַחֵשׁ פִּתְאוֹם וְהוּא מְסֻכָּן",
+          "roman": "maṣṣāv shemmitraḥēsh pitʾōm vehū mesukkān"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "EMPTY",
@@ -8018,27 +8018,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "没有内容物的；空的",
+          "roman": "méiyǒu nèiróngwù de; kōng de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "खाली; जिसमें कुछ न हो",
+          "roman": "khālī; jis meṃ kuch na ho"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "vacío; sin contenido",
+          "roman": "basío; sin kontenído"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "فَارِغ؛ بِدُونِ مُحْتَوَيَاتٍ",
+          "roman": "fārigh; bidūni muḥtawayāt"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "רֵיק; לְלֹא תּוֹכֶן",
+          "roman": "rēq; lelō tōkhen"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "END",
@@ -8052,27 +8052,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "时间、距离或顺序完成的地方或点",
+          "roman": "shíjiān, jùlí huò shùnxù wánchéng de dìfang huò diǎn"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "जहाँ समय, दूरी या क्रम पूरा होता है",
+          "roman": "jahāṃ samay, dūrī yā kram pūrā hotā hai"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "punto en que se completa el tiempo, la distancia o la secuencia",
+          "roman": "púnto en ke se kompléta el tiémpo, la distánsia o la sek uénsia"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "النُّقْطَةُ الَّتِي يَكْتَمِلُ عِنْدَهَا الزَّمَنُ أَوِ الْمَسَافَةُ أَوِ التَّسَلْسُلُ",
+          "roman": "an-nuqṭatu allatī yaktamilu ʿindahā az-zamanu aw al-masāfatu aw at-tasalsul"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "הַנְּקֻדָּה שֶׁבָּהּ מִסְתַּיֵּם הַזְּמַן, הַמֶּרְחָק אוֹ הָרְצָף",
+          "roman": "hanneqūddā shebbāh mistayyēm hazzemān, hammerḥāq ʾō hārṣāf"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "ENERGIZE",
@@ -8086,27 +8086,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "向……供给电力",
+          "roman": "xiàng ... gōngjǐ diànlì"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "को विद्युत शक्ति देना",
+          "roman": "ko vidyut śakti denā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "suministrar energía eléctrica a",
+          "roman": "suministrár enerjía eléktrika a"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يُزَوِّدُ بِالطَّاقَةِ الْكَهْرَبَائِيَّةِ",
+          "roman": "yuzawwidu biṭ-ṭāqati al-kahrabāʾiyyah"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לְסַפֵּק כֹּחַ חַשְׁמַלִּי לְ",
+          "roman": "lesappēq kōaḥ ḥashmallī le"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "ENGAGE",
