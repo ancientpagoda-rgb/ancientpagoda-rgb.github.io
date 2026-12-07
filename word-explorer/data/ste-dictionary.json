@@ -6,7 +6,7 @@
   "scope": "All 875 approved dictionary records are imported and grouped under 801 unique headwords. 15 headwords have draft translations. Other translations are pending.",
   "approvedEntryCount": 875,
   "uniqueHeadwordCount": 801,
-  "translatedHeadwords": 255,
+  "translatedHeadwords": 283,
   "languages": [
     "zh-CN",
     "hi",
@@ -8999,27 +8999,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "下落；受重力作用向下移动",
+          "roman": "xiàluò; shòu zhònglì zuòyòng xiàngxià yídòng"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "गिरना; गुरुत्वाकर्षण बल से नीचे जाना",
+          "roman": "girnā; gurutvākarṣaṇ bal se nīce jānā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "caer; moverse hacia abajo por la fuerza de la gravedad",
+          "roman": "caer; moverse hacia abajo por la fuerza de la gravedad"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يَسْقُطُ؛ يَتَحَرَّكُ إِلَى أَسْفَلَ بِفِعْلِ الْجَاذِبِيَّةِ",
+          "roman": "yasquṭu; yataḥarraku ilā asfala bifiʿli al-jādh ibiyyah"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לִפֹּל; לָזוּז כְּלַפֵּי מַטָּה בְּהַשְׁפָּעַת כּוֹחַ הַכְּבִידָה",
+          "roman": "lipol; lazuz kelapei matah behashpaʿat koaḥ hakv idah",
+          "speech": "לִפֹּל; לָזוּז כְּלַפֵּי מַטָּה בְּהַשְׁפָּעַת כּוֹחַ הַכְּבִידָה"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "FAR",
@@ -9033,27 +9034,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "远的；距离相对较大",
+          "roman": "yuǎn de; jùlí xiāngduì jiào dà"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "दूर; अपेक्षाकृत अधिक दूरी पर",
+          "roman": "dūr; apekṣākṛt adhik dūrī par"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "lejano; a una distancia relativamente grande",
+          "roman": "lejano; a una distancia relativamente grande"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "بَعِيد؛ عَلَى مَسَافَةٍ كَبِيرَةٍ نِسْبِيًّا",
+          "roman": "baʿīd; ʿalā masāfatin kabīratin nis biyy an"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "רָחוֹק; בְּמֶרְחָק גָּדוֹל יַחֲסִית",
+          "roman": "raḥoq; bemerḥaq gadol yaḥasit",
+          "speech": "רָחוֹק; בְּמֶרְחָק גָּדוֹל יַחֲסִית"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "FAST",
@@ -9067,27 +9069,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "快速的；速度高",
+          "roman": "kuàisù de; sùdù gāo"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "तेज़; उच्च गति वाला",
+          "roman": "tez; ucch gati vālā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "rápido; a gran velocidad",
+          "roman": "rápido; a gran velocidad"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "سَرِيع؛ ذُو سُرْعَةٍ عَالِيَةٍ",
+          "roman": "sarīʿ; dhū surʿatin ʿāliyah"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "מָהִיר; בִּמְהִירוּת גְּבוֹהָה",
+          "roman": "mahir; bimhirut gevohah",
+          "speech": "מָהִיר; בִּמְהִירוּת גְּבוֹהָה"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "FEATHER",
@@ -9101,27 +9104,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "顺桨；使螺旋桨处于阻力最小的位置",
+          "roman": "shùn jiǎng; shǐ luóxuánjiǎng chǔyú zǔlì zuì xiǎo de wèizhi"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "प्रोपेलर को न्यूनतम प्रतिरोध की स्थिति में रखना",
+          "roman": "propelar ko nyūnatam pratirodh kī sthiti meṃ rakhnā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "poner en bandera; colocar una hélice en la posición de resistencia mínima",
+          "roman": "poner en bandera; colocar una hélice en la posición de resistencia mínima"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يَضَعُ الْمِرْوَحَةَ فِي وَضْعِ أَدْنَى مُقَاوَمَةٍ",
+          "roman": "yaḍaʿu al-mirw aḥata fī waḍʿi adnā muqāwamah"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לְהַעֲבִיר מַדְחֵף לְמִצָּב שֶׁל הִתְנַגְּדוּת מִינִימָלִית",
+          "roman": "lehaʿavir madḥef lematsav shel hitnagdut minimalit",
+          "speech": "לְהַעֲבִיר מַדְחֵף לְמִצָּב שֶׁל הִתְנַגְּדוּת מִינִימָלִית"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "FEEL",
@@ -9135,27 +9139,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "触摸以查明；用触觉检查",
+          "roman": "chùmō yǐ chá míng; yòng chùjué jiǎnchá"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "छूकर पता लगाना; स्पर्श करके जाँचना",
+          "roman": "chhūkar patā lagānā; sparś karke jāṃcnā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "palpar; tocar para comprobar",
+          "roman": "palpar; tocar para comprobar"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يَتَحَسَّسُ؛ يَلْمِسُ لِيَتَحَقَّقَ",
+          "roman": "yataḥassasu; yalmisu liyataḥaqqaqa"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לָגַעַת כְּדֵי לִבְדֹּק",
+          "roman": "lagaʿat kedei livdoq",
+          "speech": "לָגַעַת כְּדֵי לִבְדֹּק"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "FILL",
@@ -9169,27 +9174,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "填充；将物品放入容器或空间，直到最大液位，或达到规定的液位、压力或数量",
+          "roman": "tiánchōng; jiāng wùpǐn fàngrù róngqì huò kōngjiān, zhídào zuìdà yèwèi, huò dádào guīdìng de yèwèi, yālì huò shùliàng"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "भरना; किसी पात्र या स्थान में अधिकतम स्तर तक, या निर्दिष्ट स्तर, दबाव या मात्रा तक डालना",
+          "roman": "bharnā; kisī pātra yā sthān meṃ adhikatam star tak, yā nirdiṣṭ star, dabāv yā mātrā tak ḍālnā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "llenar; introducir algo en un recipiente o espacio hasta el nivel máximo o hasta el nivel, la presión o la cantidad especificados",
+          "roman": "llenar; introducir algo en un recipiente o espacio hasta el nivel máximo o hasta el nivel, la presión o la cantidad especificados"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يَمْلَأُ؛ يَضَعُ شَيْئًا فِي حَاوِيَةٍ أَوْ حَيِّزٍ حَتَّى الْمُسْتَوَى الأَقْصَى، أَوْ إِلَى مُسْتَوًى أَوْ ضَغْطٍ أَوْ كَمِّيَّةٍ مُحَدَّدَةٍ",
+          "roman": "yamlaʾu; yaḍaʿu shayʾan fī ḥāwiyatin aw ḥayyizin ḥattā al-mustawā al-aqṣā, aw ilā mustawan aw ḍaghṭin aw kammiyyatin muḥaddadah"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לְמַלֵּא; לְהַכְנִיס דָּבָר לְתוֹךְ מְכָל אוֹ חָלָל עַד לַמִּדָּה הַמְּרַבִּית, אוֹ עַד לְמִדָּה, לְלַחַץ אוֹ לְכַמּוּת שֶׁצוּיְּנוּ",
+          "roman": "lemale; lehakhnis davar letokh mekhal o ḥalal ʿad lamidah hamerabit, o ʿad lemidah, lelaḥats o lekamut shetsuyenu",
+          "speech": "לְמַלֵּא; לְהַכְנִיס דָּבָר לְתוֹךְ מְכָל אוֹ חָלָל עַד לַמִּדָּה הַמְּרַבִּית, אוֹ עַד לְמִדָּה, לְלַחַץ אוֹ לְכַמּוּת שֶׁצוּיְּנוּ"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "FILTERED",
@@ -9203,27 +9209,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "经过过滤的；已经通过过滤器",
+          "roman": "jīngguò guòlǜ de; yǐjīng tōngguò guòlǜqì"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "छना हुआ; जो फ़िल्टर से गुज़रा हो",
+          "roman": "chhanā huā; jo filṭar se guzrā ho"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "filtrado; que ha pasado por un filtro",
+          "roman": "filtrado; que ha pasado por un filtro"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "مُرَشَّح؛ الَّذِي مَرَّ عَبْرَ مُرَشِّحٍ",
+          "roman": "murashshaḥ; alladhī marra ʿabra murashshiḥin"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "מְסֻנָּן; שֶׁעָבַר דֶּרֶךְ מְסַנֵּן",
+          "roman": "mesunnan; sheʿavar derekh mesanen",
+          "speech": "מְסֻנָּן; שֶׁעָבַר דֶּרֶךְ מְסַנֵּן"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "FIND",
@@ -9237,27 +9244,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "找到；通过检查而发现某物，从而了解它",
+          "roman": "zhǎodào; tōngguò jiǎnchá ér fāxiàn mǒu wù, cóng'ér liǎojiě tā"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "खोजना; जाँच करके किसी चीज़ का पता लगाना और उसे जानना",
+          "roman": "khojnā; jāṃc karke kisī cīz kā patā lagānā aur use jānnā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "encontrar; descubrir algo al examinarlo para conocerlo",
+          "roman": "encontrar; descubrir algo al examinarlo para conocerlo"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يَجِدُ؛ يَكْتَشِفُ شَيْئًا بِفَحْصِهِ لِيَعْرِفَهُ",
+          "roman": "yajidu; yaktashifu shayʾan bifaḥṣihi liyaʿrifahu"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לִמְצֹא; לְגַלּוֹת דָּבָר בְּדֶרֶךְ בְּדִיקָה כְּדֵי לָדַעַת",
+          "roman": "limtso; legalot davar bederekh bediqah kedei ladaʿat",
+          "speech": "לִמְצֹא; לְגַלּוֹת דָּבָר בְּדֶרֶךְ בְּדִיקָה כְּדֵי לָדַעַת"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "FINISH",
@@ -9271,27 +9279,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "完成结果；完成某个工序后得到的结果",
+          "roman": "wánchéng jiéguǒ; wánchéng mǒu gè gōngxù hòu dédào de jiéguǒ"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "अंतिम परिणाम; किसी परिष्करण प्रक्रिया का परिणाम",
+          "roman": "aṃtim pariṇām; kisī pariṣkaraṇ prakriyā kā pariṇām"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "acabado; resultado de un procedimiento de acabado",
+          "roman": "acabado; resultado de un procedimiento de acabado"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "نَاتِجُ التَّشْطِيب؛ نَتِيجَةُ عَمَلِيَّةِ إِنْهَاءٍ",
+          "roman": "nātiju at-tashṭīb; natījatu ʿamaliyyati inhāʾin"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "גְּמָר; הַתּוֹצָאָה שֶׁל תַּהֲלִיךְ גְּמָר",
+          "roman": "gemar; hatotsa'ah shel tahalikh gemar",
+          "speech": "גְּמָר; הַתּוֹצָאָה שֶׁל תַּהֲלִיךְ גְּמָר"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "FIRE",
@@ -9309,27 +9318,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "火；材料燃烧时产生的光和／或热 | 点火；点燃，或操作含有爆炸性材料的物品",
+          "roman": "huǒ; cáiliào ránshāo shí chǎnshēng de guāng hé/huò rè | diǎnhuǒ; diǎnrán, huò cāozuò hányǒu bàozhàxìng cáiliào de wùpǐn"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "आग; किसी पदार्थ के जलने पर उत्पन्न प्रकाश और/या ऊष्मा | प्रज्वलित करना; आग लगाना या विस्फोटक पदार्थ वाली वस्तुओं को संचालित करना",
+          "roman": "āg; kisī padārth ke jalne par utpann prakāś aur/yā ūṣmā | prajvalit karnā; āg lagānā yā visphoṭak padārth vālī vastuōṃ ko saṃcālit karnā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "fuego; luz y/o calor que produce un material al arder | disparar o encender; provocar la ignición u operar elementos que contienen material explosivo",
+          "roman": "fuego; luz y/o calor que produce un material al arder | disparar o encender; provocar la ignición u operar elementos que contienen material explosivo"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "نَار؛ الضَّوْءُ وَ/أَوِ الْحَرَارَةُ النَّاتِجَةُ عَنْ اِحْتِرَاقِ مَادَّةٍ | يُشْعِلُ؛ يُشْعِلُ النَّارَ أَوْ يُشَغِّلُ أَجْزَاءً تَحْتَوِي عَلَى مَادَّةٍ مُتَفَجِّرَةٍ",
+          "roman": "nār; aḍ-ḍawʾu wa/aw al-ḥarāratu an-nātijatu ʿan iḥtirāqi māddah | yushʿilu; yushʿilu an-nāra aw yushaghghilu ajzāʾan taḥtawī ʿalā māddatin mutafajjirah"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "אֵשׁ; אוֹר וְ/אוֹ חֹם שֶׁנִּפְלָטִים מֵחֹמֶר כַּאֲשֶׁר הוּא בּוֹעֵר | לְהַצִּית; לְהַדְלִיק אוֹ לְהַפְעִיל פְּרִיטִים שֶׁמֵּכִילִים חֹמֶר נֶפֶץ",
+          "roman": "esh; or ve/o ḥom sheniflatim meḥomer ka'asher hu boʿer | lehatsit; lehadliq o lehafʿil פריטים shemekhilim ḥomer nefets",
+          "speech": "אֵשׁ; אוֹר וְ/אוֹ חֹם שֶׁנִּפְלָטִים מֵחֹמֶר כַּאֲשֶׁר הוּא בּוֹעֵר | לְהַצִּית; לְהַדְלִיק אוֹ לְהַפְעִיל פְּרִיטִים שֶׁמֵּכִילִים חֹמֶר נֶפֶץ"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "FIRST",
@@ -9343,27 +9353,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "首先；在其他人或事物之前",
+          "roman": "shǒuxiān; zài qítā rén huò shìwù zhīqián"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "पहले; अन्य व्यक्तियों या वस्तुओं से पहले",
+          "roman": "pahle; anya vyaktiyoṃ yā vastuōṃ se pahle"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "primero; antes que otras personas o cosas",
+          "roman": "primero; antes que otras personas o cosas"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "أَوَّلًا؛ قَبْلَ الأَشْخَاصِ أَوِ الأَشْيَاءِ الأُخْرَى",
+          "roman": "awwalan; qabla al-ashkhāṣi aw al-ashyāʾi al-ukhrā"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "רִאשׁוֹנָה; לִפְנֵי אֲנָשִׁים אוֹ דְּבָרִים אֲחֵרִים",
+          "roman": "rishonah; lifnei anashim o devarim aḥerim",
+          "speech": "רִאשׁוֹנָה; לִפְנֵי אֲנָשִׁים אוֹ דְּבָרִים אֲחֵרִים"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "FIT",
@@ -9377,27 +9388,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "配合；两个相关零件之间的关系，即公差限值",
+          "roman": "pèihé; liǎng gè xiāngguān língjiàn zhījiān de guānxì, jí gōngchā xiànzhí"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "फिट; दो संबंधित भागों के बीच का संबंध और सहनशीलता की सीमा",
+          "roman": "phiṭ; do saṃbaṃdhit bhāgoṃ ke bīc kā saṃbaṃdh aur sahanśīlatā kī sīmā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "ajuste; relación entre dos piezas relacionadas y límite de tolerancia",
+          "roman": "ajuste; relación entre dos piezas relacionadas y límite de tolerancia"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "تَلَاؤُم؛ الْعَلَاقَةُ بَيْنَ جُزْأَيْنِ مُتَرَابِطَيْنِ وَحَدُّ التَّسَامُحِ",
+          "roman": "talāʾum; al-ʿalāqatu bayna juzʾayni mutarābiṭayni waḥaddu at-tasāmuḥ"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "הַתְאָמָה; הַיַּחַס בֵּין שְׁנֵי חֲלָקִים קְשׁוּרִים וְגְבוּל הַסּוֹבְלָנוּת",
+          "roman": "hat'amah; hayyaḥas bein shnei ḥalaqim qeshurim vegvul hasovlanut",
+          "speech": "הַתְאָמָה; הַיַּחַס בֵּין שְׁנֵי חֲלָקִים קְשׁוּרִים וְגְבוּל הַסּוֹבְלָנוּת"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "FLAME",
@@ -9411,27 +9423,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "火焰；燃烧的气体",
+          "roman": "huǒyàn; ránshāo de qìtǐ"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "लौ; जलती हुई गैस",
+          "roman": "lau; jaltī huī gais"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "llama; gas en combustión",
+          "roman": "llama; gas en combustión"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "لَهَب؛ غَازٌ مُشْتَعِلٌ",
+          "roman": "lahab; ghāzun mushtaʿil"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לֶהָבָה; גָּז בּוֹעֵר",
+          "roman": "lehavah; gaz boʿer",
+          "speech": "לֶהָבָה; גָּז בּוֹעֵר"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "FLAMMABLE",
@@ -9445,27 +9458,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "易燃的；容易燃烧",
+          "roman": "yìrán de; róngyì ránshāo"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "ज्वलनशील; जो आसानी से जलता है",
+          "roman": "jvalanśīl; jo āsānī se jaltā hai"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "inflamable; que arde fácilmente",
+          "roman": "inflamable; que arde fácilmente"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "قَابِلٌ لِلِاشْتِعَالِ؛ يَحْتَرِقُ بِسُهُولَةٍ",
+          "roman": "qābilun lil-ishtiʿāli; yaḥtariqu bisuhūlah"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "דָּלִיק; שֶׁנִּדְלָק בְּקַלּוּת",
+          "roman": "dalik; shenidlaq beqalut",
+          "speech": "דָּלִיק; שֶׁנִּדְלָק בְּקַלּוּת"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "FLANGE",
@@ -9479,27 +9493,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "法兰；位于某个角度的端面",
+          "roman": "fǎlán; wèiyú mǒu gè jiǎodù de duānmiàn"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "फ्लैंज; कोण पर स्थित अंतिम सतह",
+          "roman": "phlaiṃj; koṇ par sthit aṃtim satah"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "brida; superficie de extremo situada en ángulo",
+          "roman": "brida; superficie de extremo situada en ángulo"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "شَفَّة؛ سَطْحٌ طَرَفِيٌّ يَقَعُ بِزَاوِيَةٍ",
+          "roman": "shaffah; saṭḥun ṭarafiyyun yaqaʿu bizāwiyah"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "אֻגָּן; מִשְׁטַח קָצֶה שֶׁנִּמְצָא בְּזָוִית",
+          "roman": "ugan; mishtaḥ qatseh shenimtsa bezavit",
+          "speech": "אֻגָּן; מִשְׁטַח קָצֶה שֶׁנִּמְצָא בְּזָוִית"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "FLASH",
@@ -9513,27 +9528,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "闪烁；频繁地亮起和熄灭",
+          "roman": "shǎnshuò; pínfán de liàngqǐ hé xīmiè"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "झपकना; बार-बार चालू और बंद होना",
+          "roman": "jhapaknā; bār-bār cālū aur band honā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "parpadear; encenderse y apagarse con frecuencia",
+          "roman": "parpadear; encenderse y apagarse con frecuencia"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يَوْمِضُ؛ يَعْمَلُ وَيَنْطَفِئُ بِشَكْلٍ مُتَكَرِّرٍ",
+          "roman": "yūmiḍu; yaʿmalu wa-yanṭafiʾu bishaklin mutakarrir"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לְהַבְהֵב; לְהִדָּלֵק וְלִכְבּוֹת פְּעָמִים רַבּוֹת",
+          "roman": "lehavhev; lehidalek velikhbot peʿamim rabot",
+          "speech": "לְהַבְהֵב; לְהִדָּלֵק וְלִכְבּוֹת פְּעָמִים רַבּוֹת"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "FLAT",
@@ -9547,27 +9563,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "平齐的；与另一个表面处于同一平面且表面连续",
+          "roman": "píngqí de; yǔ lìng yí gè biǎomiàn chǔyú tóng yí píngmiàn qiě biǎomiàn liánxù"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "समतल; जिसकी सतह दूसरे सतह के साथ एक ही तल में और निरंतर हो",
+          "roman": "samtal; jis kī satah dūsre satah ke sāth ek hī tal meṃ aur niraṃtar ho"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "enrasado; cuya superficie está en el mismo plano y es continua con otra superficie",
+          "roman": "enrasado; cuya superficie está en el mismo plano y es continua con otra superficie"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "مُسْتَوٍ؛ سَطْحُهُ فِي الْمُسْتَوَى نَفْسِهِ وَمُتَّصِلٌ بِسَطْحٍ آخَرَ",
+          "roman": "mustawin; saṭḥuhu fī al-mustawā nafsihi wa-muttaṣilun bisaṭḥin ākhar"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "מְפֻלָּס; שֶׁהַמִּשְׁטָח שֶׁלּוֹ נִמְצָא בְּאוֹתוֹ מִישׁוֹר וְרָצִיף עִם מִשְׁטָח אַחֵר",
+          "roman": "mefulas; shehamishtaḥ shelo nimtsa be'oto mishor veratsif ʿim mishtaḥ aḥer",
+          "speech": "מְפֻלָּס; שֶׁהַמִּשְׁטָח שֶׁלּוֹ נִמְצָא בְּאוֹתוֹ מִישׁוֹר וְרָצִיף עִם מִשְׁטָח אַחֵר"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "FLEXIBLE",
@@ -9581,27 +9598,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "柔性的；能够反复轻易弯曲",
+          "roman": "róuxìng de; nénggòu fǎnfù qīngyì wānqū"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "लचीला; जिसे बार-बार आसानी से मोड़ा जा सकता है",
+          "roman": "lacīlā; jise bār-bār āsānī se moṛā jā saktā hai"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "flexible; que se puede doblar fácilmente una y otra vez",
+          "roman": "flexible; que se puede doblar fácilmente una y otra vez"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "مَرِن؛ يُمْكِنُ ثَنْيُهُ بِسُهُولَةٍ مِرَارًا",
+          "roman": "marin; yumkinu thanyuhu bisuhūlatin mirāran"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "גָּמִישׁ; שֶׁאֶפְשָׁר לְכַפֵּף בְּקַלּוּת פַּעַם אַחַר פַּעַם",
+          "roman": "gamish; she'efshar lekhapef beqalut paʿam aḥar paʿam",
+          "speech": "גָּמִישׁ; שֶׁאֶפְשָׁר לְכַפֵּף בְּקַלּוּת פַּעַם אַחַר פַּעַם"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "FLIGHT",
@@ -9615,27 +9633,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "飞行；航空器在空中的时间",
+          "roman": "fēixíng; hángkōngqì zài kōngzhōng de shíjiān"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "उड़ान; विमान के हवा में रहने का समय",
+          "roman": "uṛān; vimān ke havā meṃ rahne kā samay"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "vuelo; tiempo que una aeronave permanece en el aire",
+          "roman": "vuelo; tiempo que una aeronave permanece en el aire"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "طَيَرَان؛ الْوَقْتُ الَّذِي تَكُونُ فِيهِ الطَّائِرَةُ فِي الْجَوِّ",
+          "roman": "ṭayarān; al-waqtu alladhī takūnu fīhi aṭ-ṭāʾiratu fī al-jaww"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "טִיסָה; הַזְּמַן שֶׁכְּלִי טַיִס נִמְצָא בָּאֲוִיר",
+          "roman": "tisah; hazman shekheli tayis nimtsa ba'avir",
+          "speech": "טִיסָה; הַזְּמַן שֶׁכְּלִי טַיִס נִמְצָא בָּאֲוִיר"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "FLOW",
@@ -9653,27 +9672,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "流动；连续的流体运动 | 流动；像流体一样移动",
+          "roman": "liúdòng; liánxù de liútǐ yùndòng | liúdòng; xiàng liútǐ yíyàng yídòng"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "प्रवाह; द्रव का लगातार चलना | बहना; द्रव की तरह चलना",
+          "roman": "pravāh; drav kā lagātār calnā | bahanā; drav kī tarah calnā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "flujo; movimiento continuo de un fluido | fluir; moverse como lo hace un fluido",
+          "roman": "flujo; movimiento continuo de un fluido | fluir; moverse como lo hace un fluido"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "تَدَفُّق؛ حَرَكَةٌ مُسْتَمِرَّةٌ لِمَائِعٍ | يَتَدَفَّقُ؛ يَتَحَرَّكُ كَمَا يَتَحَرَّكُ الْمَائِعُ",
+          "roman": "tadaffuq; ḥarakatun mustamirratun limāʾiʿin | yatadaffaqu; yataḥarraku kamā yataḥarraku al-māʾiʿ"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "זְרִימָה; תְּנוּעָה רְצִיפָה שֶׁל זוֹרֵם | לִזְרֹם; לָזוּז כְּמוֹ זוֹרֵם",
+          "roman": "zerimah; tenuʿah retsifah shel zorem | lizrom; lazuz kemo zorem",
+          "speech": "זְרִימָה; תְּנוּעָה רְצִיפָה שֶׁל זוֹרֵם | לִזְרֹם; לָזוּז כְּמוֹ זוֹרֵם"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "FLUID",
@@ -9687,27 +9707,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "流体；液体或气体",
+          "roman": "liútǐ; yètǐ huò qìtǐ"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "तरल पदार्थ; द्रव या गैस",
+          "roman": "taral padārth; drav yā gais"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "fluido; líquido o gas",
+          "roman": "fluido; líquido o gas"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "مَائِع؛ سَائِلٌ أَوْ غَازٌ",
+          "roman": "māʾiʿ; sāʾilun aw ghāz"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "זוֹרֵם; נוֹזֵל אוֹ גָּז",
+          "roman": "zorem; nozel o gaz",
+          "speech": "זוֹרֵם; נוֹזֵל אוֹ גָּז"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "FLUSH",
@@ -9725,27 +9746,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "齐平的；与另一个表面处于同一平面或连续 | 冲洗；移除某物，或使液体流过以进行操作",
+          "roman": "qípíng de; yǔ lìng yí gè biǎomiàn chǔyú tóng yí píngmiàn huò liánxù | chōngxǐ; yíchú mǒu wù, huò shǐ yètǐ liúguò yǐ jìnxíng cāozuò"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "समतल; दूसरे सतह के साथ एक ही तल में या निरंतर | फ्लश करना; किसी चीज़ को हटाना या तरल के प्रवाह से संचालन करना",
+          "roman": "samtal; dūsre satah ke sāth ek hī tal meṃ yā niraṃtar | phlaś karnā; kisī cīz ko haṭānā yā taral ke pravāh se saṃcālan karnā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "enrasado; al mismo nivel o en continuidad con otra superficie | lavar o purgar; eliminar algo o hacer funcionar mediante un flujo de líquido",
+          "roman": "enrasado; al mismo nivel o en continuidad con otra superficie | lavar o purgar; eliminar algo o hacer funcionar mediante un flujo de líquido"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "مُسْتَوٍ؛ عَلَى الْمُسْتَوَى نَفْسِهِ أَوْ مُتَّصِلٌ بِسَطْحٍ آخَرَ | يَغْسِلُ أَوْ يَطْرُدُ؛ يُزِيلُ شَيْئًا أَوْ يُشَغِّلُ بِتَدَفُّقِ سَائِلٍ",
+          "roman": "mustawin; ʿalā al-mustawā nafsihi aw muttaṣilun bisaṭḥin ākhar | yaghsilu aw yaṭrudu; yuzīlu shayʾan aw yushaghghilu bitadaffuqi sāʾilin"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "מְפֻלָּס; בְּאוֹתוֹ גֹּבַהּ אוֹ רָצִיף עִם מִשְׁטָח אַחֵר | לִשְׁטֹף; לְהָסִיר דָּבָר אוֹ לְהַפְעִיל בְּאֶמְצָעוּת זְרִימַת נוֹזֵל",
+          "roman": "mefulas; be'oto govah o ratsif ʿim mishtaḥ aḥer | lishtof; lehasir davar o lehafʿil be'emtsaʿut zerimat nozel",
+          "speech": "מְפֻלָּס; בְּאוֹתוֹ גֹּבַהּ אוֹ רָצִיף עִם מִשְׁטָח אַחֵר | לִשְׁטֹף; לְהָסִיר דָּבָר אוֹ לְהַפְעִיל בְּאֶמְצָעוּת זְרִימַת נוֹזֵל"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "FOLD",
@@ -9759,27 +9781,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "折叠；将某物对折，或使其自身对折",
+          "roman": "zhédié; jiāng mǒu wù duìzhé, huò shǐ qí zìshēn duìzhé"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "मोड़ना; किसी वस्तु को दोहरा करना या उसे अपने ऊपर मोड़ना",
+          "roman": "moṛnā; kisī vastu ko dohrā karnā yā use apne ūpar moṛnā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "doblar; plegar algo por la mitad o hacer que se pliegue sobre sí mismo",
+          "roman": "doblar; plegar algo por la mitad o hacer que se pliegue sobre sí mismo"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يَطْوِي؛ يَثْنِي شَيْئًا إِلَى النِّصْفِ أَوْ يَجْعَلُهُ يَنْثَنِي عَلَى نَفْسِهِ",
+          "roman": "yaṭwī; yathnī shayʾan ilā an-niṣfi aw yajʿaluhu yanthanī ʿalā nafsihi"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לְקַפֵּל; לְקַפֵּל דָּבָר לַחֲצִי אוֹ לִגְרֹם לוֹ לְהִתְקַפֵּל עַל עַצְמוֹ",
+          "roman": "leqapel; leqapel davar laḥatsi o ligrom lo lehitqapel ʿal ʿatsmo",
+          "speech": "לְקַפֵּל; לְקַפֵּל דָּבָר לַחֲצִי אוֹ לִגְרֹם לוֹ לְהִתְקַפֵּל עַל עַצְמוֹ"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "FOLLOW",
@@ -9793,27 +9816,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "跟随；随后到来，或跟在后面",
+          "roman": "gēnsuí; suíhòu dàolái, huò gēn zài hòumiàn"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "अनुसरण करना; बाद में आना या पीछे जाना",
+          "roman": "anusaraṇ karnā; bād meṃ ānā yā pīche jānā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "seguir; venir después o ir detrás",
+          "roman": "seguir; venir después o ir detrás"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يَتْبَعُ؛ يَأْتِي بَعْدَ شَيْءٍ أَوْ يَذْهَبُ خَلْفَهُ",
+          "roman": "yatbaʿu; yaʾtī baʿda shayʾin aw yadhhabu khalfahu"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לַעֲקֹב; לָבוֹא אַחֲרֵי דָּבָר אוֹ לָלֶכֶת אַחֲרָיו",
+          "roman": "laʿaqov; lavo aḥarei davar o lalekhet aḥarav",
+          "speech": "לַעֲקֹב; לָבוֹא אַחֲרֵי דָּבָר אוֹ לָלֶכֶת אַחֲרָיו"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "FOR",
@@ -9827,27 +9851,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "用于；功能词，表示目的、意图、时间、结果或动作对象",
+          "roman": "yòngyú; gōngnéng cí, biǎoshì mùdì, yìtú, shíjiān, jiéguǒ huò dòngzuò duìxiàng"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "के लिए; उद्देश्य, इरादा, समय, परिणाम या क्रिया के कर्म को दर्शाने वाला शब्द",
+          "roman": "ke liye; uddeśya, irādā, samay, pariṇām yā kriyā ke karm ko darśāne vālā śabd"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "para; palabra funcional que indica propósito, intención, tiempo, resultado u objeto de una acción",
+          "roman": "para; palabra funcional que indica propósito, intención, tiempo, resultado u objeto de una acción"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "لِـ؛ كَلِمَةٌ وَظِيفِيَّةٌ تُبَيِّنُ الْغَرَضَ أَوِ النِّيَّةَ أَوِ الْوَقْتَ أَوِ النَّتِيجَةَ أَوْ مَوْضُوعَ الْفِعْلِ",
+          "roman": "li-; kalimatun waẓīfiyyatun tubayyinu al-gharaḍa aw an-niyyata aw al-waqta aw an-natījata aw mawḍūʿa al-fiʿl"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לְ; מִלַּת תַּפְקִיד שֶׁמַּצְבִּיעָה עַל מַטָּרָה, כַּוָּנָה, זְמַן, תּוֹצָאָה אוֹ מוּשָׂא הַפְּעֻלָּה",
+          "roman": "le; milat tafqid shematsbiʿah ʿal matarah, kavanah, zman, totsa'ah o musa hapeʿulah",
+          "speech": "לְ; מִלַּת תַּפְקִיד שֶׁמַּצְבִּיעָה עַל מַטָּרָה, כַּוָּנָה, זְמַן, תּוֹצָאָה אוֹ מוּשָׂא הַפְּעֻלָּה"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "FOR EXAMPLE",
@@ -9861,27 +9886,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "例如；用于引出一个典型案例",
+          "roman": "lìrú; yòngyú yǐnchū yí gè diǎnxíng ànlì"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "उदाहरण के लिए; किसी सामान्य उदाहरण को प्रस्तुत करने के लिए प्रयुक्त",
+          "roman": "udāharaṇ ke lie; kisī sāmānya udāharaṇ ko prastut karne ke lie prayukta"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "por ejemplo; se utiliza para introducir un caso típico",
+          "roman": "por ejemplo; se utiliza para introducir un caso típico"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "عَلَى سَبِيلِ الْمِثَالِ؛ تُسْتَعْمَلُ لِتَقْدِيمِ حَالَةٍ نَمُوذَجِيَّةٍ",
+          "roman": "ʿalā sabīli al-mithāl; tustaʿmalu litaqdīmi ḥālatin namūdhajiyyah"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לְדוּגְמָה; מִשְׁתַּמֵּשִׁים בָּזֶה כְּדֵי לְהַצִּיג מִקְרֶה מְיַצֵּג",
+          "roman": "ledugmah; mishtamshim bazeh kedei lehatsig miqreh meyatseg",
+          "speech": "לְדוּגְמָה; מִשְׁתַּמֵּשִׁים בָּזֶה כְּדֵי לְהַצִּיג מִקְרֶה מְיַצֵּג"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "FORWARD",
@@ -9899,27 +9925,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "前部的；更靠近前方 | 向前；朝前方的方向",
+          "roman": "qiánbù de; gèng kàojìn qiánfāng | xiàng qián; cháo qiánfāng de fāngxiàng"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "अग्र भाग का; सामने के अधिक निकट | आगे की ओर; सामने की दिशा में",
+          "roman": "agra bhāg kā; sāmne ke adhik nikaṭ | āge kī or; sāmne kī diśā meṃ"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "delantero; más cerca de la parte frontal | hacia delante; en dirección a la parte frontal",
+          "roman": "delantero; más cerca de la parte frontal | hacia delante; en dirección a la parte frontal"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "أَمَامِيّ؛ أَقْرَبُ إِلَى الْجُزْءِ الأَمَامِيِّ | إِلَى الأَمَامِ؛ فِي اتِّجَاهِ الْمُقَدِّمَةِ",
+          "roman": "amāmiyy; aqrabu ilā al-juzʾi al-amāmiyyi | ilā al-amām; fī ittijāhi al-muqaddimah"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "קִדְמִי; קָרוֹב יוֹתֵר לַחֵלֶק הַקִּדְמִי | קָדִימָה; בְּכִוּוּן הַחֵלֶק הַקִּדְמִי",
+          "roman": "qidmi; qarov yoter laḥeleq haqidmi | qadimah; bekivun haḥeleq haqidmi",
+          "speech": "קִדְמִי; קָרוֹב יוֹתֵר לַחֵלֶק הַקִּדְמִי | קָדִימָה; בְּכִוּוּן הַחֵלֶק הַקִּדְמִי"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "FORWARD OF",
@@ -9933,27 +9960,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "在……前方；位于更靠近前部的位置",
+          "roman": "zài … qiánfāng; wèiyú gèng kàojìn qiánbù de wèizhi"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "के आगे; सामने के भाग के अधिक निकट स्थित",
+          "roman": "ke āge; sāmne ke bhāg ke adhik nikaṭ sthit"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "por delante de; en una posición más cercana a la parte delantera",
+          "roman": "por delante de; en una posición más cercana a la parte delantera"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "أَمَامَ؛ فِي مَوْضِعٍ أَقْرَبَ إِلَى الْجُزْءِ الأَمَامِيِّ",
+          "roman": "amāma; fī mawḍiʿin aqraba ilā al-juzʾi al-amāmiyyi"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לִפְנֵי; בְּמִיקוּם קָרוֹב יוֹתֵר לַחֵלֶק הַקִּדְמִי",
+          "roman": "lifnei; bemiq um qarov yoter laḥeleq haqidmi",
+          "speech": "לִפְנֵי; בְּמִיקוּם קָרוֹב יוֹתֵר לַחֵלֶק הַקִּדְמִי"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "FREE",
