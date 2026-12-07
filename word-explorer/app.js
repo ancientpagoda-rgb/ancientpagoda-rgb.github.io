@@ -46,7 +46,45 @@ const h=[...doc.querySelectorAll("h3,h4")].find(x=>/^etymology(\s+\d+)?$/i.test(
 const parts=[];let n=h.nextElementSibling;while(n&&!/^H[234]$/.test(n.tagName)&&parts.join(" ").length<850){const t=textOf(n);if(t)parts.push(t);n=n.nextElementSibling}
 return parts.join(" ").slice(0,850)||"The etymology heading exists, but its text could not be extracted. Open the full entry for details.";
 }
+let espeakEnginePromise=null;
+let espeakAudioContext=null;
+let espeakSource=null;
+async function getEspeakEngine(){
+ if(!espeakEnginePromise){
+  espeakEnginePromise=(async()=>{
+   const {createEspeak,toFloat32}=await import("https://esm.sh/@spelling-creator/spellophone@0.2.1/browser");
+   const engine=await createEspeak({cdn:"jsdelivr"});
+   await engine.loadVoice("he");
+   return {engine,toFloat32};
+  })().catch(error=>{espeakEnginePromise=null;throw error});
+ }
+ return espeakEnginePromise;
+}
+async function speakWithEspeak(text){
+ const AudioCtx=window.AudioContext||window.webkitAudioContext;
+ if(!AudioCtx)throw Error("Web Audio is not supported in this browser.");
+ if(!espeakAudioContext)espeakAudioContext=new AudioCtx();
+ if(espeakAudioContext.state==="suspended")await espeakAudioContext.resume();
+ if(espeakSource){try{espeakSource.stop()}catch{}espeakSource=null}
+ const {engine,toFloat32}=await getEspeakEngine();
+ engine.setVoice("he");
+ const result=engine.synthesize(text,{rate:145});
+ const buffer=espeakAudioContext.createBuffer(1,result.samples.length,result.sampleRate);
+ buffer.copyToChannel(toFloat32(result.samples),0);
+ const source=espeakAudioContext.createBufferSource();
+ source.buffer=buffer;
+ source.connect(espeakAudioContext.destination);
+ espeakSource=source;
+ source.onended=()=>{if(espeakSource===source)espeakSource=null};
+ if(espeakAudioContext.state==="suspended")await espeakAudioContext.resume();
+ source.start();
+}
 async function speak(text,lang){
+ if(lang.code==="he"){
+  try{await speakWithEspeak(text)}
+  catch(error){console.error("Hebrew eSpeak NG playback failed:",error);alert("Hebrew speech could not be loaded. Check your internet connection and try again. "+(error.message||""))}
+  return;
+ }
  if(!("speechSynthesis" in window)){alert("Speech playback is not supported by this browser.");return}
  const synth=window.speechSynthesis;
  synth.cancel();
@@ -63,13 +101,10 @@ async function speak(text,lang){
  const locale=lang.speech.toLowerCase();
  const base=locale.split("-")[0];
  let candidates=voices.filter(v=>v.lang.toLowerCase()===locale);
- // Allow a base-language voice for Hebrew, but never substitute Cantonese or another Chinese locale for Mandarin.
  if(!candidates.length&&lang.code!=="zh-CN"){
   candidates=voices.filter(v=>v.lang.toLowerCase()===base);
  }
  if(lang.code==="zh-CN"&&!candidates.length){
-  // Firefox/eSpeak may expose Mandarin as "cmn" instead of "zh-CN".
-  // Never accept Cantonese ("yue").
   candidates=voices.filter(v=>["zh","zh-hans","zh-cn","cmn"].includes(v.lang.toLowerCase()));
  }
  if(!candidates.length){
@@ -80,7 +115,7 @@ async function speak(text,lang){
  }
  const u=new SpeechSynthesisUtterance(text);
  u.lang=lang.speech;
- u.rate=lang.code==="zh-CN"||lang.code==="he"?0.82:0.88;
+ u.rate=lang.code==="zh-CN"?0.82:0.88;
  u.voice=candidates.find(v=>v.localService)||candidates[0];
  synth.speak(u);
 }
