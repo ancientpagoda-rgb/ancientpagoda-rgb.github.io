@@ -6,7 +6,7 @@
   "scope": "All 875 approved dictionary records are imported and grouped under 801 unique headwords. 15 headwords have draft translations. Other translations are pending.",
   "approvedEntryCount": 875,
   "uniqueHeadwordCount": 801,
-  "translatedHeadwords": 326,
+  "translatedHeadwords": 340,
   "languages": [
     "zh-CN",
     "hi",
@@ -11206,7 +11206,7 @@
         },
         "ar": {
           "text": "يُمْسِكُ؛ يَسْتَمِرُّ فِي إِمْسَاكِ شَيْءٍ بِالْيَدِ أَوْ بِالْقَبْضَةِ | يُبْقِي؛ يَسْتَمِرُّ فِي وُجُودِ شَيْءٍ فِي مَوْقِعٍ أَوْ وَضْعٍ أَوْ حَالَةٍ مُحَدَّدَةٍ",
-          "roman": "yumsiku; yastamिरru fī imsāki shayʾin bil-yadi aw bil-qabḍah | yubqī; yastamirru fī wujūdi shayʾin fī mawqiʿin aw waḍʿin aw ḥālatin muḥaddadah"
+          "roman": "yumsiku; yastamirru fī imsāki shayʾin bil-yadi aw bil-qabḍah | yubqī; yastamirru fī wujūdi shayʾin fī mawqiʿin aw waḍʿin aw ḥālatin muḥaddadah"
         },
         "he": {
           "text": "לֶאֱחֹז; לְהַמְשִׁיךְ לְהַחֲזִיק בַּיָּד אוֹ בִּתְפִיסָה | לִשְׁמֹר; לְהַמְשִׁיךְ לְהַחֲזִיק בְּמִיקּוּם, בְּמַצָּב אוֹ בִּתְנַאי מְסֻיָּם",
@@ -11508,27 +11508,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "识别；使用指定的代码或标记赋予身份 | 显示身份",
+          "roman": "shíbié; shǐyòng zhǐdìng de dàimǎ huò biāojì fùyǔ shēnfèn | xiǎnshì shēnfèn"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "पहचान देना; निर्दिष्ट कोड या चिह्न का उपयोग करके पहचान देना | पहचान दिखाना",
+          "roman": "pahcān denā; nirdiṣṭ koḍ yā cihn kā upyog karke pahcān denā | pahcān dikhānā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "identificar; asignar una identidad mediante un código o una marca especificados | mostrar una identidad",
+          "roman": "identificar; asignar una identidad mediante un código o una marca especificados | mostrar una identidad"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يُعَرِّفُ؛ يُعْطِي هُوِيَّةً بِاسْتِخْدَامِ رَمْزٍ أَوْ عَلَامَةٍ مُحَدَّدَةٍ | يُظْهِرُ هُوِيَّةً",
+          "roman": "yuʿarrifu; yuʿṭī huwiyyatan biistikhdāmi ramzin aw ʿalāmatin muḥaddadah | yuẓhiru huwiyyah"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לְזַהוֹת; לָתֵת זֶהוּת בְּאֶמְצָעוּת קוֹד אוֹ סִימָן מֻגְדָּר | לְהַצִּיג זֶהוּת",
+          "roman": "lezahot; latet zehut beʾemtsaʿut qod o siman מוגדר | lehatsig zehut",
+          "speech": "לְזַהוֹת; לָתֵת זֶהוּת בְּאֶמְצָעוּת קוֹד אוֹ סִימָן מֻגְדָּר | לְהַצִּיג זֶהוּת"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "IF",
@@ -11542,27 +11543,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "如果；在……情况下、以……为条件或假如",
+          "roman": "rúguǒ; zài … qíngkuàng xià, yǐ … wéi tiáojiàn huò jiǎrú"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "यदि; इस स्थिति में, इस शर्त पर या ऐसी दशा में कि",
+          "roman": "yadi; is sthiti meṃ, is śart par yā aisī daśā meṃ ki"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "si; en el caso de que, con la condición de que o en caso de",
+          "roman": "si; en el caso de que, con la condición de que o en caso de"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "إِذَا؛ فِي حَالَةِ أَنَّ، أَوْ بِشَرْطِ أَنَّ، أَوْ فِي حَالِ",
+          "roman": "idhā; fī ḥālati anna, aw bisharṭi anna, aw fī ḥāli"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "אִם; בַּמִּקְרֶה שֶׁ, בַּתְּנַאי שֶׁ, אוֹ בְּמִקְרֶה שֶׁ",
+          "roman": "im; bamiqreh she, batnaʾi she, o bemiqreh she",
+          "speech": "אִם; בַּמִּקְרֶה שֶׁ, בַּתְּנַאי שֶׁ, אוֹ בְּמִקְרֶה שֶׁ"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "IGNORE",
@@ -11576,27 +11578,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "忽略；不去考虑某事，也不对某事采取行动",
+          "roman": "hūlüè; bù qù kǎolǜ mǒu shì, yě bù duì mǒu shì cǎiqǔ xíngdòng"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "अनदेखा करना; किसी बात पर ध्यान न देना और उसके बारे में कुछ न करना",
+          "roman": "andekhā karnā; kisī bāt par dhyān na denā aur usake bāre meṃ kuch na karnā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "ignorar; no pensar en algo ni hacer nada al respecto",
+          "roman": "ignorar; no pensar en algo ni hacer nada al respecto"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يَتَجَاهَلُ؛ لَا يُفَكِّرُ فِي شَيْءٍ وَلَا يَفْعَلُ شَيْئًا بِشَأْنِهِ",
+          "roman": "yatajāhalu; lā yufakkiru fī shayʾin walā yafʿalu shayʾan bishāʾnihi"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לְהִתְעַלֵּם; לֹא לַחְשֹׁב עַל דָּבָר וְלֹא לַעֲשׂוֹת דָּבָר בִּקְשָׁר אֵלָיו",
+          "roman": "lehitʿalem; lo laḥshov ʿal davar velo laʿasot davar biqshar elav",
+          "speech": "לְהִתְעַלֵּם; לֹא לַחְשֹׁב עַל דָּבָר וְלֹא לַעֲשׂוֹת דָּבָר בִּקְשָׁר אֵלָיו"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "ILLUMINATE",
@@ -11610,27 +11613,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "照亮；用外部光源使某物可见",
+          "roman": "zhàoliàng; yòng wàibù guāngyuán shǐ mǒu wù kějiàn"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "प्रकाशित करना; बाहरी प्रकाश स्रोत से किसी चीज़ को दिखाई देने योग्य बनाना",
+          "roman": "prakāśit karnā; bāharī prakāś srot se kisī cīz ko dikhāī dene yogya banānā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "iluminar; hacer visible algo con una fuente de luz externa",
+          "roman": "iluminar; hacer visible algo con una fuente de luz externa"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يُضِيءُ؛ يَجْعَلُ شَيْئًا مَرْئِيًّا بِمَصْدَرِ ضَوْءٍ خَارِجِيٍّ",
+          "roman": "yuḍīʾu; yajʿalu shayʾan marʾiyyan bimaṣdari ḍawʾin khārijiyy"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לְהָאִיר; לַהֲפֹךְ דָּבָר לְנִרְאֶה בְּאֶמְצָעוּת מְקוֹר אוֹר חִיצוֹנִי",
+          "roman": "lehaʾir; lahafokh davar lenirʾeh beʾemtsaʿut meqor or ḥitsoni",
+          "speech": "לְהָאִיר; לַהֲפֹךְ דָּבָר לְנִרְאֶה בְּאֶמְצָעוּת מְקוֹר אוֹר חִיצוֹנִי"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "IMMEDIATELY",
@@ -11644,27 +11648,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "立即；没有时间或空间间隔",
+          "roman": "lìjí; méiyǒu shíjiān huò kōngjiān jiàngé"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "तुरंत; समय या स्थान का अंतराल हुए बिना",
+          "roman": "turaṃt; samay yā sthān kā antarāl hue binā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "inmediatamente; sin intervalo de tiempo ni de espacio",
+          "roman": "inmediatamente; sin intervalo de tiempo ni de espacio"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "فَوْرًا؛ دُونَ فَاصِلٍ زَمَنِيٍّ أَوْ مَكَانِيٍّ",
+          "roman": "fawran; dūna fāṣilin zamanīyyin aw makāniyy"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "מִיָּד; בְּלִי הֶפְסֵק שֶׁל זְמַן אוֹ מֶרְחָב",
+          "roman": "miyad; beli hefseq shel zman o merḥav",
+          "speech": "מִיָּד; בְּלִי הֶפְסֵק שֶׁל זְמַן אוֹ מֶרְחָב"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "IMPORTANT",
@@ -11678,27 +11683,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "重要的；具有显著影响的",
+          "roman": "zhòngyào de; jùyǒu xiǎnzhù yǐngxiǎng de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "महत्वपूर्ण; जिसका महत्वपूर्ण प्रभाव हो",
+          "roman": "mahatvapūrṇ; jisakā mahatvapūrṇ prabhāv ho"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "importante; que tiene un efecto significativo",
+          "roman": "importante; que tiene un efecto significativo"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "مُهِمّ؛ لَهُ تَأْثِيرٌ كَبِيرٌ",
+          "roman": "muhimm; lahu taʾthīrun kabīr"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "חָשׁוּב; שֶׁיֵּשׁ לוֹ הַשְׁפָּעָה מַשְׁמָעוּתִית",
+          "roman": "ḥashuv; sheyesh lo hashpaʿah mashmaʿutit",
+          "speech": "חָשׁוּב; שֶׁיֵּשׁ לוֹ הַשְׁפָּעָה מַשְׁמָעוּתִית"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "IN",
@@ -11716,27 +11722,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "进入；到某个地点或位置 | 在；表示地点、位置、状态、时间或范围",
+          "roman": "jìnrù; dào mǒu ge dìdiǎn huò wèizhi | zài; biǎoshì dìdiǎn, wèizhi, zhuàngtài, shíjiān huò fànwéi"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "अंदर; किसी स्थान या स्थिति में जाना | में; स्थान, स्थिति, अवस्था, समय या सीमा बताने वाला शब्द",
+          "roman": "andar; kisī sthān yā sthiti meṃ jānā | meṃ; sthān, sthiti, avasthā, samay yā sīmā batāne vālā śabd"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "dentro; hacia un lugar o una posición | en; palabra funcional que indica lugar, posición, condición, tiempo o límites",
+          "roman": "dentro; hacia un lugar o una posición | en; palabra funcional que indica lugar, posición, condición, tiempo o límites"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "إِلَى الدَّاخِلِ؛ إِلَى مَوْقِعٍ أَوْ وَضْعٍ | فِي؛ كَلِمَةٌ وَظِيفِيَّةٌ تُبَيِّنُ الْمَكَانَ أَوِ الْمَوْضِعَ أَوِ الْحَالَةَ أَوِ الزَّمَنَ أَوِ الْحُدُودَ",
+          "roman": "ilā ad-dākhil; ilā mawqiʿin aw waḍʿ | fī; kalimatun waẓīfiyyatun tubayyinu al-makāna aw al-mawḍiʿa aw al-ḥālata aw az-zamana aw al-ḥudūd"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לְתוֹךְ; אֶל מָקוֹם אוֹ מִיקּוּם | בְּ; מִלַּת תַּפְקִיד שֶׁמְּצַיֶּנֶת מָקוֹם, מִיקּוּם, מַצָּב, זְמַן אוֹ גְּבוּלוֹת",
+          "roman": "letokh; el maqom o miqum | be; מילת tafqid shemetsayenet maqom, miqum, matsav, zman o gevulot",
+          "speech": "לְתוֹךְ; אֶל מָקוֹם אוֹ מִיקּוּם | בְּ; מִלַּת תַּפְקִיד שֶׁמְּצַיֶּנֶת מָקוֹם, מִיקּוּם, מַצָּב, זְמַן אוֹ גְּבוּלוֹת"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "IN FRONT OF",
@@ -11750,27 +11757,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "在……前面；处于前方的位置",
+          "roman": "zài … qiánmiàn; chǔyú qiánfāng de wèizhi"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "के सामने; आगे की स्थिति में",
+          "roman": "ke sāmne; āge kī sthiti meṃ"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "delante de; en una posición situada más adelante",
+          "roman": "delante de; en una posición situada más adelante"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "أَمَامَ؛ فِي مَوْضِعٍ مُتَقَدِّمٍ",
+          "roman": "amāma; fī mawḍiʿin mutaqaddim"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לִפְנֵי; בְּמִיקּוּם קִדְמִי",
+          "roman": "lifnei; bemiqum qadmi",
+          "speech": "לִפְנֵי; בְּמִיקּוּם קִדְמִי"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "IN PROGRESS",
@@ -11784,27 +11792,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "正在进行；正在发生",
+          "roman": "zhèngzài jìnxíng; zhèngzài fāshēng"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "जारी; घटित हो रहा",
+          "roman": "jārī; ghaṭit ho rahā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "en curso; que está ocurriendo",
+          "roman": "en curso; que está ocurriendo"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "قَيْدَ التَّنْفِيذِ؛ يَحْدُثُ فِي الْوَقْتِ الْحَالِيِّ",
+          "roman": "qayda at-tanfīdh; yaḥduthu fī al-waqti al-ḥāliyy"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "בְּמַהֲלָךְ; מִתְרַחֵשׁ",
+          "roman": "bemahalakh; mitraḥesh",
+          "speech": "בְּמַהֲלָךְ; מִתְרַחֵשׁ"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "INBOARD",
@@ -11822,27 +11831,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "靠内的；更接近纵向轴线的 | 向内；处于或移向更接近纵向轴线的位置",
+          "roman": "kào nèi de; gèng jiējìn zòngxiàng zhóuxiàn de | xiàng nèi; chǔyú huò yíxiàng gèng jiējìn zòngxiàng zhóuxiàn de wèizhi"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "अंदर की ओर स्थित; अनुदैर्ध्य अक्ष के अधिक निकट | अंदर की ओर; अनुदैर्ध्य अक्ष के अधिक निकट स्थिति में या उसकी ओर",
+          "roman": "andar kī or sthit; anudairghya akṣ ke adhik nikaṭ | andar kī or; anudairghya akṣ ke adhik nikaṭ sthiti meṃ yā usakī or"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "interior; más cerca del eje longitudinal | hacia el interior; en una posición más cercana al eje longitudinal o hacia ella",
+          "roman": "interior; más cerca del eje longitudinal | hacia el interior; en una posición más cercana al eje longitudinal o hacia ella"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "دَاخِلِيّ؛ أَقْرَبُ إِلَى الْمِحْوَرِ الطُّولِيِّ | نَحْوَ الدَّاخِلِ؛ فِي مَوْضِعٍ أَقْرَبَ إِلَى الْمِحْوَرِ الطُّولِيِّ أَوْ إِلَيْهِ",
+          "roman": "dākhilī; aqrabu ilā al-miḥwari aṭ-ṭūlī | naḥwa ad-dākhil; fī mawḍiʿin aqraba ilā al-miḥwari aṭ-ṭūlī aw ilayhi"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "פְּנִימִי; קָרוֹב יוֹתֵר לַצִּיר הָאֹרֶכִי | כְּלַפֵּי פְּנִים; בְּמִיקּוּם קָרוֹב יוֹתֵר לַצִּיר הָאֹרֶכִי אוֹ לְעֶבְרוֹ",
+          "roman": "penimi; qarov yoter latsir haʾorkhi | kelapei pnim; bemiqum qarov yoter latsir haʾorkhi o leʿevro",
+          "speech": "פְּנִימִי; קָרוֹב יוֹתֵר לַצִּיר הָאֹרֶכִי | כְּלַפֵּי פְּנִים; בְּמִיקּוּם קָרוֹב יוֹתֵר לַצִּיר הָאֹרֶכִי אוֹ לְעֶבְרוֹ"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "INBOARD OF",
@@ -11856,27 +11866,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "在……内侧；处于更接近纵向轴线的位置",
+          "roman": "zài … nèicè; chǔyú gèng jiējìn zòngxiàng zhóuxiàn de wèizhi"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "के अंदर की ओर; अनुदैर्ध्य अक्ष के अधिक निकट स्थिति में",
+          "roman": "ke andar kī or; anudairghya akṣ ke adhik nikaṭ sthiti meṃ"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "más hacia el interior que; en una posición más cercana al eje longitudinal que",
+          "roman": "más hacia el interior que; en una posición más cercana al eje longitudinal que"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "إِلَى الدَّاخِلِ مِنْ؛ فِي مَوْضِعٍ أَقْرَبَ إِلَى الْمِحْوَرِ الطُّولِيِّ",
+          "roman": "ilā ad-dākhili min; fī mawḍiʿin aqraba ilā al-miḥwari aṭ-ṭūlī"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "פְּנִימִית לְ; בְּמִיקּוּם קָרוֹב יוֹתֵר לַצִּיר הָאֹרֶכִי",
+          "roman": "penimit le; bemiqum qarov yoter latsir haʾorkhi",
+          "speech": "פְּנִימִית לְ; בְּמִיקּוּם קָרוֹב יוֹתֵר לַצִּיר הָאֹרֶכִי"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "INCIDENT",
@@ -11890,27 +11901,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "事故；可能造成损害或危险后果的重要事件",
+          "roman": "shìgù; kěnéng zàochéng sǔnhài huò wēixiǎn hòuguǒ de zhòngyào shìjiàn"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "घटना; ऐसी महत्वपूर्ण घटना जिससे नुकसान या खतरनाक परिणाम हो सकते हैं",
+          "roman": "ghaṭnā; aisī mahatvapūrṇ ghaṭnā jisase nuksān yā khatarnāk pariṇām ho sakte haiṃ"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "incidente; suceso importante que puede causar daños o tener resultados peligrosos",
+          "roman": "incidente; suceso importante que puede causar daños o tener resultados peligrosos"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "حَادِثَة؛ وَاقِعَةٌ مُهِمَّةٌ يُمْكِنُ أَنْ تُسَبِّبَ ضَرَرًا أَوْ نَتَائِجَ خَطِرَةً",
+          "roman": "ḥādithah; wāqiʿatun muhimmah yumkinu an tusabbiba ḍararan aw natāʾija khaṭirah"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "תַּקָּרִית; אֵרוּעַ חָשׁוּב שֶׁעָלוּל לִגְרֹם לְנֵזֶק אוֹ לְתוֹצָאוֹת מְסֻכָּנוֹת",
+          "roman": "taqarit; eruaḥ ḥashuv sheʿalul ligrom lenizeq o letotsaʾot mesukanot",
+          "speech": "תַּקָּרִית; אֵרוּעַ חָשׁוּב שֶׁעָלוּל לִגְרֹם לְנֵזֶק אוֹ לְתוֹצָאוֹת מְסֻכָּנוֹת"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "INCLUDE",
@@ -11924,27 +11936,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "包括；使某物成为一部分，或本身成为一部分",
+          "roman": "bāokuò; shǐ mǒu wù chéngwéi yí bùfen, huò běnshēn chéngwéi yí bùfen"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "शामिल करना; किसी चीज़ को एक भाग बनाना या स्वयं एक भाग होना",
+          "roman": "śāmil karnā; kisī cīz ko ek bhāg banānā yā svayaṃ ek bhāg honā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "incluir; hacer que algo forme parte de algo o formar parte de ello",
+          "roman": "incluir; hacer que algo forme parte de algo o formar parte de ello"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يَشْمَلُ؛ يَجْعَلُ شَيْئًا جُزْءًا مِنْ شَيْءٍ أَوْ يَكُونُ هُوَ جُزْءًا مِنْهُ",
+          "roman": "yashmalu; yajʿalu shayʾan juzʾan min shayʾin aw yakūnu huwa juzʾan minhu"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לִכְלוֹל; לַהֲפֹךְ דָּבָר לְחֵלֶק מִדָּבָר אוֹ לִהְיוֹת חֵלֶק מִמֶּנּוּ",
+          "roman": "likhlol; lahafokh davar leḥeleq midavar o lihyot ḥeleq mimenu",
+          "speech": "לִכְלוֹל; לַהֲפֹךְ דָּבָר לְחֵלֶק מִדָּבָר אוֹ לִהְיוֹת חֵלֶק מִמֶּנּוּ"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "INCORRECT",
@@ -11958,27 +11971,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "不正确的；错误的",
+          "roman": "bù zhèngquè de; cuòwù de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "गलत; सही नहीं",
+          "roman": "galat; sahī nahīṃ"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "incorrecto; que no es correcto",
+          "roman": "incorrecto; que no es correcto"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "غَيْرُ صَحِيح؛ لَيْسَ صَحِيحًا",
+          "roman": "ghayru ṣaḥīḥ; laysa ṣaḥīḥan"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לֹא נָכוֹן; שֶׁאֵינוֹ נָכוֹן",
+          "roman": "lo nakhon; sheʾeino nakhon",
+          "speech": "לֹא נָכוֹן; שֶׁאֵינוֹ נָכוֹן"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "INCORRECTLY",
