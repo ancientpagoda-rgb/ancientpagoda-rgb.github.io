@@ -5691,8 +5691,8 @@
           "roman": "bishaklin ṣaḥīḥ"
         },
         "he": {
-          "text": "בְּצֹרֶךְ נָכוֹן",
-          "roman": "betsorekh nakhon",
+          "text": "בְּאֹפֶן נָכוֹן",
+          "roman": "beʾofen nakhon",
           "speech": "בְּצֹרֶךְ נָכוֹן"
         }
       },
@@ -5960,7 +5960,7 @@
         },
         "hi": {
           "text": "खतरनाक; चोट या स्वास्थ्य को हानि पहुँचा सकने वाला",
-          "roman": "khatarनāk; coṭ yā svāsthya ko hāni pahuñcā sakne vālā"
+          "roman": "khatarnaak"
         },
         "es": {
           "text": "peligroso; que puede causar lesiones o daños a la salud",
@@ -6178,7 +6178,7 @@
         },
         "ar": {
           "text": "يُقَلِّل؛ يَنْخَفِض",
-          "roman": "yuqallil; yankha fiḍ"
+          "roman": "yuqallil; yankhafiḍ"
         },
         "he": {
           "text": "לְהַפְחִית; לִפְחוֹת",
