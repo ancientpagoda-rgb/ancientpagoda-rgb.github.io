@@ -99,20 +99,20 @@ async function getEspeakEngine(){
   espeakEnginePromise=(async()=>{
    const {createEspeak,toFloat32}=await import("https://esm.sh/@spelling-creator/spellophone@0.2.1/browser");
    const engine=await createEspeak({cdn:"jsdelivr"});
-   await engine.loadVoice("he");
    return {engine,toFloat32};
   })().catch(error=>{espeakEnginePromise=null;throw error});
  }
  return espeakEnginePromise;
 }
-async function speakWithEspeak(text){
+async function speakWithEspeak(text,voice="he"){
  const AudioCtx=window.AudioContext||window.webkitAudioContext;
  if(!AudioCtx)throw Error("Web Audio is not supported in this browser.");
  if(!espeakAudioContext)espeakAudioContext=new AudioCtx();
  if(espeakAudioContext.state==="suspended")await espeakAudioContext.resume();
  if(espeakSource){try{espeakSource.stop()}catch{}espeakSource=null}
  const {engine,toFloat32}=await getEspeakEngine();
- engine.setVoice("he");
+ await engine.loadVoice(voice);
+ engine.setVoice(voice);
  const result=engine.synthesize(text,{rate:145});
  const buffer=espeakAudioContext.createBuffer(1,result.samples.length,result.sampleRate);
  buffer.copyToChannel(toFloat32(result.samples),0);
@@ -151,6 +151,11 @@ async function speak(text,lang){
  }
  if(lang.code==="zh-CN"&&!candidates.length){
   candidates=voices.filter(v=>["zh","zh-hans","zh-cn","cmn"].includes(v.lang.toLowerCase()));
+ }
+ if(!candidates.length&&lang.code==="ar"){
+  try{await speakWithEspeak(text,"ar")}
+  catch(error){console.error("Arabic eSpeak NG playback failed:",error);alert("Arabic speech could not be loaded. Check your internet connection and try again. "+(error.message||""))}
+  return;
  }
  if(!candidates.length){
   const available=voices.length?voices.map(v=>v.lang).filter(Boolean):[];
