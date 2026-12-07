@@ -29,3 +29,12 @@
 .translation-table .roman-cell{display:block;color:var(--muted);font-size:.68rem;margin-top:4px}
 .translation-table .empty-cell{color:#657267}
 @media(max-width:700px){.browse-actions{align-items:flex-start}.translation-table-wrap{max-height:70vh}}
+
+/* Previous / next word controls */
+.word-navigation{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px;margin:0 0 18px;padding:10px 0;border-bottom:1px solid var(--line)}
+.word-nav-button{min-width:0;border:1px solid var(--line);border-radius:7px;background:var(--panel);color:var(--accent);padding:10px 13px;font:500 .75rem 'DM Mono',monospace;cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.word-nav-button:first-child{text-align:left}.word-nav-button:last-child{text-align:right}
+.word-nav-button:hover:not(:disabled){border-color:#718b65;background:#202b23}
+.word-nav-button:disabled{opacity:.35;cursor:not-allowed}
+.word-position{color:var(--muted);font:.65rem 'DM Mono',monospace;white-space:nowrap}
+@media(max-width:480px){.word-navigation{gap:6px}.word-nav-button{padding:9px 7px;font-size:.64rem}.word-position{font-size:.58rem}}
