@@ -145,7 +145,10 @@ async function speak(text,lang){
  synth.speak(u);
 }
 function card(lang,item){
-const ipa=item.ipa?'<p class="ipa">/'+esc(item.ipa.replace(/^\\/+|\\/+$/g,""))+'/</p>':'<p class="ipa missing">IPA not found in Wiktionary</p>';
+const rawIpa=String(item.ipa||"");
+const cleanIpa=rawIpa.startsWith("/")?rawIpa.slice(1):rawIpa;
+const ipaValue=cleanIpa.endsWith("/")?cleanIpa.slice(0,-1):cleanIpa;
+const ipa=item.ipa?'<p class="ipa">/'+esc(ipaValue)+'/</p>':'<p class="ipa missing">IPA not found in Wiktionary</p>';
 const alt=item.translation?(item.alternatives.length?'<div class="alts">Alternatives: '+item.alternatives.map(esc).join(" · ")+'</div>':'<div class="alts">Primary equivalent</div>'):'<div class="alts">Translation pending</div>';
 const roman=item.roman||(item.translation?(lang.code==="es"?"Latin script":"Romanization not found in Wiktionary"):"Translation pending");
 const native=item.translation?esc(item.translation):"Translation pending";
