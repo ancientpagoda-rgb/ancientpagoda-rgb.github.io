@@ -17,7 +17,7 @@ async function loadDictionary(){
   if(!dictionaryPromise) dictionaryPromise=fetch("data/ste-dictionary.json").then(r=>{if(!r.ok)throw Error("The local STE dictionary could not be loaded.");return r.json()}).then(d=>{const el=$("#dictionary-status");if(el)el.textContent=d.entries.length+" of 875 approved entries populated · Issue 9";return d});
   return dictionaryPromise.then(d=>{renderWordList(d.entries);return d;});
 }
-let activeLetter="all";
+let activeLetter="all";\nlet browseView="table";\nlet tableSort={key:"word",direction:1};
 function renderWordList(entries){
  const sorted=[...entries].sort((a,b)=>a.word.localeCompare(b.word));
  const letters=[...new Set(sorted.map(x=>x.word[0].toUpperCase()))].sort();
@@ -27,8 +27,33 @@ function renderWordList(entries){
 }
 function filterWordList(entries){
  const q=($("#browse-filter")?.value||"").trim().toLowerCase();
- const filtered=entries.filter(x=>(activeLetter==="all"||x.word[0].toUpperCase()===activeLetter)&&(!q||x.word.toLowerCase().includes(q)||x.definition.toLowerCase().includes(q)));
+ const filtered=entries.filter(x=>{
+  const text=[x.word,x.pos,x.definition,...Object.values(x.translations||{}).flatMap(t=>[t.text,t.roman])].join(" ").toLowerCase();
+  return (activeLetter==="all"||x.word[0].toUpperCase()===activeLetter)&&(!q||text.includes(q));
+ });
  $("#word-list").innerHTML=filtered.length?filtered.map(x=>'<button class="word-list-item" data-open="'+esc(x.word)+'"><span>'+esc(x.word)+'</span><small>'+esc(x.pos)+' · '+esc(x.definition)+'</small></button>').join(""):'<p class="muted">No matching approved words in the current dataset.</p>';
+ renderTranslationTable(filtered);
+ $("#word-list").hidden=browseView!=="list";
+ $("#translation-table-wrap").hidden=browseView!=="table";
+}
+function renderTranslationTable(entries){
+ const keys=["zh-CN","hi","es","ar","he"];
+ const labels={"zh-CN":"Mandarin","hi":"Hindi","es":"Spanish","ar":"Arabic","he":"Hebrew"};
+ const sorted=[...entries].sort((x,y)=>{
+  const a=tableSort.key==="word"?x.word:tableSort.key==="definition"?x.definition:tableSort.key==="pos"?x.pos:(x.translations?.[tableSort.key]?.text||"");
+  const b=tableSort.key==="word"?y.word:tableSort.key==="definition"?y.definition:tableSort.key==="pos"?y.pos:(y.translations?.[tableSort.key]?.text||"");
+  return String(a||"").localeCompare(String(b||""),undefined,{sensitivity:"base"})*tableSort.direction;
+ });
+ const arrow=key=>tableSort.key===key?(tableSort.direction===1?" ↑":" ↓"):"";
+ $("#translation-table thead").innerHTML="<tr>"+[['word','English'],['pos','Part of speech'],['definition','STE definition'],...keys.map(k=>[k,labels[k]])].map(([key,label])=>'<th><button type="button" class="table-sort" data-sort="'+key+'">'+label+arrow(key)+'</button></th>').join("")+"</tr>";
+ $("#translation-table tbody").innerHTML=sorted.length?sorted.map(entry=>{
+  const cells=keys.map(k=>{
+   const t=entry.translations?.[k]||{},translation=String(t.text||"").split(/\s*;\s*/).filter(Boolean).join(" · ");
+   const roman=String(t.roman||"").split(/\s*;\s*/).filter(Boolean).join(" · ");
+   return '<td class="translation-cell" lang="'+k+'" dir="'+(k==="ar"||k==="he"?"rtl":"ltr")+'">'+(translation?esc(translation):'<span class="empty-cell">—</span>')+(roman?'<span class="roman-cell">'+esc(roman)+'</span>':"")+'</td>';
+  }).join("");
+  return '<tr><td><button class="table-word" data-open="'+esc(entry.word)+'">'+esc(entry.word)+'</button></td><td>'+esc(entry.pos)+'</td><td class="definition-cell">'+esc(entry.definition)+'</td>'+cells+'</tr>';
+ }).join(""):'<tr><td colspan="8" class="empty-cell">No matching entries.</td></tr>';
 }
 async function wiki(term){const u="https://en.wiktionary.org/api/rest_v1/page/html/"+encodeURIComponent(term);const r=await fetch(u);if(!r.ok)throw Error("Wiktionary unavailable");return new DOMParser().parseFromString(await r.text(),"text/html")}
 function textOf(el){const c=el.cloneNode(true);c.querySelectorAll("sup,.reference,.mw-editsection,style,script").forEach(x=>x.remove());return c.textContent.replace(/\s+/g," ").trim()}
@@ -159,4 +184,4 @@ const remove=e.target.closest("[data-remove]");if(remove){saved=saved.filter(x=>
 renderSaved();
 loadDictionary().catch(e=>{$("#browse-count").textContent="UNAVAILABLE";$("#word-list").innerHTML="<p class=\"muted\">"+esc(e.message)+"</p>"});
 $("#browse-filter").addEventListener("input",()=>loadDictionary().then(d=>filterWordList(d.entries)).catch(()=>{}));
-$("#letter-filters").addEventListener("click",e=>{const b=e.target.closest("[data-letter]");if(!b)return;activeLetter=b.dataset.letter;loadDictionary().then(d=>renderWordList(d.entries)).catch(()=>{})});
+$("#letter-filters").addEventListener("click",e=>{const b=e.target.closest("[data-letter]");if(!b)return;activeLetter=b.dataset.letter;loadDictionary().then(d=>renderWordList(d.entries)).catch(()=>{})});\n$("#browse").addEventListener("click",e=>{const view=e.target.closest("[data-view]");if(view){browseView=view.dataset.view;document.querySelectorAll("[data-view]").forEach(b=>b.classList.toggle("active",b===view));loadDictionary().catch(()=>{});return}const sort=e.target.closest("[data-sort]");if(sort){const key=sort.dataset.sort;tableSort=tableSort.key===key?{key,direction:-tableSort.direction}:{key,direction:1};loadDictionary().catch(()=>{})}});
