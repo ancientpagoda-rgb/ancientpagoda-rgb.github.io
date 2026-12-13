@@ -158,8 +158,8 @@ async function speak(text,lang){
  if(lang.code==="zh-CN"&&!candidates.length){
   candidates=voices.filter(v=>["zh","zh-hans","zh-cn","cmn"].includes(v.lang.toLowerCase()));
  }
- if(!candidates.length&&["ar","zh-CN","hi"].includes(lang.code)){
-  const fallbackVoice=lang.code==="zh-CN"?"cmn":lang.code==="hi"?"hi":"ar";
+ if(!candidates.length&&["ar","zh-CN","hi","es"].includes(lang.code)){
+  const fallbackVoice=lang.code==="zh-CN"?"cmn":lang.code==="hi"?"hi":lang.code==="es"?"es":"ar";
   try{await speakWithEspeak(text,fallbackVoice)}
   catch(error){
    console.error(lang.name+" eSpeak NG playback failed:",error);
