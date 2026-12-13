@@ -12,7 +12,7 @@ The dictionary is being rebuilt around ASD-STE100 Issue 9 (2025-01-15).
 - The English definition shown is the approved meaning from the standard.
 - Chinese (Mandarin, Simplified), Hindi, Spanish, Arabic and Hebrew translations are generated against that meaning, not against an unrestricted English headword.
 - No generic translation API is used as a fallback.
-- The local JSON corpus is populated and checked in batches: 801 unique headwords (875 approved forms), of which 360 have draft translations and 441 are still pending.
+- The local JSON corpus has all 801 unique headwords (875 approved forms) with draft translations. The translations are model-generated and must be reviewed before you use them as certified meanings.
 - Translation status is model-generated and not independently certified. Review is still required.
 
 ## Features
