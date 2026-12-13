@@ -158,9 +158,13 @@ async function speak(text,lang){
  if(lang.code==="zh-CN"&&!candidates.length){
   candidates=voices.filter(v=>["zh","zh-hans","zh-cn","cmn"].includes(v.lang.toLowerCase()));
  }
- if(!candidates.length&&lang.code==="ar"){
-  try{await speakWithEspeak(text,"ar")}
-  catch(error){console.error("Arabic eSpeak NG playback failed:",error);alert("Arabic speech could not be loaded. Check your internet connection and try again. "+(error.message||""))}
+ if(!candidates.length&&(lang.code==="ar"||lang.code==="zh-CN")){
+  const fallbackVoice=lang.code==="zh-CN"?"cmn":"ar";
+  try{await speakWithEspeak(text,fallbackVoice)}
+  catch(error){
+   console.error(lang.name+" eSpeak NG playback failed:",error);
+   alert(lang.region+" speech could not be loaded. Check your internet connection and try again. "+(error.message||""));
+  }
   return;
  }
  if(!candidates.length){
