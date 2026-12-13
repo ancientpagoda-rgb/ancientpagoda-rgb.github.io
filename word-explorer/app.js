@@ -18,10 +18,13 @@ async function loadDictionary(){
     const controller=new AbortController();
     const timeout=setTimeout(()=>controller.abort(),20000);
     try{
-      const url=new URL("/word-explorer/data/ste-dictionary.json?v=20261206",location.origin);
+      const url=new URL("data/ste-dictionary.json?v=20261212",document.baseURI);
       const response=await fetch(url,{cache:"no-store",signal:controller.signal});
-      if(!response.ok)throw Error("Dictionary request failed (HTTP "+response.status+").");
-      const data=await response.json();
+      if(!response.ok)throw Error("Dictionary request failed (HTTP "+response.status+") at "+url.pathname+".");
+      const contentType=response.headers.get("content-type")||"";
+      const body=await response.text();
+      let data;
+      try{data=JSON.parse(body)}catch{throw Error("The dictionary URL returned non-JSON content ("+(contentType||"unknown content type")+"). Check that data/ste-dictionary.json is deployed beside index.html.");}
       if(!Array.isArray(data.entries)||!data.entries.length)throw Error("The dictionary file has no word entries.");
       const el=$("#dictionary-status");
       if(el)el.textContent=data.uniqueHeadwordCount+" headwords · "+data.approvedEntryCount+" approved records · "+data.translatedHeadwords+" draft translations";
