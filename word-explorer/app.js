@@ -44,15 +44,17 @@ let tableSort={key:"word",direction:1};
 function renderWordList(entries){
  const sorted=[...entries].sort((a,b)=>a.word.localeCompare(b.word));
  const letters=[...new Set(sorted.map(x=>x.word[0].toUpperCase()))].sort();
- $("#browse-count").textContent=sorted.length+" headwords";
+ $("#browse-count").textContent=sorted.length+" headwords · "+sorted.filter(x=>x.translationStatus!=="pending").length+" translated";
  $("#letter-filters").innerHTML=['all',...letters].map(l=>'<button class="letter-filter'+(activeLetter===l?' active':'')+'" data-letter="'+l+'">'+(l==="all"?"All":esc(l))+'</button>').join("");
  filterWordList(sorted);
 }
 function filterWordList(entries){
  const q=($("#browse-filter")?.value||"").trim().toLowerCase();
+ const coverage=$("#coverage-filter")?.value||"all";
  const filtered=entries.filter(x=>{
   const text=[x.word,x.pos,x.definition,...Object.values(x.translations||{}).flatMap(t=>[t.text,t.roman])].join(" ").toLowerCase();
-  return (activeLetter==="all"||x.word[0].toUpperCase()===activeLetter)&&(!q||text.includes(q));
+  const covered=coverage==="all"||(coverage==="pending"?x.translationStatus==="pending":x.translationStatus!=="pending");
+  return covered&&(activeLetter==="all"||x.word[0].toUpperCase()===activeLetter)&&(!q||text.includes(q));
  });
  $("#word-list").innerHTML=filtered.length?filtered.map(x=>'<button class="word-list-item" data-open="'+esc(x.word)+'"><span>'+esc(x.word)+'</span><small>'+esc(x.pos)+' · '+esc(x.definition)+'</small></button>').join(""):'<p class="muted">No matching approved words in the current dataset.</p>';
  renderTranslationTable(filtered);
@@ -81,14 +83,12 @@ function renderTranslationTable(entries){
 async function wiki(term){const u="https://en.wiktionary.org/api/rest_v1/page/html/"+encodeURIComponent(term);const r=await fetch(u);if(!r.ok)throw Error("Wiktionary unavailable");return new DOMParser().parseFromString(await r.text(),"text/html")}
 function textOf(el){const c=el.cloneNode(true);c.querySelectorAll("sup,.reference,.mw-editsection,style,script").forEach(x=>x.remove());return c.textContent.replace(/\s+/g," ").trim()}
 function languageScope(doc,language){
-const h=[...doc.querySelectorAll("h2")].find(x=>textOf(x).toLowerCase().includes(language.toLowerCase()));if(!h)return doc;
+const wanted=language.toLowerCase();const headings=[...doc.querySelectorAll("h2")];
+const h=headings.find(x=>textOf(x).toLowerCase()===wanted)||headings.find(x=>textOf(x).toLowerCase().includes(wanted));if(!h)return null;
 const box=document.createElement("div");let n=h.nextElementSibling;while(n&&n.tagName!=="H2"){box.append(n.cloneNode(true));n=n.nextElementSibling}return box;
 }
-function ipaFor(doc,language){return uniq([...languageScope(doc,language).querySelectorAll(".IPA")].map(textOf)).slice(0,2).join(" · ")}
-function romanFor(doc,language){return uniq([...languageScope(doc,language).querySelectorAll(".tr,.transliteration")].map(textOf)).slice(0,1).join("")}
-async function getPronunciation(term,lang){
-try{const d=await wiki(term);const name=({"zh-CN":"Chinese",hi:"Hindi",es:"Spanish",ar:"Arabic",he:"Hebrew"})[lang.code];return{ipa:ipaFor(d,name),roman:romanFor(d,name)}}catch{return{ipa:"",roman:""}}
-}
+function ipaFor(doc,language){const scope=languageScope(doc,language);return scope?uniq([...scope.querySelectorAll(".IPA")].map(textOf)).slice(0,2).join(" · "):""}
+function romanFor(doc,language){const scope=languageScope(doc,language);return scope?uniq([...scope.querySelectorAll(".tr,.transliteration")].map(textOf)).slice(0,1).join(""):""}
 function etymologyFrom(doc){
 const h=[...doc.querySelectorAll("h3,h4")].find(x=>/^etymology(\s+\d+)?$/i.test(textOf(x)));if(!h)return"No etymology section was available in the retrieved entry. Open Wiktionary to inspect its full language and history sections.";
 const parts=[];let n=h.nextElementSibling;while(n&&!/^H[234]$/.test(n.tagName)&&parts.join(" ").length<850){const t=textOf(n);if(t)parts.push(t);n=n.nextElementSibling}
@@ -206,10 +206,12 @@ try{
 const dictionary=await loadDictionary();
 const entry=dictionary.entries.find(x=>x.word.toLowerCase()===word.toLowerCase());
 if(!entry) throw Error("This word is not in the ASD-STE100 Issue 9 approved dictionary. No general-purpose translation will be substituted.");
-const items=LANGS.map(lang=>{const t=entry.translations[lang.code];const translations=String(t.text||"").split(/\s*;\s*/).filter(Boolean);const romans=String(t.roman||"").split(/\s*;\s*/).filter(Boolean);const speech=String(t.speech||t.text||"").split(/\s*;\s*/).filter(Boolean);return{lang,translation:translations[0]||"",alternatives:translations.slice(1),speech:speech[0]||translations[0]||"",roman:romans[0]||"",ipa:""}});
-let etymology="Etymology is separate from the controlled STE definition. Open Wiktionary for historical details.";const url="https://en.wiktionary.org/wiki/"+encodeURIComponent(entry.word);
-try{etymology=etymologyFrom(await wiki(entry.word))}catch{}
-render({word:entry.word,pos:entry.pos,definition:entry.definition,items,etymology,url});
+const items=LANGS.map(lang=>{const t=entry.translations?.[lang.code]||{};const translations=String(t.text||"").split(/\s*;\s*/).filter(Boolean);const romans=String(t.roman||"").split(/\s*;\s*/).filter(Boolean);const speech=String(t.speech||t.text||"").split(/\s*;\s*/).filter(Boolean);return{lang,translation:translations[0]||"",alternatives:translations.slice(1),speech:speech[0]||translations[0]||"",roman:romans[0]||"",ipa:""}});
+let etymology="Etymology is separate from the controlled STE definition. Open Wiktionary for historical details.";const wikiTerm=entry.word.toLowerCase();const wikiUrl="https://en.wiktionary.org/wiki/"+encodeURIComponent(wikiTerm);
+let wikiDoc=null;try{wikiDoc=await wiki(wikiTerm)}catch{}
+if(wikiDoc){etymology=etymologyFrom(wikiDoc);const languageNames={"zh-CN":"Chinese",hi:"Hindi",es:"Spanish",ar:"Arabic",he:"Hebrew"};for(const item of items){const name=languageNames[item.lang.code];item.ipa=ipaFor(wikiDoc,name);if(!item.roman&&item.translation)item.roman=romanFor(wikiDoc,name)}}
+render({word:entry.word,pos:entry.pos,definition:entry.definition,items,etymology,url:wikiUrl});
+const pageUrl=new URL(location.href);pageUrl.searchParams.set("word",entry.word);history.replaceState(null,"",pageUrl);
 if(focusResult) $("#result").scrollIntoView({behavior:"smooth",block:"start"});
 $("#error").hidden=true;
 }catch(e){$("#error").textContent=e.message||"Something went wrong.";$("#error").hidden=false;}
@@ -230,7 +232,10 @@ const open=e.target.closest("[data-open]");if(open){$("#word-input").value=open.
 const remove=e.target.closest("[data-remove]");if(remove){saved=saved.filter(x=>x.word.toLowerCase()!==remove.dataset.remove.toLowerCase());saveSaved();if(current?.word.toLowerCase()===remove.dataset.remove.toLowerCase()){$("#save-word").setAttribute("aria-pressed","false");$("#save-word").textContent="☆ Save word"}}
 });
 renderSaved();
+const initialWord=new URLSearchParams(location.search).get("word");
+if(initialWord){$("#word-input").value=initialWord;lookup(initialWord)}
 loadDictionary().catch(e=>{$("#browse-count").textContent="UNAVAILABLE";$("#word-list").innerHTML="<p class=\"muted\">"+esc(e.message)+"</p>"});
 $("#browse-filter").addEventListener("input",()=>loadDictionary().then(d=>filterWordList(d.entries)).catch(()=>{}));
+$("#coverage-filter").addEventListener("change",()=>loadDictionary().then(d=>renderWordList(d.entries)).catch(()=>{}));
 $("#letter-filters").addEventListener("click",e=>{const b=e.target.closest("[data-letter]");if(!b)return;activeLetter=b.dataset.letter;loadDictionary().then(d=>renderWordList(d.entries)).catch(()=>{})});
 $("#browse").addEventListener("click",e=>{const view=e.target.closest("[data-view]");if(view){browseView=view.dataset.view;document.querySelectorAll("[data-view]").forEach(b=>b.classList.toggle("active",b===view));loadDictionary().catch(()=>{});return}const sort=e.target.closest("[data-sort]");if(sort){const key=sort.dataset.sort;tableSort=tableSort.key===key?{key,direction:-tableSort.direction}:{key,direction:1};loadDictionary().catch(()=>{})}});
