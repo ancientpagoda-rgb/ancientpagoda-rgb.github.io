@@ -3,10 +3,9 @@
   "issue": 9,
   "date": "2025-01-15",
   "source": "User-provided ASD-STE100 Issue 9 PDF",
-  "scope": "All 875 approved dictionary records are imported and grouped under 801 unique headwords. 350 headwords have draft translations in all five languages. 451 headwords are pending.",
-  "approvedEntryCount": 875,
+  "scope": "The source lists 875 approved word forms. The dataset contains 801 unique headword entries; the difference is inflected verb and adjective forms, not 74 missing headwords. 360 headwords have draft translations in all five languages. 441 headwords are pending.",
   "uniqueHeadwordCount": 801,
-  "translatedHeadwords": 350,
+  "translatedHeadwords": 360,
   "languages": [
     "zh-CN",
     "hi",
@@ -12006,27 +12005,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "不正确地",
+          "roman": "bù zhèngquè de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "गलत तरीके से",
+          "roman": "galat tarīke se"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "incorrectamente",
+          "roman": "incorrectamente"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "بِشَكْلٍ غَيْرِ صَحِيحٍ",
+          "roman": "bi-shaklin ghayri ṣaḥīḥ"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "בְּצוּרָה לֹא נְכוֹנָה",
+          "roman": "betsurah lo nekhonah",
+          "speech": "בְּצוּרָה לֹא נְכוֹנָה"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "INCREASE",
@@ -12390,27 +12390,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "输入",
+          "roman": "shūrù"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "इनपुट",
+          "roman": "inpuṭ"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "entrada",
+          "roman": "entrada"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "مُدْخَلَات",
+          "roman": "mudkhalāt"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "קֶלֶט",
+          "roman": "qelet",
+          "speech": "קֶלֶט"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "INSPECTION",
@@ -12424,27 +12425,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "检查",
+          "roman": "jiǎnchá"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "निरीक्षण",
+          "roman": "nirīkṣaṇ"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "inspección",
+          "roman": "inspección"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "فَحْص",
+          "roman": "faḥṣ"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "בְּדִיקָה",
+          "roman": "bediqah",
+          "speech": "בְּדִיקָה"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "INSTALL",
@@ -12458,27 +12460,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "安装",
+          "roman": "ānzhuāng"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "स्थापित करना",
+          "roman": "sthāpit karnā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "instalar",
+          "roman": "instalar"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يُرَكِّب",
+          "roman": "yurakkib"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לְהַתְקִין",
+          "roman": "lehatqin",
+          "speech": "לְהַתְקִין"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "INSTALLATION",
@@ -12492,27 +12495,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "安装",
+          "roman": "ānzhuāng"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "स्थापना",
+          "roman": "sthāpanā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "instalación",
+          "roman": "instalación"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "تَرْكِيب",
+          "roman": "tarkīb"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "הַתְקָנָה",
+          "roman": "hatqanah",
+          "speech": "הַתְקָנָה"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "INSTRUCTION",
@@ -12526,27 +12530,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "指令",
+          "roman": "zhǐlìng"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "निर्देश",
+          "roman": "nirdeś"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "instrucción",
+          "roman": "instrucción"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "تَعْلِيمَات",
+          "roman": "taʿlīmāt"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "הוֹרָאָה",
+          "roman": "hora'ah",
+          "speech": "הוֹרָאָה"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "INSTRUMENT",
@@ -12560,27 +12565,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "仪器",
+          "roman": "yíqì"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "मापक यंत्र",
+          "roman": "māpak yantra"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "instrumento",
+          "roman": "instrumento"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "أَدَاة قِيَاس",
+          "roman": "adāt qiyās"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "מַכְשִׁיר",
+          "roman": "makhshir",
+          "speech": "מַכְשִׁיר"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "INSULATION",
@@ -12594,27 +12600,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "绝缘材料",
+          "roman": "juéyuán cáiliào"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "रोधन सामग्री",
+          "roman": "rodhan sāmagrī"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "aislamiento",
+          "roman": "aislamiento"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "مَادَّة عَازِلَة",
+          "roman": "māddah ʿāzilah"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "בִּידוּד",
+          "roman": "bidud",
+          "speech": "בִּידוּד"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "INTENSITY",
@@ -12628,27 +12635,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "强度",
+          "roman": "qiángdù"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "तीव्रता",
+          "roman": "tīvratā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "intensidad",
+          "roman": "intensidad"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "شِدَّة",
+          "roman": "shiddah"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "עֹצְמָה",
+          "roman": "otsmah",
+          "speech": "עֹצְמָה"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "INTERCHANGE",
@@ -12662,27 +12670,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "互换",
+          "roman": "hùhuàn"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "अदल-बदल करना",
+          "roman": "adal-badal karnā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "intercambiar",
+          "roman": "intercambiar"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يُبَادِل",
+          "roman": "yubādil"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לְהַחְלִיף",
+          "roman": "lehaḥlif",
+          "speech": "לְהַחְלִיף"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "INTERCHANGEABLE",
@@ -27871,5 +27880,6 @@
       },
       "translationStatus": "pending"
     }
-  ]
+  ],
+  "approvedFormCount": 875
 }
