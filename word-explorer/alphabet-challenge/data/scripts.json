@@ -1,0 +1,2976 @@
+{
+ "version": 1,
+ "description": "Writing-system registry for the Word Explorer Alphabet Challenge. Inventories are documented reference sets, not claims that each set is the only valid inventory for the script.",
+ "scripts": [
+  {
+   "id": "latin",
+   "name": "Latin",
+   "nativeName": "Latin",
+   "direction": "ltr",
+   "languages": [
+    {
+     "name": "English",
+     "code": "en",
+     "speech": "en-US",
+     "direction": "ltr"
+    },
+    {
+     "name": "Spanish",
+     "code": "es",
+     "speech": "es-ES",
+     "direction": "ltr"
+    },
+    {
+     "name": "French",
+     "code": "fr",
+     "speech": "fr-FR",
+     "direction": "ltr"
+    },
+    {
+     "name": "German",
+     "code": "de",
+     "speech": "de-DE",
+     "direction": "ltr"
+    },
+    {
+     "name": "Portuguese",
+     "code": "pt",
+     "speech": "pt-BR",
+     "direction": "ltr"
+    },
+    {
+     "name": "Indonesian",
+     "code": "id",
+     "speech": "id-ID",
+     "direction": "ltr"
+    }
+   ],
+   "normalization": {
+    "form": "NFD",
+    "foldCase": true,
+    "ignoreMarks": true,
+    "map": {},
+    "remove": "",
+    "description": "Decompose accents (NFD), fold case, and ignore combining marks, so é counts as e and A counts as a."
+   },
+   "categories": [
+    {
+     "id": "letters",
+     "label": "Letters",
+     "required": true,
+     "characters": [
+      {
+       "char": "A",
+       "name": "Latin Capital Letter A",
+       "roman": "a"
+      },
+      {
+       "char": "B",
+       "name": "Latin Capital Letter B",
+       "roman": "b"
+      },
+      {
+       "char": "C",
+       "name": "Latin Capital Letter C",
+       "roman": "c"
+      },
+      {
+       "char": "D",
+       "name": "Latin Capital Letter D",
+       "roman": "d"
+      },
+      {
+       "char": "E",
+       "name": "Latin Capital Letter E",
+       "roman": "e"
+      },
+      {
+       "char": "F",
+       "name": "Latin Capital Letter F",
+       "roman": "f"
+      },
+      {
+       "char": "G",
+       "name": "Latin Capital Letter G",
+       "roman": "g"
+      },
+      {
+       "char": "H",
+       "name": "Latin Capital Letter H",
+       "roman": "h"
+      },
+      {
+       "char": "I",
+       "name": "Latin Capital Letter I",
+       "roman": "i"
+      },
+      {
+       "char": "J",
+       "name": "Latin Capital Letter J",
+       "roman": "j"
+      },
+      {
+       "char": "K",
+       "name": "Latin Capital Letter K",
+       "roman": "k"
+      },
+      {
+       "char": "L",
+       "name": "Latin Capital Letter L",
+       "roman": "l"
+      },
+      {
+       "char": "M",
+       "name": "Latin Capital Letter M",
+       "roman": "m"
+      },
+      {
+       "char": "N",
+       "name": "Latin Capital Letter N",
+       "roman": "n"
+      },
+      {
+       "char": "O",
+       "name": "Latin Capital Letter O",
+       "roman": "o"
+      },
+      {
+       "char": "P",
+       "name": "Latin Capital Letter P",
+       "roman": "p"
+      },
+      {
+       "char": "Q",
+       "name": "Latin Capital Letter Q",
+       "roman": "q"
+      },
+      {
+       "char": "R",
+       "name": "Latin Capital Letter R",
+       "roman": "r"
+      },
+      {
+       "char": "S",
+       "name": "Latin Capital Letter S",
+       "roman": "s"
+      },
+      {
+       "char": "T",
+       "name": "Latin Capital Letter T",
+       "roman": "t"
+      },
+      {
+       "char": "U",
+       "name": "Latin Capital Letter U",
+       "roman": "u"
+      },
+      {
+       "char": "V",
+       "name": "Latin Capital Letter V",
+       "roman": "v"
+      },
+      {
+       "char": "W",
+       "name": "Latin Capital Letter W",
+       "roman": "w"
+      },
+      {
+       "char": "X",
+       "name": "Latin Capital Letter X",
+       "roman": "x"
+      },
+      {
+       "char": "Y",
+       "name": "Latin Capital Letter Y",
+       "roman": "y"
+      },
+      {
+       "char": "Z",
+       "name": "Latin Capital Letter Z",
+       "roman": "z"
+      }
+     ]
+    },
+    {
+     "id": "digits",
+     "label": "Digits",
+     "required": false,
+     "characters": [
+      {
+       "char": "0",
+       "name": "Digit Zero",
+       "roman": "0"
+      },
+      {
+       "char": "1",
+       "name": "Digit One",
+       "roman": "1"
+      },
+      {
+       "char": "2",
+       "name": "Digit Two",
+       "roman": "2"
+      },
+      {
+       "char": "3",
+       "name": "Digit Three",
+       "roman": "3"
+      },
+      {
+       "char": "4",
+       "name": "Digit Four",
+       "roman": "4"
+      },
+      {
+       "char": "5",
+       "name": "Digit Five",
+       "roman": "5"
+      },
+      {
+       "char": "6",
+       "name": "Digit Six",
+       "roman": "6"
+      },
+      {
+       "char": "7",
+       "name": "Digit Seven",
+       "roman": "7"
+      },
+      {
+       "char": "8",
+       "name": "Digit Eight",
+       "roman": "8"
+      },
+      {
+       "char": "9",
+       "name": "Digit Nine",
+       "roman": "9"
+      }
+     ]
+    },
+    {
+     "id": "punctuation",
+     "label": "Punctuation",
+     "required": false,
+     "characters": [
+      {
+       "char": ".",
+       "name": "Full Stop"
+      },
+      {
+       "char": ",",
+       "name": "Comma"
+      },
+      {
+       "char": ";",
+       "name": "Semicolon"
+      },
+      {
+       "char": ":",
+       "name": "Colon"
+      },
+      {
+       "char": "!",
+       "name": "Exclamation Mark"
+      },
+      {
+       "char": "?",
+       "name": "Question Mark"
+      },
+      {
+       "char": "'",
+       "name": "Apostrophe"
+      },
+      {
+       "char": "\"",
+       "name": "Quotation Mark"
+      },
+      {
+       "char": "(",
+       "name": "Left Parenthesis"
+      },
+      {
+       "char": ")",
+       "name": "Right Parenthesis"
+      },
+      {
+       "char": "-",
+       "name": "Hyphen-Minus"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "The required inventory is the 26 basic Latin letters.",
+    "Accented letters are handled by NFD plus mark removal; they are not separate required characters.",
+    "Digits and punctuation are shown in the grid but are optional for pangram coverage."
+   ]
+  },
+  {
+   "id": "greek",
+   "name": "Greek",
+   "nativeName": "Ελληνικό",
+   "direction": "ltr",
+   "languages": [
+    {
+     "name": "Greek",
+     "code": "el",
+     "speech": "el-GR",
+     "direction": "ltr"
+    }
+   ],
+   "normalization": {
+    "form": "NFD",
+    "foldCase": true,
+    "ignoreMarks": true,
+    "map": {
+     "ς": "σ"
+    },
+    "remove": "",
+    "description": "Final sigma ς is folded to σ. Tonos, dialytika, and other combining marks are ignored."
+   },
+   "categories": [
+    {
+     "id": "letters",
+     "label": "Letters",
+     "required": true,
+     "characters": [
+      {
+       "char": "Α",
+       "name": "alpha",
+       "roman": "a"
+      },
+      {
+       "char": "Β",
+       "name": "beta",
+       "roman": "b"
+      },
+      {
+       "char": "Γ",
+       "name": "gamma",
+       "roman": "g"
+      },
+      {
+       "char": "Δ",
+       "name": "delta",
+       "roman": "d"
+      },
+      {
+       "char": "Ε",
+       "name": "epsilon",
+       "roman": "e"
+      },
+      {
+       "char": "Ζ",
+       "name": "zeta",
+       "roman": "z"
+      },
+      {
+       "char": "Η",
+       "name": "eta",
+       "roman": "i"
+      },
+      {
+       "char": "Θ",
+       "name": "theta",
+       "roman": "th"
+      },
+      {
+       "char": "Ι",
+       "name": "iota",
+       "roman": "i"
+      },
+      {
+       "char": "Κ",
+       "name": "kappa",
+       "roman": "k"
+      },
+      {
+       "char": "Λ",
+       "name": "lambda",
+       "roman": "l"
+      },
+      {
+       "char": "Μ",
+       "name": "mu",
+       "roman": "m"
+      },
+      {
+       "char": "Ν",
+       "name": "nu",
+       "roman": "n"
+      },
+      {
+       "char": "Ξ",
+       "name": "xi",
+       "roman": "x"
+      },
+      {
+       "char": "Ο",
+       "name": "omicron",
+       "roman": "o"
+      },
+      {
+       "char": "Π",
+       "name": "pi",
+       "roman": "p"
+      },
+      {
+       "char": "Ρ",
+       "name": "rho",
+       "roman": "r"
+      },
+      {
+       "char": "Σ",
+       "name": "sigma",
+       "roman": "s"
+      },
+      {
+       "char": "Τ",
+       "name": "tau",
+       "roman": "t"
+      },
+      {
+       "char": "Υ",
+       "name": "upsilon",
+       "roman": "y"
+      },
+      {
+       "char": "Φ",
+       "name": "phi",
+       "roman": "f"
+      },
+      {
+       "char": "Χ",
+       "name": "chi",
+       "roman": "ch"
+      },
+      {
+       "char": "Ψ",
+       "name": "psi",
+       "roman": "ps"
+      },
+      {
+       "char": "Ω",
+       "name": "omega",
+       "roman": "o"
+      }
+     ]
+    },
+    {
+     "id": "digits",
+     "label": "Digits",
+     "required": false,
+     "characters": [
+      {
+       "char": "0",
+       "name": "Digit Zero",
+       "roman": "0"
+      },
+      {
+       "char": "1",
+       "name": "Digit One",
+       "roman": "1"
+      },
+      {
+       "char": "2",
+       "name": "Digit Two",
+       "roman": "2"
+      },
+      {
+       "char": "3",
+       "name": "Digit Three",
+       "roman": "3"
+      },
+      {
+       "char": "4",
+       "name": "Digit Four",
+       "roman": "4"
+      },
+      {
+       "char": "5",
+       "name": "Digit Five",
+       "roman": "5"
+      },
+      {
+       "char": "6",
+       "name": "Digit Six",
+       "roman": "6"
+      },
+      {
+       "char": "7",
+       "name": "Digit Seven",
+       "roman": "7"
+      },
+      {
+       "char": "8",
+       "name": "Digit Eight",
+       "roman": "8"
+      },
+      {
+       "char": "9",
+       "name": "Digit Nine",
+       "roman": "9"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "The required inventory is the 24 letters of the Greek alphabet.",
+    "ς is a positional variant of σ and is normalized to σ.",
+    "Accented vowels are normalized by decomposition and mark removal."
+   ]
+  },
+  {
+   "id": "cyrillic",
+   "name": "Cyrillic",
+   "nativeName": "Кириллица",
+   "direction": "ltr",
+   "languages": [
+    {
+     "name": "Russian",
+     "code": "ru",
+     "speech": "ru-RU",
+     "direction": "ltr"
+    },
+    {
+     "name": "Ukrainian",
+     "code": "uk",
+     "speech": "uk-UA",
+     "direction": "ltr"
+    },
+    {
+     "name": "Bulgarian",
+     "code": "bg",
+     "speech": "bg-BG",
+     "direction": "ltr"
+    }
+   ],
+   "normalization": {
+    "form": "NFD",
+    "foldCase": true,
+    "ignoreMarks": true,
+    "map": {},
+    "remove": "",
+    "description": "Fold case and ignore combining stress marks. Letters such as ё, й, and щ stay distinct."
+   },
+   "categories": [
+    {
+     "id": "letters",
+     "label": "Russian alphabet",
+     "required": true,
+     "characters": [
+      {
+       "char": "А",
+       "name": "a",
+       "roman": "a"
+      },
+      {
+       "char": "Б",
+       "name": "be",
+       "roman": "b"
+      },
+      {
+       "char": "В",
+       "name": "ve",
+       "roman": "v"
+      },
+      {
+       "char": "Г",
+       "name": "ge",
+       "roman": "g"
+      },
+      {
+       "char": "Д",
+       "name": "de",
+       "roman": "d"
+      },
+      {
+       "char": "Е",
+       "name": "ye",
+       "roman": "e"
+      },
+      {
+       "char": "Ё",
+       "name": "yo",
+       "roman": "yo"
+      },
+      {
+       "char": "Ж",
+       "name": "zhe",
+       "roman": "zh"
+      },
+      {
+       "char": "З",
+       "name": "ze",
+       "roman": "z"
+      },
+      {
+       "char": "И",
+       "name": "i",
+       "roman": "i"
+      },
+      {
+       "char": "Й",
+       "name": "i kratkoye",
+       "roman": "y"
+      },
+      {
+       "char": "К",
+       "name": "ka",
+       "roman": "k"
+      },
+      {
+       "char": "Л",
+       "name": "el",
+       "roman": "l"
+      },
+      {
+       "char": "М",
+       "name": "em",
+       "roman": "m"
+      },
+      {
+       "char": "Н",
+       "name": "en",
+       "roman": "n"
+      },
+      {
+       "char": "О",
+       "name": "o",
+       "roman": "o"
+      },
+      {
+       "char": "П",
+       "name": "pe",
+       "roman": "p"
+      },
+      {
+       "char": "Р",
+       "name": "er",
+       "roman": "r"
+      },
+      {
+       "char": "С",
+       "name": "es",
+       "roman": "s"
+      },
+      {
+       "char": "Т",
+       "name": "te",
+       "roman": "t"
+      },
+      {
+       "char": "У",
+       "name": "u",
+       "roman": "u"
+      },
+      {
+       "char": "Ф",
+       "name": "ef",
+       "roman": "f"
+      },
+      {
+       "char": "Х",
+       "name": "kha",
+       "roman": "kh"
+      },
+      {
+       "char": "Ц",
+       "name": "tse",
+       "roman": "ts"
+      },
+      {
+       "char": "Ч",
+       "name": "che",
+       "roman": "ch"
+      },
+      {
+       "char": "Ш",
+       "name": "sha",
+       "roman": "sh"
+      },
+      {
+       "char": "Щ",
+       "name": "shcha",
+       "roman": "shch"
+      },
+      {
+       "char": "Ъ",
+       "name": "hard sign"
+      },
+      {
+       "char": "Ы",
+       "name": "y",
+       "roman": "y"
+      },
+      {
+       "char": "Ь",
+       "name": "soft sign"
+      },
+      {
+       "char": "Э",
+       "name": "e",
+       "roman": "e"
+      },
+      {
+       "char": "Ю",
+       "name": "yu",
+       "roman": "yu"
+      },
+      {
+       "char": "Я",
+       "name": "ya",
+       "roman": "ya"
+      }
+     ]
+    },
+    {
+     "id": "digits",
+     "label": "Digits",
+     "required": false,
+     "characters": [
+      {
+       "char": "0",
+       "name": "Digit Zero",
+       "roman": "0"
+      },
+      {
+       "char": "1",
+       "name": "Digit One",
+       "roman": "1"
+      },
+      {
+       "char": "2",
+       "name": "Digit Two",
+       "roman": "2"
+      },
+      {
+       "char": "3",
+       "name": "Digit Three",
+       "roman": "3"
+      },
+      {
+       "char": "4",
+       "name": "Digit Four",
+       "roman": "4"
+      },
+      {
+       "char": "5",
+       "name": "Digit Five",
+       "roman": "5"
+      },
+      {
+       "char": "6",
+       "name": "Digit Six",
+       "roman": "6"
+      },
+      {
+       "char": "7",
+       "name": "Digit Seven",
+       "roman": "7"
+      },
+      {
+       "char": "8",
+       "name": "Digit Eight",
+       "roman": "8"
+      },
+      {
+       "char": "9",
+       "name": "Digit Nine",
+       "roman": "9"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "The required inventory is the 33 letters of the modern Russian alphabet, a common reference set for Cyrillic.",
+    "Other Cyrillic-using languages add letters (for example і, ї, є, ґ in Ukrainian). They are outside this required set."
+   ]
+  },
+  {
+   "id": "hebrew",
+   "name": "Hebrew",
+   "nativeName": "עברית",
+   "direction": "rtl",
+   "languages": [
+    {
+     "name": "Hebrew",
+     "code": "he",
+     "speech": "he-IL",
+     "direction": "rtl"
+    }
+   ],
+   "normalization": {
+    "form": "NFC",
+    "foldCase": false,
+    "ignoreMarks": true,
+    "map": {},
+    "remove": "",
+    "equivalents": {
+     "ך": "כ",
+     "ם": "מ",
+     "ן": "נ",
+     "ף": "פ",
+     "ץ": "צ"
+    },
+    "description": "Ignore niqqud and cantillation marks. Final forms count for their base letter and stay distinct in the grid."
+   },
+   "categories": [
+    {
+     "id": "letters",
+     "label": "Letters",
+     "required": true,
+     "characters": [
+      {
+       "char": "א",
+       "name": "alef",
+       "roman": "ʾ"
+      },
+      {
+       "char": "ב",
+       "name": "bet",
+       "roman": "b"
+      },
+      {
+       "char": "ג",
+       "name": "gimel",
+       "roman": "g"
+      },
+      {
+       "char": "ד",
+       "name": "dalet",
+       "roman": "d"
+      },
+      {
+       "char": "ה",
+       "name": "he",
+       "roman": "h"
+      },
+      {
+       "char": "ו",
+       "name": "vav",
+       "roman": "v"
+      },
+      {
+       "char": "ז",
+       "name": "zayin",
+       "roman": "z"
+      },
+      {
+       "char": "ח",
+       "name": "het",
+       "roman": "ḥ"
+      },
+      {
+       "char": "ט",
+       "name": "tet",
+       "roman": "ṭ"
+      },
+      {
+       "char": "י",
+       "name": "yod",
+       "roman": "y"
+      },
+      {
+       "char": "כ",
+       "name": "kaf",
+       "roman": "k"
+      },
+      {
+       "char": "ל",
+       "name": "lamed",
+       "roman": "l"
+      },
+      {
+       "char": "מ",
+       "name": "mem",
+       "roman": "m"
+      },
+      {
+       "char": "נ",
+       "name": "nun",
+       "roman": "n"
+      },
+      {
+       "char": "ס",
+       "name": "samekh",
+       "roman": "s"
+      },
+      {
+       "char": "ע",
+       "name": "ayin",
+       "roman": "ʿ"
+      },
+      {
+       "char": "פ",
+       "name": "pe",
+       "roman": "p"
+      },
+      {
+       "char": "צ",
+       "name": "tsadi",
+       "roman": "ṣ"
+      },
+      {
+       "char": "ק",
+       "name": "qof",
+       "roman": "q"
+      },
+      {
+       "char": "ר",
+       "name": "resh",
+       "roman": "r"
+      },
+      {
+       "char": "ש",
+       "name": "shin",
+       "roman": "sh"
+      },
+      {
+       "char": "ת",
+       "name": "tav",
+       "roman": "t"
+      }
+     ]
+    },
+    {
+     "id": "final-forms",
+     "label": "Final forms",
+     "required": false,
+     "characters": [
+      {
+       "char": "ך",
+       "name": "final kaf",
+       "roman": "k"
+      },
+      {
+       "char": "ם",
+       "name": "final mem",
+       "roman": "m"
+      },
+      {
+       "char": "ן",
+       "name": "final nun",
+       "roman": "n"
+      },
+      {
+       "char": "ף",
+       "name": "final pe",
+       "roman": "p"
+      },
+      {
+       "char": "ץ",
+       "name": "final tsadi",
+       "roman": "ts"
+      }
+     ],
+     "note": "Positional variants used at the end of a word."
+    },
+    {
+     "id": "niqqud",
+     "label": "Niqqud (vowel points)",
+     "required": false,
+     "characters": [
+      {
+       "char": "ְ",
+       "name": "sheva"
+      },
+      {
+       "char": "ֱ",
+       "name": "hataf segol"
+      },
+      {
+       "char": "ֲ",
+       "name": "hataf patah"
+      },
+      {
+       "char": "ֳ",
+       "name": "hataf qamats"
+      },
+      {
+       "char": "ִ",
+       "name": "hiriq"
+      },
+      {
+       "char": "ֵ",
+       "name": "tsere"
+      },
+      {
+       "char": "ֶ",
+       "name": "segol"
+      },
+      {
+       "char": "ַ",
+       "name": "patah"
+      },
+      {
+       "char": "ָ",
+       "name": "qamats"
+      },
+      {
+       "char": "ֹ",
+       "name": "holam"
+      },
+      {
+       "char": "ֻ",
+       "name": "qubuts"
+      },
+      {
+       "char": "ּ",
+       "name": "dagesh"
+      },
+      {
+       "char": "ֿ",
+       "name": "rafe"
+      },
+      {
+       "char": "ׁ",
+       "name": "shin dot"
+      },
+      {
+       "char": "ׂ",
+       "name": "sin dot"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "The required inventory is the 22 Hebrew consonants.",
+    "The five final forms are positional variants and are not required.",
+    "Niqqud are combining marks and are ignored for coverage."
+   ]
+  },
+  {
+   "id": "arabic",
+   "name": "Arabic",
+   "nativeName": "العربية",
+   "direction": "rtl",
+   "languages": [
+    {
+     "name": "Arabic",
+     "code": "ar",
+     "speech": "ar",
+     "direction": "rtl",
+     "note": "Modern Standard Arabic"
+    }
+   ],
+   "normalization": {
+    "form": "NFKC",
+    "foldCase": false,
+    "ignoreMarks": true,
+    "map": {},
+    "remove": "ـ",
+    "description": "Compatibility-normalize presentation forms (NFKC), ignore harakat, and remove tatweel."
+   },
+   "categories": [
+    {
+     "id": "letters",
+     "label": "Letters",
+     "required": true,
+     "characters": [
+      {
+       "char": "ا",
+       "name": "alif",
+       "roman": "ʾ"
+      },
+      {
+       "char": "ب",
+       "name": "ba",
+       "roman": "b"
+      },
+      {
+       "char": "ت",
+       "name": "ta",
+       "roman": "t"
+      },
+      {
+       "char": "ث",
+       "name": "tha",
+       "roman": "th"
+      },
+      {
+       "char": "ج",
+       "name": "jim",
+       "roman": "j"
+      },
+      {
+       "char": "ح",
+       "name": "ha",
+       "roman": "ḥ"
+      },
+      {
+       "char": "خ",
+       "name": "kha",
+       "roman": "kh"
+      },
+      {
+       "char": "د",
+       "name": "dal",
+       "roman": "d"
+      },
+      {
+       "char": "ذ",
+       "name": "dhal",
+       "roman": "dh"
+      },
+      {
+       "char": "ر",
+       "name": "ra",
+       "roman": "r"
+      },
+      {
+       "char": "ز",
+       "name": "zay",
+       "roman": "z"
+      },
+      {
+       "char": "س",
+       "name": "sin",
+       "roman": "s"
+      },
+      {
+       "char": "ش",
+       "name": "shin",
+       "roman": "sh"
+      },
+      {
+       "char": "ص",
+       "name": "sad",
+       "roman": "ṣ"
+      },
+      {
+       "char": "ض",
+       "name": "dad",
+       "roman": "ḍ"
+      },
+      {
+       "char": "ط",
+       "name": "ta",
+       "roman": "ṭ"
+      },
+      {
+       "char": "ظ",
+       "name": "dha",
+       "roman": "ẓ"
+      },
+      {
+       "char": "ع",
+       "name": "ayn",
+       "roman": "ʿ"
+      },
+      {
+       "char": "غ",
+       "name": "ghayn",
+       "roman": "gh"
+      },
+      {
+       "char": "ف",
+       "name": "fa",
+       "roman": "f"
+      },
+      {
+       "char": "ق",
+       "name": "qaf",
+       "roman": "q"
+      },
+      {
+       "char": "ك",
+       "name": "kaf",
+       "roman": "k"
+      },
+      {
+       "char": "ل",
+       "name": "lam",
+       "roman": "l"
+      },
+      {
+       "char": "م",
+       "name": "mim",
+       "roman": "m"
+      },
+      {
+       "char": "ن",
+       "name": "nun",
+       "roman": "n"
+      },
+      {
+       "char": "ه",
+       "name": "ha",
+       "roman": "h"
+      },
+      {
+       "char": "و",
+       "name": "waw",
+       "roman": "w"
+      },
+      {
+       "char": "ي",
+       "name": "ya",
+       "roman": "y"
+      }
+     ]
+    },
+    {
+     "id": "variants",
+     "label": "Hamza and ta marbuta forms",
+     "required": false,
+     "characters": [
+      {
+       "char": "ة",
+       "name": "ta marbuta",
+       "roman": "a"
+      },
+      {
+       "char": "ى",
+       "name": "alef maqsura",
+       "roman": "a"
+      },
+      {
+       "char": "أ",
+       "name": "alef with hamza above",
+       "roman": "ʾ"
+      },
+      {
+       "char": "إ",
+       "name": "alef with hamza below",
+       "roman": "ʾ"
+      },
+      {
+       "char": "آ",
+       "name": "alef with madda",
+       "roman": "ʾ"
+      },
+      {
+       "char": "ؤ",
+       "name": "waw with hamza",
+       "roman": "ʾ"
+      },
+      {
+       "char": "ئ",
+       "name": "ya with hamza",
+       "roman": "ʾ"
+      }
+     ]
+    },
+    {
+     "id": "harakat",
+     "label": "Harakat (vowel marks)",
+     "required": false,
+     "characters": [
+      {
+       "char": "َ",
+       "name": "fatha"
+      },
+      {
+       "char": "ُ",
+       "name": "damma"
+      },
+      {
+       "char": "ِ",
+       "name": "kasra"
+      },
+      {
+       "char": "ّ",
+       "name": "shadda"
+      },
+      {
+       "char": "ْ",
+       "name": "sukun"
+      },
+      {
+       "char": "ً",
+       "name": "tanwin fath"
+      },
+      {
+       "char": "ٌ",
+       "name": "tanwin damm"
+      },
+      {
+       "char": "ٍ",
+       "name": "tanwin kasr"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "The required inventory is the 28 Arabic letters.",
+    "Letters change shape by position; the inventory uses the isolated code points.",
+    "Harakat are combining marks and are ignored for coverage. Tatweel is removed."
+   ]
+  },
+  {
+   "id": "hiragana",
+   "name": "Hiragana",
+   "nativeName": "ひらがな",
+   "direction": "ltr",
+   "languages": [
+    {
+     "name": "Japanese",
+     "code": "ja",
+     "speech": "ja-JP",
+     "direction": "ltr"
+    }
+   ],
+   "normalization": {
+    "form": "NFC",
+    "foldCase": false,
+    "ignoreMarks": false,
+    "map": {},
+    "remove": "",
+    "description": "NFC composition. Dakuten and handakuten are kept as part of the composed kana."
+   },
+   "categories": [
+    {
+     "id": "basic",
+     "label": "Basic kana (gojūon)",
+     "required": true,
+     "characters": [
+      {
+       "char": "あ",
+       "name": "Hiragana Letter A",
+       "roman": "a"
+      },
+      {
+       "char": "い",
+       "name": "Hiragana Letter I",
+       "roman": "i"
+      },
+      {
+       "char": "う",
+       "name": "Hiragana Letter U",
+       "roman": "u"
+      },
+      {
+       "char": "え",
+       "name": "Hiragana Letter E",
+       "roman": "e"
+      },
+      {
+       "char": "お",
+       "name": "Hiragana Letter O",
+       "roman": "o"
+      },
+      {
+       "char": "か",
+       "name": "Hiragana Letter Ka",
+       "roman": "ka"
+      },
+      {
+       "char": "き",
+       "name": "Hiragana Letter Ki",
+       "roman": "ki"
+      },
+      {
+       "char": "く",
+       "name": "Hiragana Letter Ku",
+       "roman": "ku"
+      },
+      {
+       "char": "け",
+       "name": "Hiragana Letter Ke",
+       "roman": "ke"
+      },
+      {
+       "char": "こ",
+       "name": "Hiragana Letter Ko",
+       "roman": "ko"
+      },
+      {
+       "char": "さ",
+       "name": "Hiragana Letter Sa",
+       "roman": "sa"
+      },
+      {
+       "char": "し",
+       "name": "Hiragana Letter Si",
+       "roman": "shi"
+      },
+      {
+       "char": "す",
+       "name": "Hiragana Letter Su",
+       "roman": "su"
+      },
+      {
+       "char": "せ",
+       "name": "Hiragana Letter Se",
+       "roman": "se"
+      },
+      {
+       "char": "そ",
+       "name": "Hiragana Letter So",
+       "roman": "so"
+      },
+      {
+       "char": "た",
+       "name": "Hiragana Letter Ta",
+       "roman": "ta"
+      },
+      {
+       "char": "ち",
+       "name": "Hiragana Letter Ti",
+       "roman": "chi"
+      },
+      {
+       "char": "つ",
+       "name": "Hiragana Letter Tu",
+       "roman": "tsu"
+      },
+      {
+       "char": "て",
+       "name": "Hiragana Letter Te",
+       "roman": "te"
+      },
+      {
+       "char": "と",
+       "name": "Hiragana Letter To",
+       "roman": "to"
+      },
+      {
+       "char": "な",
+       "name": "Hiragana Letter Na",
+       "roman": "na"
+      },
+      {
+       "char": "に",
+       "name": "Hiragana Letter Ni",
+       "roman": "ni"
+      },
+      {
+       "char": "ぬ",
+       "name": "Hiragana Letter Nu",
+       "roman": "nu"
+      },
+      {
+       "char": "ね",
+       "name": "Hiragana Letter Ne",
+       "roman": "ne"
+      },
+      {
+       "char": "の",
+       "name": "Hiragana Letter No",
+       "roman": "no"
+      },
+      {
+       "char": "は",
+       "name": "Hiragana Letter Ha",
+       "roman": "ha"
+      },
+      {
+       "char": "ひ",
+       "name": "Hiragana Letter Hi",
+       "roman": "hi"
+      },
+      {
+       "char": "ふ",
+       "name": "Hiragana Letter Hu",
+       "roman": "fu"
+      },
+      {
+       "char": "へ",
+       "name": "Hiragana Letter He",
+       "roman": "he"
+      },
+      {
+       "char": "ほ",
+       "name": "Hiragana Letter Ho",
+       "roman": "ho"
+      },
+      {
+       "char": "ま",
+       "name": "Hiragana Letter Ma",
+       "roman": "ma"
+      },
+      {
+       "char": "み",
+       "name": "Hiragana Letter Mi",
+       "roman": "mi"
+      },
+      {
+       "char": "む",
+       "name": "Hiragana Letter Mu",
+       "roman": "mu"
+      },
+      {
+       "char": "め",
+       "name": "Hiragana Letter Me",
+       "roman": "me"
+      },
+      {
+       "char": "も",
+       "name": "Hiragana Letter Mo",
+       "roman": "mo"
+      },
+      {
+       "char": "や",
+       "name": "Hiragana Letter Ya",
+       "roman": "ya"
+      },
+      {
+       "char": "ゆ",
+       "name": "Hiragana Letter Yu",
+       "roman": "yu"
+      },
+      {
+       "char": "よ",
+       "name": "Hiragana Letter Yo",
+       "roman": "yo"
+      },
+      {
+       "char": "ら",
+       "name": "Hiragana Letter Ra",
+       "roman": "ra"
+      },
+      {
+       "char": "り",
+       "name": "Hiragana Letter Ri",
+       "roman": "ri"
+      },
+      {
+       "char": "る",
+       "name": "Hiragana Letter Ru",
+       "roman": "ru"
+      },
+      {
+       "char": "れ",
+       "name": "Hiragana Letter Re",
+       "roman": "re"
+      },
+      {
+       "char": "ろ",
+       "name": "Hiragana Letter Ro",
+       "roman": "ro"
+      },
+      {
+       "char": "わ",
+       "name": "Hiragana Letter Wa",
+       "roman": "wa"
+      },
+      {
+       "char": "を",
+       "name": "Hiragana Letter Wo",
+       "roman": "wo"
+      },
+      {
+       "char": "ん",
+       "name": "Hiragana Letter N",
+       "roman": "n"
+      }
+     ]
+    },
+    {
+     "id": "voiced",
+     "label": "Voiced and semi-voiced kana",
+     "required": false,
+     "characters": [
+      {
+       "char": "が",
+       "name": "Hiragana Letter Ga",
+       "roman": "ga"
+      },
+      {
+       "char": "ぎ",
+       "name": "Hiragana Letter Gi",
+       "roman": "gi"
+      },
+      {
+       "char": "ぐ",
+       "name": "Hiragana Letter Gu",
+       "roman": "gu"
+      },
+      {
+       "char": "げ",
+       "name": "Hiragana Letter Ge",
+       "roman": "ge"
+      },
+      {
+       "char": "ご",
+       "name": "Hiragana Letter Go",
+       "roman": "go"
+      },
+      {
+       "char": "ざ",
+       "name": "Hiragana Letter Za",
+       "roman": "za"
+      },
+      {
+       "char": "じ",
+       "name": "Hiragana Letter Zi",
+       "roman": "ji"
+      },
+      {
+       "char": "ず",
+       "name": "Hiragana Letter Zu",
+       "roman": "zu"
+      },
+      {
+       "char": "ぜ",
+       "name": "Hiragana Letter Ze",
+       "roman": "ze"
+      },
+      {
+       "char": "ぞ",
+       "name": "Hiragana Letter Zo",
+       "roman": "zo"
+      },
+      {
+       "char": "だ",
+       "name": "Hiragana Letter Da",
+       "roman": "da"
+      },
+      {
+       "char": "ぢ",
+       "name": "Hiragana Letter Di",
+       "roman": "ji"
+      },
+      {
+       "char": "づ",
+       "name": "Hiragana Letter Du",
+       "roman": "zu"
+      },
+      {
+       "char": "で",
+       "name": "Hiragana Letter De",
+       "roman": "de"
+      },
+      {
+       "char": "ど",
+       "name": "Hiragana Letter Do",
+       "roman": "do"
+      },
+      {
+       "char": "ば",
+       "name": "Hiragana Letter Ba",
+       "roman": "ba"
+      },
+      {
+       "char": "び",
+       "name": "Hiragana Letter Bi",
+       "roman": "bi"
+      },
+      {
+       "char": "ぶ",
+       "name": "Hiragana Letter Bu",
+       "roman": "bu"
+      },
+      {
+       "char": "べ",
+       "name": "Hiragana Letter Be",
+       "roman": "be"
+      },
+      {
+       "char": "ぼ",
+       "name": "Hiragana Letter Bo",
+       "roman": "bo"
+      },
+      {
+       "char": "ぱ",
+       "name": "Hiragana Letter Pa",
+       "roman": "pa"
+      },
+      {
+       "char": "ぴ",
+       "name": "Hiragana Letter Pi",
+       "roman": "pi"
+      },
+      {
+       "char": "ぷ",
+       "name": "Hiragana Letter Pu",
+       "roman": "pu"
+      },
+      {
+       "char": "ぺ",
+       "name": "Hiragana Letter Pe",
+       "roman": "pe"
+      },
+      {
+       "char": "ぽ",
+       "name": "Hiragana Letter Po",
+       "roman": "po"
+      }
+     ]
+    },
+    {
+     "id": "small",
+     "label": "Small kana",
+     "required": false,
+     "characters": [
+      {
+       "char": "ぁ",
+       "name": "Hiragana Letter Small A",
+       "roman": "a"
+      },
+      {
+       "char": "ぃ",
+       "name": "Hiragana Letter Small I",
+       "roman": "i"
+      },
+      {
+       "char": "ぅ",
+       "name": "Hiragana Letter Small U",
+       "roman": "u"
+      },
+      {
+       "char": "ぇ",
+       "name": "Hiragana Letter Small E",
+       "roman": "e"
+      },
+      {
+       "char": "ぉ",
+       "name": "Hiragana Letter Small O",
+       "roman": "o"
+      },
+      {
+       "char": "っ",
+       "name": "Hiragana Letter Small Tu"
+      },
+      {
+       "char": "ゃ",
+       "name": "Hiragana Letter Small Ya",
+       "roman": "ya"
+      },
+      {
+       "char": "ゅ",
+       "name": "Hiragana Letter Small Yu",
+       "roman": "yu"
+      },
+      {
+       "char": "ょ",
+       "name": "Hiragana Letter Small Yo",
+       "roman": "yo"
+      }
+     ]
+    },
+    {
+     "id": "archaic",
+     "label": "Archaic kana",
+     "required": false,
+     "characters": [
+      {
+       "char": "ゐ",
+       "name": "Hiragana Letter Wi",
+       "roman": "wi"
+      },
+      {
+       "char": "ゑ",
+       "name": "Hiragana Letter We",
+       "roman": "we"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "The required inventory is the 46 modern basic hiragana.",
+    "Dakuten forms are displayed composed (が) by NFC.",
+    "Small kana and archaic ゐ/ゑ are optional."
+   ]
+  },
+  {
+   "id": "katakana",
+   "name": "Katakana",
+   "nativeName": "カタカナ",
+   "direction": "ltr",
+   "languages": [
+    {
+     "name": "Japanese",
+     "code": "ja",
+     "speech": "ja-JP",
+     "direction": "ltr"
+    }
+   ],
+   "normalization": {
+    "form": "NFC",
+    "foldCase": false,
+    "ignoreMarks": false,
+    "map": {},
+    "remove": "",
+    "description": "NFC composition. Long-vowel mark and small kana are optional extras."
+   },
+   "categories": [
+    {
+     "id": "basic",
+     "label": "Basic kana (gojūon)",
+     "required": true,
+     "characters": [
+      {
+       "char": "ア",
+       "name": "Katakana Letter A",
+       "roman": "a"
+      },
+      {
+       "char": "イ",
+       "name": "Katakana Letter I",
+       "roman": "i"
+      },
+      {
+       "char": "ウ",
+       "name": "Katakana Letter U",
+       "roman": "u"
+      },
+      {
+       "char": "エ",
+       "name": "Katakana Letter E",
+       "roman": "e"
+      },
+      {
+       "char": "オ",
+       "name": "Katakana Letter O",
+       "roman": "o"
+      },
+      {
+       "char": "カ",
+       "name": "Katakana Letter Ka",
+       "roman": "ka"
+      },
+      {
+       "char": "キ",
+       "name": "Katakana Letter Ki",
+       "roman": "ki"
+      },
+      {
+       "char": "ク",
+       "name": "Katakana Letter Ku",
+       "roman": "ku"
+      },
+      {
+       "char": "ケ",
+       "name": "Katakana Letter Ke",
+       "roman": "ke"
+      },
+      {
+       "char": "コ",
+       "name": "Katakana Letter Ko",
+       "roman": "ko"
+      },
+      {
+       "char": "サ",
+       "name": "Katakana Letter Sa",
+       "roman": "sa"
+      },
+      {
+       "char": "シ",
+       "name": "Katakana Letter Si",
+       "roman": "shi"
+      },
+      {
+       "char": "ス",
+       "name": "Katakana Letter Su",
+       "roman": "su"
+      },
+      {
+       "char": "セ",
+       "name": "Katakana Letter Se",
+       "roman": "se"
+      },
+      {
+       "char": "ソ",
+       "name": "Katakana Letter So",
+       "roman": "so"
+      },
+      {
+       "char": "タ",
+       "name": "Katakana Letter Ta",
+       "roman": "ta"
+      },
+      {
+       "char": "チ",
+       "name": "Katakana Letter Ti",
+       "roman": "chi"
+      },
+      {
+       "char": "ツ",
+       "name": "Katakana Letter Tu",
+       "roman": "tsu"
+      },
+      {
+       "char": "テ",
+       "name": "Katakana Letter Te",
+       "roman": "te"
+      },
+      {
+       "char": "ト",
+       "name": "Katakana Letter To",
+       "roman": "to"
+      },
+      {
+       "char": "ナ",
+       "name": "Katakana Letter Na",
+       "roman": "na"
+      },
+      {
+       "char": "ニ",
+       "name": "Katakana Letter Ni",
+       "roman": "ni"
+      },
+      {
+       "char": "ヌ",
+       "name": "Katakana Letter Nu",
+       "roman": "nu"
+      },
+      {
+       "char": "ネ",
+       "name": "Katakana Letter Ne",
+       "roman": "ne"
+      },
+      {
+       "char": "ノ",
+       "name": "Katakana Letter No",
+       "roman": "no"
+      },
+      {
+       "char": "ハ",
+       "name": "Katakana Letter Ha",
+       "roman": "ha"
+      },
+      {
+       "char": "ヒ",
+       "name": "Katakana Letter Hi",
+       "roman": "hi"
+      },
+      {
+       "char": "フ",
+       "name": "Katakana Letter Hu",
+       "roman": "fu"
+      },
+      {
+       "char": "ヘ",
+       "name": "Katakana Letter He",
+       "roman": "he"
+      },
+      {
+       "char": "ホ",
+       "name": "Katakana Letter Ho",
+       "roman": "ho"
+      },
+      {
+       "char": "マ",
+       "name": "Katakana Letter Ma",
+       "roman": "ma"
+      },
+      {
+       "char": "ミ",
+       "name": "Katakana Letter Mi",
+       "roman": "mi"
+      },
+      {
+       "char": "ム",
+       "name": "Katakana Letter Mu",
+       "roman": "mu"
+      },
+      {
+       "char": "メ",
+       "name": "Katakana Letter Me",
+       "roman": "me"
+      },
+      {
+       "char": "モ",
+       "name": "Katakana Letter Mo",
+       "roman": "mo"
+      },
+      {
+       "char": "ヤ",
+       "name": "Katakana Letter Ya",
+       "roman": "ya"
+      },
+      {
+       "char": "ユ",
+       "name": "Katakana Letter Yu",
+       "roman": "yu"
+      },
+      {
+       "char": "ヨ",
+       "name": "Katakana Letter Yo",
+       "roman": "yo"
+      },
+      {
+       "char": "ラ",
+       "name": "Katakana Letter Ra",
+       "roman": "ra"
+      },
+      {
+       "char": "リ",
+       "name": "Katakana Letter Ri",
+       "roman": "ri"
+      },
+      {
+       "char": "ル",
+       "name": "Katakana Letter Ru",
+       "roman": "ru"
+      },
+      {
+       "char": "レ",
+       "name": "Katakana Letter Re",
+       "roman": "re"
+      },
+      {
+       "char": "ロ",
+       "name": "Katakana Letter Ro",
+       "roman": "ro"
+      },
+      {
+       "char": "ワ",
+       "name": "Katakana Letter Wa",
+       "roman": "wa"
+      },
+      {
+       "char": "ヲ",
+       "name": "Katakana Letter Wo",
+       "roman": "wo"
+      },
+      {
+       "char": "ン",
+       "name": "Katakana Letter N",
+       "roman": "n"
+      }
+     ]
+    },
+    {
+     "id": "voiced",
+     "label": "Voiced and semi-voiced kana",
+     "required": false,
+     "characters": [
+      {
+       "char": "ガ",
+       "name": "Katakana Letter Ga",
+       "roman": "ga"
+      },
+      {
+       "char": "ギ",
+       "name": "Katakana Letter Gi",
+       "roman": "gi"
+      },
+      {
+       "char": "グ",
+       "name": "Katakana Letter Gu",
+       "roman": "gu"
+      },
+      {
+       "char": "ゲ",
+       "name": "Katakana Letter Ge",
+       "roman": "ge"
+      },
+      {
+       "char": "ゴ",
+       "name": "Katakana Letter Go",
+       "roman": "go"
+      },
+      {
+       "char": "ザ",
+       "name": "Katakana Letter Za",
+       "roman": "za"
+      },
+      {
+       "char": "ジ",
+       "name": "Katakana Letter Zi",
+       "roman": "ji"
+      },
+      {
+       "char": "ズ",
+       "name": "Katakana Letter Zu",
+       "roman": "zu"
+      },
+      {
+       "char": "ゼ",
+       "name": "Katakana Letter Ze",
+       "roman": "ze"
+      },
+      {
+       "char": "ゾ",
+       "name": "Katakana Letter Zo",
+       "roman": "zo"
+      },
+      {
+       "char": "ダ",
+       "name": "Katakana Letter Da",
+       "roman": "da"
+      },
+      {
+       "char": "ヂ",
+       "name": "Katakana Letter Di",
+       "roman": "ji"
+      },
+      {
+       "char": "ヅ",
+       "name": "Katakana Letter Du",
+       "roman": "zu"
+      },
+      {
+       "char": "デ",
+       "name": "Katakana Letter De",
+       "roman": "de"
+      },
+      {
+       "char": "ド",
+       "name": "Katakana Letter Do",
+       "roman": "do"
+      },
+      {
+       "char": "バ",
+       "name": "Katakana Letter Ba",
+       "roman": "ba"
+      },
+      {
+       "char": "ビ",
+       "name": "Katakana Letter Bi",
+       "roman": "bi"
+      },
+      {
+       "char": "ブ",
+       "name": "Katakana Letter Bu",
+       "roman": "bu"
+      },
+      {
+       "char": "ベ",
+       "name": "Katakana Letter Be",
+       "roman": "be"
+      },
+      {
+       "char": "ボ",
+       "name": "Katakana Letter Bo",
+       "roman": "bo"
+      },
+      {
+       "char": "パ",
+       "name": "Katakana Letter Pa",
+       "roman": "pa"
+      },
+      {
+       "char": "ピ",
+       "name": "Katakana Letter Pi",
+       "roman": "pi"
+      },
+      {
+       "char": "プ",
+       "name": "Katakana Letter Pu",
+       "roman": "pu"
+      },
+      {
+       "char": "ペ",
+       "name": "Katakana Letter Pe",
+       "roman": "pe"
+      },
+      {
+       "char": "ポ",
+       "name": "Katakana Letter Po",
+       "roman": "po"
+      }
+     ]
+    },
+    {
+     "id": "small",
+     "label": "Small kana",
+     "required": false,
+     "characters": [
+      {
+       "char": "ァ",
+       "name": "Katakana Letter Small A",
+       "roman": "a"
+      },
+      {
+       "char": "ィ",
+       "name": "Katakana Letter Small I",
+       "roman": "i"
+      },
+      {
+       "char": "ゥ",
+       "name": "Katakana Letter Small U",
+       "roman": "u"
+      },
+      {
+       "char": "ェ",
+       "name": "Katakana Letter Small E",
+       "roman": "e"
+      },
+      {
+       "char": "ォ",
+       "name": "Katakana Letter Small O",
+       "roman": "o"
+      },
+      {
+       "char": "ッ",
+       "name": "Katakana Letter Small Tu"
+      },
+      {
+       "char": "ャ",
+       "name": "Katakana Letter Small Ya",
+       "roman": "ya"
+      },
+      {
+       "char": "ュ",
+       "name": "Katakana Letter Small Yu",
+       "roman": "yu"
+      },
+      {
+       "char": "ョ",
+       "name": "Katakana Letter Small Yo",
+       "roman": "yo"
+      }
+     ]
+    },
+    {
+     "id": "marks",
+     "label": "Marks and archaic kana",
+     "required": false,
+     "characters": [
+      {
+       "char": "ー",
+       "name": "Long vowel mark"
+      },
+      {
+       "char": "ヰ",
+       "name": "Katakana Letter Wi",
+       "roman": "wi"
+      },
+      {
+       "char": "ヱ",
+       "name": "Katakana Letter We",
+       "roman": "we"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "The required inventory is the 46 modern basic katakana.",
+    "ー is a length mark, not a letter, and is optional."
+   ]
+  },
+  {
+   "id": "hangul",
+   "name": "Hangul",
+   "nativeName": "한글",
+   "direction": "ltr",
+   "languages": [
+    {
+     "name": "Korean",
+     "code": "ko",
+     "speech": "ko-KR",
+     "direction": "ltr"
+    }
+   ],
+   "normalization": {
+    "form": "NFKD",
+    "foldCase": false,
+    "ignoreMarks": false,
+    "map": {
+     "ᄀ": "ㄱ",
+     "ᄁ": "ㄲ",
+     "ᄂ": "ㄴ",
+     "ᄃ": "ㄷ",
+     "ᄄ": "ㄸ",
+     "ᄅ": "ㄹ",
+     "ᄆ": "ㅁ",
+     "ᄇ": "ㅂ",
+     "ᄈ": "ㅃ",
+     "ᄉ": "ㅅ",
+     "ᄊ": "ㅆ",
+     "ᄋ": "ㅇ",
+     "ᄌ": "ㅈ",
+     "ᄍ": "ㅉ",
+     "ᄎ": "ㅊ",
+     "ᄏ": "ㅋ",
+     "ᄐ": "ㅌ",
+     "ᄑ": "ㅍ",
+     "ᄒ": "ㅎ",
+     "ᅡ": "ㅏ",
+     "ᅢ": "ㅐ",
+     "ᅣ": "ㅑ",
+     "ᅤ": "ㅒ",
+     "ᅥ": "ㅓ",
+     "ᅦ": "ㅔ",
+     "ᅧ": "ㅕ",
+     "ᅨ": "ㅖ",
+     "ᅩ": "ㅗ",
+     "ᅪ": "ㅘ",
+     "ᅫ": "ㅙ",
+     "ᅬ": "ㅚ",
+     "ᅭ": "ㅛ",
+     "ᅮ": "ㅜ",
+     "ᅯ": "ㅝ",
+     "ᅰ": "ㅞ",
+     "ᅱ": "ㅟ",
+     "ᅲ": "ㅠ",
+     "ᅳ": "ㅡ",
+     "ᅴ": "ㅢ",
+     "ᅵ": "ㅣ",
+     "ᆨ": "ㄱ",
+     "ᆩ": "ㄲ",
+     "ᆪ": "ㄳ",
+     "ᆫ": "ㄴ",
+     "ᆬ": "ㄵ",
+     "ᆭ": "ㄶ",
+     "ᆮ": "ㄷ",
+     "ᆯ": "ㄹ",
+     "ᆰ": "ㄺ",
+     "ᆱ": "ㄻ",
+     "ᆲ": "ㄼ",
+     "ᆳ": "ㄽ",
+     "ᆴ": "ㄾ",
+     "ᆵ": "ㄿ",
+     "ᆶ": "ㅀ",
+     "ᆷ": "ㅁ",
+     "ᆸ": "ㅂ",
+     "ᆹ": "ㅄ",
+     "ᆺ": "ㅅ",
+     "ᆻ": "ㅆ",
+     "ᆼ": "ㅇ",
+     "ᆽ": "ㅈ",
+     "ᆾ": "ㅊ",
+     "ᆿ": "ㅋ",
+     "ᇀ": "ㅌ",
+     "ᇁ": "ㅍ",
+     "ᇂ": "ㅎ"
+    },
+    "remove": "",
+    "description": "Syllable blocks are decomposed to jamo (NFKD) and the conjoining jamo are mapped to compatibility jamo, so 한 is analyzed as ㅎ, ㅏ, and ㄴ."
+   },
+   "categories": [
+    {
+     "id": "consonants",
+     "label": "Basic consonants",
+     "required": true,
+     "characters": [
+      {
+       "char": "ㄱ",
+       "name": "Hangul Letter Kiyeok",
+       "roman": "g"
+      },
+      {
+       "char": "ㄴ",
+       "name": "Hangul Letter Nieun",
+       "roman": "n"
+      },
+      {
+       "char": "ㄷ",
+       "name": "Hangul Letter Tikeut",
+       "roman": "d"
+      },
+      {
+       "char": "ㄹ",
+       "name": "Hangul Letter Rieul",
+       "roman": "r/l"
+      },
+      {
+       "char": "ㅁ",
+       "name": "Hangul Letter Mieum",
+       "roman": "m"
+      },
+      {
+       "char": "ㅂ",
+       "name": "Hangul Letter Pieup",
+       "roman": "b"
+      },
+      {
+       "char": "ㅅ",
+       "name": "Hangul Letter Sios",
+       "roman": "s"
+      },
+      {
+       "char": "ㅇ",
+       "name": "Hangul Letter Ieung",
+       "roman": "ng"
+      },
+      {
+       "char": "ㅈ",
+       "name": "Hangul Letter Cieuc",
+       "roman": "j"
+      },
+      {
+       "char": "ㅊ",
+       "name": "Hangul Letter Chieuch",
+       "roman": "ch"
+      },
+      {
+       "char": "ㅋ",
+       "name": "Hangul Letter Khieukh",
+       "roman": "k"
+      },
+      {
+       "char": "ㅌ",
+       "name": "Hangul Letter Thieuth",
+       "roman": "t"
+      },
+      {
+       "char": "ㅍ",
+       "name": "Hangul Letter Phieuph",
+       "roman": "p"
+      },
+      {
+       "char": "ㅎ",
+       "name": "Hangul Letter Hieuh",
+       "roman": "h"
+      }
+     ]
+    },
+    {
+     "id": "vowels",
+     "label": "Basic vowels",
+     "required": true,
+     "characters": [
+      {
+       "char": "ㅏ",
+       "name": "Hangul Letter A",
+       "roman": "a"
+      },
+      {
+       "char": "ㅑ",
+       "name": "Hangul Letter Ya",
+       "roman": "ya"
+      },
+      {
+       "char": "ㅓ",
+       "name": "Hangul Letter Eo",
+       "roman": "eo"
+      },
+      {
+       "char": "ㅕ",
+       "name": "Hangul Letter Yeo",
+       "roman": "yeo"
+      },
+      {
+       "char": "ㅗ",
+       "name": "Hangul Letter O",
+       "roman": "o"
+      },
+      {
+       "char": "ㅛ",
+       "name": "Hangul Letter Yo",
+       "roman": "yo"
+      },
+      {
+       "char": "ㅜ",
+       "name": "Hangul Letter U",
+       "roman": "u"
+      },
+      {
+       "char": "ㅠ",
+       "name": "Hangul Letter Yu",
+       "roman": "yu"
+      },
+      {
+       "char": "ㅡ",
+       "name": "Hangul Letter Eu",
+       "roman": "eu"
+      },
+      {
+       "char": "ㅣ",
+       "name": "Hangul Letter I",
+       "roman": "i"
+      }
+     ]
+    },
+    {
+     "id": "consonants-extended",
+     "label": "Double consonants",
+     "required": false,
+     "characters": [
+      {
+       "char": "ㄲ",
+       "name": "Hangul Letter Ssangkiyeok",
+       "roman": "kk"
+      },
+      {
+       "char": "ㄸ",
+       "name": "Hangul Letter Ssangtikeut",
+       "roman": "tt"
+      },
+      {
+       "char": "ㅃ",
+       "name": "Hangul Letter Ssangpieup",
+       "roman": "pp"
+      },
+      {
+       "char": "ㅆ",
+       "name": "Hangul Letter Ssangsios",
+       "roman": "ss"
+      },
+      {
+       "char": "ㅉ",
+       "name": "Hangul Letter Ssangcieuc",
+       "roman": "jj"
+      }
+     ]
+    },
+    {
+     "id": "vowels-extended",
+     "label": "Compound vowels",
+     "required": false,
+     "characters": [
+      {
+       "char": "ㅐ",
+       "name": "Hangul Letter Ae",
+       "roman": "ae"
+      },
+      {
+       "char": "ㅒ",
+       "name": "Hangul Letter Yae",
+       "roman": "yae"
+      },
+      {
+       "char": "ㅔ",
+       "name": "Hangul Letter E",
+       "roman": "e"
+      },
+      {
+       "char": "ㅖ",
+       "name": "Hangul Letter Ye",
+       "roman": "ye"
+      },
+      {
+       "char": "ㅘ",
+       "name": "Hangul Letter Wa",
+       "roman": "wa"
+      },
+      {
+       "char": "ㅙ",
+       "name": "Hangul Letter Wae",
+       "roman": "wae"
+      },
+      {
+       "char": "ㅚ",
+       "name": "Hangul Letter Oe",
+       "roman": "oe"
+      },
+      {
+       "char": "ㅝ",
+       "name": "Hangul Letter Weo",
+       "roman": "wo"
+      },
+      {
+       "char": "ㅞ",
+       "name": "Hangul Letter We",
+       "roman": "we"
+      },
+      {
+       "char": "ㅟ",
+       "name": "Hangul Letter Wi",
+       "roman": "wi"
+      },
+      {
+       "char": "ㅢ",
+       "name": "Hangul Letter Yi",
+       "roman": "ui"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "The required inventory is the 24 basic Hangul letters: 14 consonants and 10 vowels.",
+    "Syllables are decomposed with NFKD, so multi-code-point syllable blocks are handled correctly.",
+    "Double consonants and compound vowels are optional."
+   ]
+  },
+  {
+   "id": "devanagari",
+   "name": "Devanagari",
+   "nativeName": "देवनागरी",
+   "direction": "ltr",
+   "languages": [
+    {
+     "name": "Hindi",
+     "code": "hi",
+     "speech": "hi-IN",
+     "direction": "ltr"
+    },
+    {
+     "name": "Marathi",
+     "code": "mr",
+     "speech": "mr-IN",
+     "direction": "ltr"
+    },
+    {
+     "name": "Nepali",
+     "code": "ne",
+     "speech": "ne-NP",
+     "direction": "ltr"
+    }
+   ],
+   "normalization": {
+    "form": "NFC",
+    "foldCase": false,
+    "ignoreMarks": false,
+    "map": {},
+    "remove": "",
+    "equivalents": {
+     "ा": "आ",
+     "ि": "इ",
+     "ी": "ई",
+     "ु": "उ",
+     "ू": "ऊ",
+     "ृ": "ऋ",
+     "े": "ए",
+     "ै": "ऐ",
+     "ो": "ओ",
+     "ौ": "औ"
+    },
+    "description": "NFC composition. A grapheme cluster such as कि is analyzed as the base consonant क plus the matra ि. A matra also counts for its independent vowel."
+   },
+   "categories": [
+    {
+     "id": "vowels",
+     "label": "Independent vowels",
+     "required": true,
+     "characters": [
+      {
+       "char": "अ",
+       "name": "Devanagari Letter A",
+       "roman": "a"
+      },
+      {
+       "char": "आ",
+       "name": "Devanagari Letter Aa",
+       "roman": "ā"
+      },
+      {
+       "char": "इ",
+       "name": "Devanagari Letter I",
+       "roman": "i"
+      },
+      {
+       "char": "ई",
+       "name": "Devanagari Letter Ii",
+       "roman": "ī"
+      },
+      {
+       "char": "उ",
+       "name": "Devanagari Letter U",
+       "roman": "u"
+      },
+      {
+       "char": "ऊ",
+       "name": "Devanagari Letter Uu",
+       "roman": "ū"
+      },
+      {
+       "char": "ऋ",
+       "name": "Devanagari Letter Vocalic R",
+       "roman": "ṛ"
+      },
+      {
+       "char": "ए",
+       "name": "Devanagari Letter E",
+       "roman": "e"
+      },
+      {
+       "char": "ऐ",
+       "name": "Devanagari Letter Ai",
+       "roman": "ai"
+      },
+      {
+       "char": "ओ",
+       "name": "Devanagari Letter O",
+       "roman": "o"
+      },
+      {
+       "char": "औ",
+       "name": "Devanagari Letter Au",
+       "roman": "au"
+      }
+     ]
+    },
+    {
+     "id": "consonants",
+     "label": "Consonants",
+     "required": true,
+     "characters": [
+      {
+       "char": "क",
+       "name": "Devanagari Letter Ka",
+       "roman": "ka"
+      },
+      {
+       "char": "ख",
+       "name": "Devanagari Letter Kha",
+       "roman": "kha"
+      },
+      {
+       "char": "ग",
+       "name": "Devanagari Letter Ga",
+       "roman": "ga"
+      },
+      {
+       "char": "घ",
+       "name": "Devanagari Letter Gha",
+       "roman": "gha"
+      },
+      {
+       "char": "ङ",
+       "name": "Devanagari Letter Nga",
+       "roman": "ṅa"
+      },
+      {
+       "char": "च",
+       "name": "Devanagari Letter Ca",
+       "roman": "ca"
+      },
+      {
+       "char": "छ",
+       "name": "Devanagari Letter Cha",
+       "roman": "cha"
+      },
+      {
+       "char": "ज",
+       "name": "Devanagari Letter Ja",
+       "roman": "ja"
+      },
+      {
+       "char": "झ",
+       "name": "Devanagari Letter Jha",
+       "roman": "jha"
+      },
+      {
+       "char": "ञ",
+       "name": "Devanagari Letter Nya",
+       "roman": "ña"
+      },
+      {
+       "char": "ट",
+       "name": "Devanagari Letter Tta",
+       "roman": "ṭa"
+      },
+      {
+       "char": "ठ",
+       "name": "Devanagari Letter Ttha",
+       "roman": "ṭha"
+      },
+      {
+       "char": "ड",
+       "name": "Devanagari Letter Dda",
+       "roman": "ḍa"
+      },
+      {
+       "char": "ढ",
+       "name": "Devanagari Letter Ddha",
+       "roman": "ḍha"
+      },
+      {
+       "char": "ण",
+       "name": "Devanagari Letter Nna",
+       "roman": "ṇa"
+      },
+      {
+       "char": "त",
+       "name": "Devanagari Letter Ta",
+       "roman": "ta"
+      },
+      {
+       "char": "थ",
+       "name": "Devanagari Letter Tha",
+       "roman": "tha"
+      },
+      {
+       "char": "द",
+       "name": "Devanagari Letter Da",
+       "roman": "da"
+      },
+      {
+       "char": "ध",
+       "name": "Devanagari Letter Dha",
+       "roman": "dha"
+      },
+      {
+       "char": "न",
+       "name": "Devanagari Letter Na",
+       "roman": "na"
+      },
+      {
+       "char": "प",
+       "name": "Devanagari Letter Pa",
+       "roman": "pa"
+      },
+      {
+       "char": "फ",
+       "name": "Devanagari Letter Pha",
+       "roman": "pha"
+      },
+      {
+       "char": "ब",
+       "name": "Devanagari Letter Ba",
+       "roman": "ba"
+      },
+      {
+       "char": "भ",
+       "name": "Devanagari Letter Bha",
+       "roman": "bha"
+      },
+      {
+       "char": "म",
+       "name": "Devanagari Letter Ma",
+       "roman": "ma"
+      },
+      {
+       "char": "य",
+       "name": "Devanagari Letter Ya",
+       "roman": "ya"
+      },
+      {
+       "char": "र",
+       "name": "Devanagari Letter Ra",
+       "roman": "ra"
+      },
+      {
+       "char": "ल",
+       "name": "Devanagari Letter La",
+       "roman": "la"
+      },
+      {
+       "char": "व",
+       "name": "Devanagari Letter Va",
+       "roman": "va"
+      },
+      {
+       "char": "श",
+       "name": "Devanagari Letter Sha",
+       "roman": "śa"
+      },
+      {
+       "char": "ष",
+       "name": "Devanagari Letter Ssa",
+       "roman": "ṣa"
+      },
+      {
+       "char": "स",
+       "name": "Devanagari Letter Sa",
+       "roman": "sa"
+      },
+      {
+       "char": "ह",
+       "name": "Devanagari Letter Ha",
+       "roman": "ha"
+      }
+     ]
+    },
+    {
+     "id": "matras",
+     "label": "Dependent vowel signs (matras)",
+     "required": false,
+     "characters": [
+      {
+       "char": "ा",
+       "name": "Devanagari Vowel Sign Aa",
+       "roman": "ā"
+      },
+      {
+       "char": "ि",
+       "name": "Devanagari Vowel Sign I",
+       "roman": "i"
+      },
+      {
+       "char": "ी",
+       "name": "Devanagari Vowel Sign Ii",
+       "roman": "ī"
+      },
+      {
+       "char": "ु",
+       "name": "Devanagari Vowel Sign U",
+       "roman": "u"
+      },
+      {
+       "char": "ू",
+       "name": "Devanagari Vowel Sign Uu",
+       "roman": "ū"
+      },
+      {
+       "char": "ृ",
+       "name": "Devanagari Vowel Sign Vocalic R",
+       "roman": "ṛ"
+      },
+      {
+       "char": "े",
+       "name": "Devanagari Vowel Sign E",
+       "roman": "e"
+      },
+      {
+       "char": "ै",
+       "name": "Devanagari Vowel Sign Ai",
+       "roman": "ai"
+      },
+      {
+       "char": "ो",
+       "name": "Devanagari Vowel Sign O",
+       "roman": "o"
+      },
+      {
+       "char": "ौ",
+       "name": "Devanagari Vowel Sign Au",
+       "roman": "au"
+      }
+     ]
+    },
+    {
+     "id": "marks",
+     "label": "Marks",
+     "required": false,
+     "characters": [
+      {
+       "char": "ं",
+       "name": "anusvara",
+       "roman": "ṃ"
+      },
+      {
+       "char": "ः",
+       "name": "visarga",
+       "roman": "ḥ"
+      },
+      {
+       "char": "ँ",
+       "name": "candrabindu",
+       "roman": "m̐"
+      },
+      {
+       "char": "्",
+       "name": "virama"
+      },
+      {
+       "char": "़",
+       "name": "nukta"
+      }
+     ]
+    },
+    {
+     "id": "nukta",
+     "label": "Nukta consonants",
+     "required": false,
+     "characters": [
+      {
+       "char": "क़",
+       "roman": "qa"
+      },
+      {
+       "char": "ख़",
+       "roman": "kha"
+      },
+      {
+       "char": "ग़",
+       "roman": "gha"
+      },
+      {
+       "char": "ज़",
+       "roman": "za"
+      },
+      {
+       "char": "ड़",
+       "roman": "ṛa"
+      },
+      {
+       "char": "ढ़",
+       "roman": "ṛha"
+      },
+      {
+       "char": "फ़",
+       "roman": "fa"
+      },
+      {
+       "char": "य़",
+       "roman": "ya"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "The required inventory is 11 independent vowels and 33 consonants.",
+    "Matras and marks are separate code points inside a grapheme cluster and are optional for coverage.",
+    "Conjuncts such as क्ष are sequences of consonants plus virama, not separate required characters."
+   ]
+  }
+ ]
+}

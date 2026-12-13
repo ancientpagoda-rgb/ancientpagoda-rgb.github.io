@@ -25,6 +25,7 @@ The dictionary is being rebuilt around ASD-STE100 Issue 9 (2025-01-15).
 - Shareable word links (`?word=...`) and a translation-coverage filter in the browse view
 - Saved vocabulary stored locally in the browser
 - Responsive desktop and mobile layout
+- [Alphabet Challenge](alphabet-challenge/): pangrams in nine writing systems, a Unicode-aware character-coverage analyzer, an interactive character grid, speech, and a pangram workshop with automated tests
 
 ## Sources and limitations
 

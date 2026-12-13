@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101411">
+<meta name="description" content="Explore pangrams across nine writing systems, analyze character coverage, and test your own sentences in the Word Explorer Alphabet Challenge.">
+<title>Alphabet Challenge — Word Explorer</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23101411%22/><text x=%2250%22 y=%2273%22 font-size=%2264%22 text-anchor=%22middle%22 fill=%22%23c9e2a0%22>Ω</text></svg>">
+<link rel="stylesheet" href="../styles.css?v=20261213a">
+<link rel="stylesheet" href="styles.css?v=20261213a">
+</head>
+<body data-script="latin">
+<div class="shell">
+<header>
+  <a class="brand" href="../"><span class="mark">文</span> ANCIENT PAGODA <span class="muted">/ ALPHABET CHALLENGE</span></a>
+  <nav>
+    <a href="../">Word Explorer</a>
+    <a href="https://github.com/ancientpagoda-rgb/ancientpagoda-rgb.github.io/tree/main/word-explorer/alphabet-challenge">Source</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero challenge-hero">
+    <p class="eyebrow">A world tour of writing systems</p>
+    <h1>Alphabet<br><i>Challenge.</i></h1>
+    <p class="lede">Pick a script. Read a pangram. See every character it covers, and every one it misses.</p>
+  </section>
+
+  <section class="script-picker" aria-label="Choose a writing system">
+    <div id="script-tabs" class="script-tabs" role="tablist" aria-label="Writing systems"></div>
+  </section>
+
+  <section id="script-panel" class="script-panel" role="tabpanel" tabindex="0" aria-live="polite" aria-label="Writing system details"></section>
+
+  <section class="workbench" aria-label="Coverage analyzer">
+    <div class="analyzer-card">
+      <div class="panel-head">
+        <div>
+          <p class="eyebrow">Coverage analyzer</p>
+          <h2>Test a sentence</h2>
+        </div>
+        <span id="coverage-badge" class="coverage-badge">0%</span>
+      </div>
+      <label class="sr-only" for="analyzer-input">Sentence to analyze</label>
+      <textarea id="analyzer-input" rows="4" spellcheck="false" placeholder="Type or paste a sentence in the selected script…"></textarea>
+      <div class="analyzer-actions">
+        <button type="button" id="analyze-button" class="primary-button">Analyze</button>
+        <button type="button" id="load-pangram" class="quiet-button">Load library pangram</button>
+        <button type="button" id="save-draft" class="quiet-button">Save draft</button>
+        <button type="button" id="clear-input" class="quiet-button">Clear</button>
+      </div>
+      <div id="coverage-meter" class="coverage-meter" role="meter" aria-label="Character coverage" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <span id="coverage-fill" class="coverage-fill"></span>
+      </div>
+      <p id="coverage-summary" class="coverage-summary" aria-live="polite">Choose a script to begin.</p>
+      <div id="missing-list" class="missing-list" aria-live="polite"></div>
+    </div>
+
+    <aside id="char-detail" class="detail-card" aria-live="polite" aria-label="Character details">
+      <p class="eyebrow">Character</p>
+      <p class="detail-empty">Select a character in the grid to see its name, transliteration, and occurrences.</p>
+    </aside>
+  </section>
+
+  <section class="text-preview-section" aria-label="Analyzed text">
+    <div class="panel-head">
+      <div>
+        <p class="eyebrow">Grapheme by grapheme</p>
+        <h2>Analyzed text</h2>
+      </div>
+      <span id="preview-direction" class="mini-tag">LTR</span>
+    </div>
+    <div id="text-preview" class="text-preview" dir="ltr"></div>
+  </section>
+
+  <section class="grid-section" aria-label="Character grid">
+    <div class="panel-head">
+      <div>
+        <p class="eyebrow">The full inventory</p>
+        <h2>Character grid</h2>
+      </div>
+      <div class="legend" aria-label="Grid legend">
+        <span class="legend-item"><i class="swatch covered"></i> Covered</span>
+        <span class="legend-item"><i class="swatch missing"></i> Missing</span>
+        <span class="legend-item"><i class="swatch optional"></i> Optional</span>
+      </div>
+    </div>
+    <div id="character-grid" class="character-grid"></div>
+  </section>
+
+  <section class="pangram-section" aria-label="Pangram library">
+    <div class="panel-head">
+      <div>
+        <p class="eyebrow">Checked, not assumed</p>
+        <h2>Pangram library</h2>
+      </div>
+      <span id="pangram-count" class="mini-tag"></span>
+    </div>
+    <div id="pangram-list" class="pangram-list"></div>
+  </section>
+
+  <section class="workshop-section" aria-label="Pangram workshop">
+    <div class="panel-head">
+      <div>
+        <p class="eyebrow">Your own attempts</p>
+        <h2>Pangram workshop</h2>
+      </div>
+      <span class="mini-tag">Saved on this device</span>
+    </div>
+    <p class="workshop-lede">Write a sentence above, analyze it, then save it as a draft. Drafts stay in this browser and are never presented as verified pangrams.</p>
+    <div id="draft-list" class="draft-list"></div>
+  </section>
+</main>
+
+<footer>
+  <span>ALPHABET CHALLENGE · WORD EXPLORER · ANCIENT PAGODA LABS</span>
+  <span>Coverage is verified by automated tests. Translations marked unreviewed are not certified.</span>
+</footer>
+</div>
+<script src="../speech.js?v=20261213a"></script>
+<script type="module" src="app.js?v=20261213a"></script>
+</body>
+</html>

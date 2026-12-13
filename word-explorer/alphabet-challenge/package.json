@@ -1,0 +1,10 @@
+{
+  "name": "word-explorer-alphabet-challenge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Multilingual pangram explorer and character-coverage analyzer for Word Explorer.",
+  "scripts": {
+    "test": "node --test tests"
+  }
+}

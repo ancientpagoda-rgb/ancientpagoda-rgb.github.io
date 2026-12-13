@@ -1,0 +1,250 @@
+{
+ "version": 1,
+ "description": "Multilingual pangram corpus for the Word Explorer Alphabet Challenge. Every entry is checked by the automated character-coverage test in tests/coverage.test.mjs. Verification here means coverage against the documented inventory; it is not a claim of literary attribution.",
+ "verificationMethod": "Automated character-coverage analysis (coverage.js) against the script inventory in scripts.json",
+ "entries": [
+  {
+   "id": "latin-quick-brown-fox",
+   "text": "The quick brown fox jumps over the lazy dog.",
+   "language": "en",
+   "languageName": "English",
+   "script": "latin",
+   "translation": "Plain-English paraphrase: a fast brown fox leaps over the sleeping dog.",
+   "translationStatus": "paraphrase",
+   "transliteration": null,
+   "pronunciation": {
+    "ipa": "ðə kwɪk braʊn fɑks dʒʌmps ˈoʊvɚ ðə ˈleɪzi dɔɡ",
+    "note": "Approximate General American; not a certified transcription."
+   },
+   "speechText": "The quick brown fox jumps over the lazy dog.",
+   "source": {
+    "name": "Traditional English pangram",
+    "url": "https://en.wikipedia.org/wiki/Pangram"
+   },
+   "verification": {
+    "status": "verified",
+    "kind": "constructed",
+    "method": "Automated character-coverage test",
+    "checked": "2026-12-13",
+    "coverage": 100
+   },
+   "notes": "The best-known English pangram. It is a constructed sentence, not an attested natural text."
+  },
+  {
+   "id": "greek-xeskepazo",
+   "text": "Ξεσκεπάζω την ψυχοφθόρα βδελυγμία.",
+   "language": "el",
+   "languageName": "Greek",
+   "script": "greek",
+   "translation": "I expose the soul-destroying abomination.",
+   "translationStatus": "model-generated-unreviewed",
+   "transliteration": "Xeskepázo tin psychofthóra vdelygmía.",
+   "pronunciation": {
+    "ipa": "kse.sceˈpa.zo tin psi.xoˈfθo.ra vðe.liɣˈmi.a",
+    "note": "Approximate Modern Greek; stress and phonetic detail are not certified."
+   },
+   "speechText": "Ξεσκεπάζω την ψυχοφθόρα βδελυγμία.",
+   "source": {
+    "name": "Greek pangram coined by Alexandros Diamantidis (2002), documented by Lexografimata and Greek Wikipedia",
+    "url": "https://lexografimata.gr/2018/03/13/pantogramma/"
+   },
+   "verification": {
+    "status": "verified",
+    "kind": "constructed",
+    "method": "Automated character-coverage test",
+    "checked": "2026-12-13",
+    "coverage": 100
+   },
+   "notes": "A deliberately coined pangram. Final sigma is a positional variant of sigma and is normalized to σ."
+  },
+  {
+   "id": "cyrillic-soft-french-rolls",
+   "text": "Съешь же ещё этих мягких французских булок, да выпей чаю.",
+   "language": "ru",
+   "languageName": "Russian",
+   "script": "cyrillic",
+   "translation": "Eat some more of these soft French rolls, and drink some tea.",
+   "translationStatus": "model-generated-unreviewed",
+   "transliteration": "S″yeš′ zhe yeshchyo étikh myagkikh frantsuzskikh bulok, da vypey chayu.",
+   "pronunciation": {
+    "ipa": "sjeʂ ʐɨ jɪˈɕːɵ ˈɛtʲɪx ˈmʲæxkʲɪx frɐnˈt͡suskʲɪx ˈbulək də ˈvɨpʲɪj ˈt͡ɕæjʊ",
+    "note": "Approximate Russian; not a certified transcription."
+   },
+   "speechText": "Съешь же ещё этих мягких французских булок, да выпей чаю.",
+   "source": {
+    "name": "Traditional Russian font-test pangram",
+    "url": "https://en.wikipedia.org/wiki/Pangram"
+   },
+   "verification": {
+    "status": "verified",
+    "kind": "constructed",
+    "method": "Automated character-coverage test",
+    "checked": "2026-12-13",
+    "coverage": 100
+   },
+   "notes": "Long used to preview Cyrillic fonts. It is a constructed sentence."
+  },
+  {
+   "id": "hebrew-curious-fish",
+   "text": "דג סקרן שט בים מאוכזב ולפתע מצא חברה",
+   "language": "he",
+   "languageName": "Hebrew",
+   "script": "hebrew",
+   "translation": "A curious fish swam in the sea, disappointed, and suddenly found company.",
+   "translationStatus": "model-generated-unreviewed",
+   "transliteration": "Dag sakran shat ba-yam me'ukhzav u-lefetá matsá khevrá.",
+   "pronunciation": {
+    "ipa": "daɡ saˈkʁan ʃat baˈjam meʔukˈzav uleˈfeta maˈtsa χevˈʁa",
+    "note": "Approximate Modern Israeli Hebrew; not a certified transcription."
+   },
+   "speechText": "דג סקרן שט בים מאוכזב ולפתע מצא חברה",
+   "source": {
+    "name": "Hebrew pangram used for font testing, documented on Hebrew Wikipedia",
+    "url": "https://he.wikipedia.org/wiki/%D7%A4%D7%A0%D7%92%D7%A8%D7%9E%D7%94"
+   },
+   "verification": {
+    "status": "verified",
+    "kind": "constructed",
+    "method": "Automated character-coverage test",
+    "checked": "2026-12-13",
+    "coverage": 100
+   },
+   "notes": "Final forms count for their base letters. The sentence is constructed for alphabet coverage."
+  },
+  {
+   "id": "arabic-classical-verse",
+   "text": "صِف خَلقَ خَودِكِ كَمِثلِ الشَّمسِ إِذ بَزَغَت — يَحظى الضَّجيعُ بِها نَجلاءَ مِعطارِ",
+   "language": "ar",
+   "languageName": "Arabic",
+   "script": "arabic",
+   "translation": "Describe the form of your beloved like the sun when it rises; the brave man wins her, radiant and perfumed.",
+   "translationStatus": "model-generated-unreviewed",
+   "transliteration": "Ṣif khalqa khawdiki ka-mithli ash-shamsi idh bazaḡat — yaḥẓā aḍ-ḍajīʿu bihā najlāʾa miʿṭārī.",
+   "pronunciation": {
+    "ipa": "sˤif ˈxalqa ˈxawdiki kaˈmiθli ʃˈʃamsi ʔið baˈzaɣat jaħˈdˤa dˤdˤaˈdʒiːʕu bihaː nadʒˈlaːʔa miʕˈtˤaːriː",
+    "note": "Approximate Modern Standard Arabic; case endings and poetic recitation are not certified."
+   },
+   "speechText": "صِف خَلقَ خَودِكِ كَمِثلِ الشَّمسِ إِذ بَزَغَت يَحظى الضَّجيعُ بِها نَجلاءَ مِعطارِ",
+   "source": {
+    "name": "Classical Arabic verse cited in multilingual pangram collections (for example TCPDF pangram examples)",
+    "url": "https://tcpdf.org/files/examples/E046_pangrams.pdf"
+   },
+   "verification": {
+    "status": "verified",
+    "kind": "natural",
+    "method": "Automated character-coverage test",
+    "checked": "2026-12-13",
+    "coverage": 100
+   },
+   "notes": "An attested poetic line used as a pangram. Literary attribution has not been independently verified. Harakat are ignored for coverage."
+  },
+  {
+   "id": "hiragana-iroha",
+   "text": "いろはにほへとちりぬるをわかよたれそつねならむうゐのおくやまけふこえてあさきゆめみしゑひもせすん",
+   "language": "ja",
+   "languageName": "Japanese",
+   "script": "hiragana",
+   "translation": "The iroha poem: though the scent lingers, the flower has scattered; who in this world remains unchanged? Today I cross the mountain of illusion and see no shallow dreams, nor am I drunk on them. A final ん is appended for modern kana coverage.",
+   "translationStatus": "model-generated-unreviewed",
+   "transliteration": "Iroha ni hoheto chirinuru wo wakayotareso tsunenaramu uwi no okuyama kefu koete asaki yume mishi wehi mo sesu n.",
+   "pronunciation": {
+    "ipa": "iɾoɰa nihoheto tɕiɾinuɾɯ o waka jotae so tsɯnenaramɯ ɯi no okɯjama keɸɯ koete asaki jɯme miɕi ehi mos esɯ n",
+    "note": "Approximate and partly historical; classical kana pronunciation differs from modern Japanese."
+   },
+   "speechText": "いろはにほへとちりぬるを わかよたれそつねならむ うゐのおくやまけふこえて あさきゆめみしゑひもせすん",
+   "source": {
+    "name": "Iroha poem (Heian period), traditionally attributed to Kūkai; the attribution is uncertain",
+    "url": "https://en.wikipedia.org/wiki/Iroha"
+   },
+   "verification": {
+    "status": "verified",
+    "kind": "constructed",
+    "method": "Automated character-coverage test",
+    "checked": "2026-12-13",
+    "coverage": 100
+   },
+   "notes": "The classical poem is a natural attested text, but the appended ん makes this version a constructed adaptation. It also contains archaic ゐ and ゑ."
+  },
+  {
+   "id": "katakana-iroha",
+   "text": "イロハニホヘトチリヌルヲワカヨタレソツネナラムウヰノオクヤマケフコエテアサキユメミシヱヒモセスン",
+   "language": "ja",
+   "languageName": "Japanese",
+   "script": "katakana",
+   "translation": "The iroha poem in katakana: though the scent lingers, the flower has scattered; who in this world remains unchanged? Today I cross the mountain of illusion and see no shallow dreams, nor am I drunk on them. A final ン is appended for modern kana coverage.",
+   "translationStatus": "model-generated-unreviewed",
+   "transliteration": "Iroha ni hoheto chirinuru wo wakayotareso tsunenaramu uwi no okuyama kefu koete asaki yume mishi wehi mo sesu n.",
+   "pronunciation": {
+    "ipa": "iɾoɰa nihoheto tɕiɾinuɾɯ o waka jotae so tsɯnenaramɯ ɯi no okɯjama keɸɯ koete asaki jɯme miɕi ehi mos esɯ n",
+    "note": "Approximate and partly historical; classical kana pronunciation differs from modern Japanese."
+   },
+   "speechText": "イロハニホヘト チリヌルヲ ワカヨタレソ ツネナラム ウヰノオクヤマ ケフコエテ アサキユメミシ ヱヒモセスン",
+   "source": {
+    "name": "Iroha poem in katakana, with a final ン appended",
+    "url": "https://en.wikipedia.org/wiki/Iroha"
+   },
+   "verification": {
+    "status": "verified",
+    "kind": "constructed",
+    "method": "Automated character-coverage test",
+    "checked": "2026-12-13",
+    "coverage": 100
+   },
+   "notes": "Constructed adaptation of the classical iroha poem. It contains archaic ヰ and ヱ."
+  },
+  {
+   "id": "hangul-kiss",
+   "text": "키스의 고유 조건은 입술끼리 만나야 하고 특별한 기술은 필요치 않다.",
+   "language": "ko",
+   "languageName": "Korean",
+   "script": "hangul",
+   "translation": "The essential condition for a kiss is that lips meet; no special skill is required.",
+   "translationStatus": "model-generated-unreviewed",
+   "transliteration": "Kiseu-ui goyu jogeon-eun ipsulkkiri mannaya hago teukbyeolhan gisul-eun pillyochi anta.",
+   "pronunciation": {
+    "ipa": "kʰisʰɯɰi koju tɕok͈ʌnɯn ipsʰulk͈iɾi mannaja haɡo tʰɯk̚p͈jʌlhan kisʰuɾɯn pʰiɾjotɕʰi antʰa",
+    "note": "Approximate Seoul Korean; not a certified transcription."
+   },
+   "speechText": "키스의 고유 조건은 입술끼리 만나야 하고 특별한 기술은 필요치 않다.",
+   "source": {
+    "name": "Korean pangram used in font previews, documented on Wikipedia and Namu Wiki",
+    "url": "https://en.wikipedia.org/wiki/Pangram"
+   },
+   "verification": {
+    "status": "verified",
+    "kind": "constructed",
+    "method": "Automated character-coverage test",
+    "checked": "2026-12-13",
+    "coverage": 100
+   },
+   "notes": "Covers the 24 basic Hangul letters after NFKD decomposition of syllable blocks."
+  },
+  {
+   "id": "devanagari-varnamala",
+   "text": "हे ईश्वर,ज्ञानी नरेश छत्रपति श्री मूरतध्वज ने अपने राज महल के गढ़ प्राङ्गण में आये हुए दुःखी, भिक्षुकों, ऋषियों,ब्राह्मणों आदि को पहले झाड़ू लगा कर फिर बैठा कर स्वादिष्ट भोजन खिलाया,गुड़ की डली परोसी तथा अपने हाथों से पणों को चञ्चल घोड़ों,गौ आदि के साथ प्रदान करने का ढोंग किया।",
+   "language": "hi",
+   "languageName": "Hindi",
+   "script": "devanagari",
+   "translation": "O God: the learned king Chhatrapati Shri Murtadhvaj, in the courtyard of his palace, first swept the place, then seated the sad, the beggars, the sages and the Brahmins who had come, fed them delicious food, served lumps of jaggery, and pretended to offer betel leaves to the restless horses and cows with his own hands.",
+   "translationStatus": "model-generated-unreviewed",
+   "transliteration": "He īśvar, jñānī nareś chatrapati śrī mūratadhvaj ne apne rāj mahal ke gaṛh prāṅgaṇ meṁ āye hue duḥkhī, bhikṣukoṁ, ṛṣiyoṁ, brāhmaṇoṁ ādi ko pehle jhāṛū lagā kar phir baiṭhā kar svādiṣṭ bhojan khilāyā, guṛ kī ḍalī parosī tathā apne hāthoṁ se paṇoṁ ko chañchal ghoṛoṁ, gau ādi ke sāth pradān karne kā ḍhoṅg kiyā.",
+   "pronunciation": {
+    "ipa": "",
+    "note": "No verified IPA transcription is stored. Use the Listen button for Hindi speech."
+   },
+   "speechText": "हे ईश्वर, ज्ञानी नरेश छत्रपति श्री मूरतध्वज ने अपने राज महल के गढ़ प्राङ्गण में आये हुए दुःखी, भिक्षुकों, ऋषियों, ब्राह्मणों आदि को पहले झाड़ू लगा कर फिर बैठा कर स्वादिष्ट भोजन खिलाया, गुड़ की डली परोसी तथा अपने हाथों से पणों को चञ्चल घोड़ों, गौ आदि के साथ प्रदान करने का ढोंग किया।",
+   "source": {
+    "name": "Hindi varnamala example sentence published by Maths Magic KC Sir",
+    "url": "https://mathsmagickcsir369.com/2024/05/18/%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80-%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%A3%E0%A4%AE%E0%A4%BE%E0%A4%B2%E0%A4%BE-%E0%A4%95%E0%A5%87-%E0%A4%B8%E0%A4%AD%E0%A5%80-%E0%A4%85%E0%A4%95%E0%A5%8D/"
+   },
+   "verification": {
+    "status": "verified",
+    "kind": "constructed",
+    "method": "Automated character-coverage test",
+    "checked": "2026-12-13",
+    "coverage": 100
+   },
+   "notes": "A constructed varnamala sentence. The source claims full vowel and consonant coverage; this project only verifies coverage against its own documented Devanagari inventory. Matras count for their independent vowels."
+  }
+ ]
+}
