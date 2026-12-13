@@ -5,7 +5,7 @@
   "source": "User-provided ASD-STE100 Issue 9 PDF",
   "scope": "The source lists 875 approved word forms. The dataset contains 801 unique headword entries; the difference is inflected verb and adjective forms, not 74 missing headwords. 360 headwords have draft translations in all five languages. 441 headwords are pending.",
   "uniqueHeadwordCount": 801,
-  "translatedHeadwords": 620,
+  "translatedHeadwords": 680,
   "languages": [
     "zh-CN",
     "hi",
@@ -21662,27 +21662,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "形状",
+          "roman": "xíng zhuàng"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "आकार",
+          "roman": "ākār"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "forma",
+          "roman": "forma"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "شكل",
+          "roman": "shakl"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "צורה",
+          "roman": "tzura"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SHARP",
@@ -21696,27 +21696,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "锋利的",
+          "roman": "fēng lì de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "तेज़",
+          "roman": "tez"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "afilado",
+          "roman": "afilado"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "حاد",
+          "roman": "ḥādd"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "חד",
+          "roman": "ḥad"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SHEET",
@@ -21730,27 +21730,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "薄板 / 一张",
+          "roman": "báo bǎn / yī zhāng"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "चादर / पत्ती",
+          "roman": "cādar / pattī"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "lámina / hoja",
+          "roman": "lámina / hoja"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "صفيحة / ورقة",
+          "roman": "ṣafīḥa / waraqa"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "יריעה / דף",
+          "roman": "yeriʿa / daf"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SHINY",
@@ -21764,27 +21764,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "有光泽的",
+          "roman": "yǒu guāng zé de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "चमकदार",
+          "roman": "camakdār"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "brillante",
+          "roman": "brillante"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "لامع",
+          "roman": "lāmiʿ"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "מבריק",
+          "roman": "mavriq"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SHOCK",
@@ -21798,27 +21798,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "冲击 / 电击",
+          "roman": "chōng jī / diàn jī"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "झटका / आघात",
+          "roman": "jhaṭkā / āghāt"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "choque",
+          "roman": "choque"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "صدمة",
+          "roman": "ṣadma"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "הלם",
+          "roman": "helem"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SHORT",
@@ -21832,27 +21832,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "短的",
+          "roman": "duǎn de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "छोटा",
+          "roman": "choṭā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "corto",
+          "roman": "corto"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "قصير",
+          "roman": "qaṣīr"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "קצר",
+          "roman": "qatzar"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SHOW",
@@ -21866,27 +21866,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "显示",
+          "roman": "xiǎn shì"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "दिखाना",
+          "roman": "dikhānā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "mostrar",
+          "roman": "mostrar"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يعرض",
+          "roman": "yaʿriḍ"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "להראות",
+          "roman": "leharʾot"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SIDE",
@@ -21900,27 +21900,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "侧面 / 一侧",
+          "roman": "cè miàn / yī cè"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "किनारा / दिशा",
+          "roman": "kinārā / dishā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "lado",
+          "roman": "lado"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "جانب",
+          "roman": "jānib"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "צד",
+          "roman": "tzad"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SIGN",
@@ -21934,27 +21934,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "迹象 / 标志",
+          "roman": "jì xiàng / biāo zhì"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "संकेत",
+          "roman": "saṅket"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "indicio / señal",
+          "roman": "indicio / señal"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "علامة",
+          "roman": "ʿalāma"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "סימן",
+          "roman": "siman"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SIMULATE",
@@ -21968,27 +21968,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "模拟",
+          "roman": "mó nǐ"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "अनुकरण करना",
+          "roman": "anukaraṇ karnā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "simular",
+          "roman": "simular"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يحاكي",
+          "roman": "yuḥākī"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לדמות",
+          "roman": "ledamot"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SINCE",
@@ -22002,27 +22002,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "自从",
+          "roman": "zì cóng"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "से / जब से",
+          "roman": "se / jab se"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "desde",
+          "roman": "desde"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "منذ",
+          "roman": "mundh"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "מאז",
+          "roman": "meʾaz"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SLOPE",
@@ -22036,27 +22036,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "斜面 / 坡度",
+          "roman": "xié miàn / pō dù"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "ढाल",
+          "roman": "ḍhāl"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "pendiente",
+          "roman": "pendiente"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "منحدر",
+          "roman": "munḥadar"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "שיפוע",
+          "roman": "shipuʿa"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SLOT",
@@ -22070,27 +22070,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "槽 / 狭缝",
+          "roman": "cáo / xiá fèng"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "खाँचा",
+          "roman": "khānchā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "ranura",
+          "roman": "ranura"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "فتحة / شق",
+          "roman": "fatḥa / shaqq"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "חריץ",
+          "roman": "ḥaritz"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SLOW",
@@ -22104,27 +22104,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "慢的",
+          "roman": "màn de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "धीमा",
+          "roman": "dhīmā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "lento",
+          "roman": "lento"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "بطيء",
+          "roman": "baṭīʾ"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "איטי",
+          "roman": "iti"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SLOWLY",
@@ -22138,27 +22138,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "慢慢地",
+          "roman": "màn màn de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "धीरे-धीरे",
+          "roman": "dhīre-dhīre"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "lentamente",
+          "roman": "lentamente"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "ببطء",
+          "roman": "bibuṭʾ"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לאט",
+          "roman": "leʾaṭ"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SMALL",
@@ -22172,27 +22172,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "小的",
+          "roman": "xiǎo de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "छोटा",
+          "roman": "choṭā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "pequeño",
+          "roman": "pequeño"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "صغير",
+          "roman": "ṣaghīr"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "קטן",
+          "roman": "qatan"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SMELL",
@@ -22206,27 +22206,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "闻",
+          "roman": "wén"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "सूंघना",
+          "roman": "sūṅghnā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "oler",
+          "roman": "oler"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يشم",
+          "roman": "yashumm"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "להריח",
+          "roman": "lehariʾaḥ"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SMOKE",
@@ -22244,27 +22244,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "烟 / 吸烟",
+          "roman": "yān / xī yān"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "धुआँ",
+          "roman": "dhuā̃"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "humo",
+          "roman": "humo"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "دخان",
+          "roman": "dukhān"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "עשן",
+          "roman": "ʿashan"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SMOOTH",
@@ -22278,27 +22278,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "光滑的 / 平稳的",
+          "roman": "guāng huá de / píng wěn de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "चिकना",
+          "roman": "ciknā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "liso / uniforme",
+          "roman": "liso / uniforme"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "أملس / منتظم",
+          "roman": "amlas / muntaẓim"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "חלק",
+          "roman": "ḥalaq"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SMOOTHLY",
@@ -22312,27 +22312,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "平稳地 / 顺利地",
+          "roman": "píng wěn de / shùn lì de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "सुचारु रूप से",
+          "roman": "sucāru rūp se"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "suavemente",
+          "roman": "suavemente"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "بسلاسة",
+          "roman": "bisalāsa"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "בצורה חלקה",
+          "roman": "bitzura ḥalaqa"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SOAK",
@@ -22346,27 +22346,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "浸泡",
+          "roman": "jìn pào"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "भिगोना",
+          "roman": "bhigonā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "remojar",
+          "roman": "remojar"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "ينقع",
+          "roman": "yanqaʿ"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "להשרות",
+          "roman": "lehashrot"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SOFT",
@@ -22380,27 +22380,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "柔软的",
+          "roman": "róu ruǎn de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "मुलायम",
+          "roman": "mulāyam"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "blando / suave",
+          "roman": "blando / suave"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "ناعم / طري",
+          "roman": "nāʿim / ṭarī"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "רך",
+          "roman": "rakh"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SOLID",
@@ -22418,27 +22418,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "固体的 / 固体",
+          "roman": "gù tǐ de / gù tǐ"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "ठोस",
+          "roman": "ṭhos"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "sólido",
+          "roman": "sólido"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "صلب",
+          "roman": "ṣalb"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "מוצק",
+          "roman": "mutzak"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SOLUTION",
@@ -22452,27 +22452,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "溶液 / 解决办法",
+          "roman": "róng yè / jiě jué bàn fǎ"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "घोल / समाधान",
+          "roman": "ghol / samādhān"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "solución",
+          "roman": "solución"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "محلول / حل",
+          "roman": "maḥlūl / ḥall"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "תמיסה / פתרון",
+          "roman": "tmisah / pitron"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SOME",
@@ -22490,27 +22490,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "一些",
+          "roman": "yī xiē"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "कुछ",
+          "roman": "kuch"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "algo de / algunos",
+          "roman": "algo de / algunos"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "بعض",
+          "roman": "baʿḍ"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "כמה",
+          "roman": "kama"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SOMETHING",
@@ -22524,27 +22524,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "某物 / 某事",
+          "roman": "mǒu wù / mǒu shì"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "कुछ",
+          "roman": "kuch"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "algo",
+          "roman": "algo"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "شيء ما",
+          "roman": "shayʾ mā"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "משהו",
+          "roman": "mashehu"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SOUND",
@@ -22558,27 +22558,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "声音",
+          "roman": "shēng yīn"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "ध्वनि / आवाज़",
+          "roman": "dhvani / āvāz"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "sonido",
+          "roman": "sonido"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "صوت",
+          "roman": "ṣawt"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "צליל",
+          "roman": "tzlil"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SOURCE",
@@ -22592,27 +22592,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "来源 / 电源",
+          "roman": "lái yuán / diàn yuán"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "स्रोत",
+          "roman": "srot"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "fuente",
+          "roman": "fuente"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "مصدر",
+          "roman": "maṣdar"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "מקור",
+          "roman": "maqor"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SPACE",
@@ -22626,27 +22626,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "空间",
+          "roman": "kōng jiān"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "स्थान / अंतरिक्ष",
+          "roman": "sthān / antarikṣ"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "espacio",
+          "roman": "espacio"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "مسافة / فضاء",
+          "roman": "masāfa / faḍāʾ"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "מרחב",
+          "roman": "merḥav"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SPARK",
@@ -22660,27 +22660,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "火花",
+          "roman": "huǒ huā"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "चिंगारी",
+          "roman": "ciṅgārī"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "chispa",
+          "roman": "chispa"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "شرارة",
+          "roman": "sharāra"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "ניצוץ",
+          "roman": "nitzotz"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SPEAK",
@@ -22694,27 +22694,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "说",
+          "roman": "shuō"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "बोलना",
+          "roman": "bolnā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "hablar",
+          "roman": "hablar"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يتكلم",
+          "roman": "yatakallam"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לדבר",
+          "roman": "ledaber"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SPECIAL",
@@ -22728,27 +22728,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "特殊的",
+          "roman": "tè shū de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "विशेष",
+          "roman": "viśeṣ"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "especial",
+          "roman": "especial"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "خاص",
+          "roman": "khāṣṣ"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "מיוחד",
+          "roman": "meyuḥad"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SPECIALLY",
@@ -22762,27 +22762,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "特别地",
+          "roman": "tè bié de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "विशेष रूप से",
+          "roman": "viśeṣ rūp se"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "especialmente",
+          "roman": "especialmente"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "بشكل خاص",
+          "roman": "bishakl khāṣṣ"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "במיוחד",
+          "roman": "bimyuḥad"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SPECIFIED",
@@ -22796,27 +22796,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "规定的 / 指定的",
+          "roman": "guī dìng de / zhǐ dìng de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "निर्दिष्ट",
+          "roman": "nirdiṣṭ"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "especificado",
+          "roman": "especificado"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "محدد",
+          "roman": "muḥaddad"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "מוגדר",
+          "roman": "mugdar"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SPEED",
@@ -22830,27 +22830,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "速度",
+          "roman": "sù dù"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "गति",
+          "roman": "gati"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "velocidad",
+          "roman": "velocidad"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "سرعة",
+          "roman": "surʿa"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "מהירות",
+          "roman": "mehirut"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SPHERICAL",
@@ -22864,27 +22864,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "球形的",
+          "roman": "qiú xíng de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "गोलाकार",
+          "roman": "golākār"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "esférico",
+          "roman": "esférico"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "كروي",
+          "roman": "kurawī"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "כדורי",
+          "roman": "kaduri"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SPILL",
@@ -22898,27 +22898,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "溢出",
+          "roman": "yì chū"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "छलकना",
+          "roman": "chhalaknā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "derramar",
+          "roman": "derramar"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "ينسكب / يسكب",
+          "roman": "yansakib / yaskub"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לשפוך",
+          "roman": "lishpoḥ"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SPRAY",
@@ -22936,27 +22936,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "喷雾 / 喷",
+          "roman": "pēn wù / pēn"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "छिड़काव",
+          "roman": "chiṛkāv"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "rocío / pulverizar",
+          "roman": "rocío / pulverizar"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "رذاذ / يرش",
+          "roman": "radhādh / yarushsh"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "תרסיס / לרסס",
+          "roman": "tarsis / lerasés"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "STABLE",
@@ -22970,27 +22970,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "稳定的",
+          "roman": "wěn dìng de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "स्थिर",
+          "roman": "sthir"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "estable",
+          "roman": "estable"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "مستقر",
+          "roman": "mustaqirr"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "יציב",
+          "roman": "yatziv"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "STANDARD",
@@ -23004,27 +23004,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "标准的",
+          "roman": "biāo zhǔn de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "मानक",
+          "roman": "mānak"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "estándar",
+          "roman": "estándar"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "قياسي",
+          "roman": "qiyāsī"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "תקני",
+          "roman": "tiqni"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "START",
@@ -23042,27 +23042,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "开始 / 启动",
+          "roman": "kāi shǐ / qǐ dòng"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "शुरू करना",
+          "roman": "shurū karnā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "inicio / comenzar",
+          "roman": "inicio / comenzar"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "بداية / يبدأ",
+          "roman": "bidāya / yabdaʾ"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "התחלה / להתחיל",
+          "roman": "hatḥala / lehatḥil"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "STAY",
@@ -23076,27 +23076,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "停留 / 保持",
+          "roman": "tíng liú / bǎo chí"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "रहना",
+          "roman": "rahnā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "quedarse / permanecer",
+          "roman": "quedarse / permanecer"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يبقى",
+          "roman": "yabqā"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "להישאר",
+          "roman": "lehishaʾer"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "STEP",
@@ -23110,27 +23110,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "步骤",
+          "roman": "bù zhòu"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "चरण",
+          "roman": "caraṇ"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "paso",
+          "roman": "paso"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "خطوة",
+          "roman": "khaṭwa"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "שלב",
+          "roman": "shlav"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "STOP",
@@ -23144,27 +23144,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "停止",
+          "roman": "tíng zhǐ"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "रोकना",
+          "roman": "roknā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "detener",
+          "roman": "detener"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يتوقف",
+          "roman": "yatawaqqaf"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לעצור",
+          "roman": "laʿatzor"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "STOW",
@@ -23178,27 +23178,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "收纳 / 放置",
+          "roman": "shōu nà / fàng zhì"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "रखना",
+          "roman": "rakhnā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "guardar / estibar",
+          "roman": "guardar / estibar"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يخزن",
+          "roman": "yakhzin"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לאחסן",
+          "roman": "leʾakhsen"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "STRAIGHT",
@@ -23212,27 +23212,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "直的",
+          "roman": "zhí de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "सीधा",
+          "roman": "sīdhā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "recto",
+          "roman": "recto"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "مستقيم",
+          "roman": "mustaqīm"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "ישר",
+          "roman": "yashar"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "STRIP",
@@ -23246,27 +23246,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "条 / 带",
+          "roman": "tiáo / dài"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "पट्टी",
+          "roman": "paṭṭī"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "tira",
+          "roman": "tira"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "شريط",
+          "roman": "sharīṭ"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "רצועה",
+          "roman": "retzuʿa"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "STRIPE",
@@ -23280,27 +23280,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "条纹",
+          "roman": "tiáo wén"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "धारी",
+          "roman": "dhārī"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "franja",
+          "roman": "franja"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "خط",
+          "roman": "khaṭṭ"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "פס",
+          "roman": "pas"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "STRONG",
@@ -23314,27 +23314,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "强的 / 浓的",
+          "roman": "qiáng de / nóng de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "मज़बूत",
+          "roman": "mazbūt"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "fuerte",
+          "roman": "fuerte"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "قوي",
+          "roman": "qawī"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "חזק",
+          "roman": "ḥazaq"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "STRUCTURAL",
@@ -23348,27 +23348,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "结构的",
+          "roman": "jié gòu de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "संरचनात्मक",
+          "roman": "saṃracanātmak"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "estructural",
+          "roman": "estructural"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "هيكلي",
+          "roman": "haykalī"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "מבני",
+          "roman": "mivni"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "STRUCTURALLY",
@@ -23382,27 +23382,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "结构上",
+          "roman": "jié gòu shàng"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "संरचनात्मक रूप से",
+          "roman": "saṃracanātmak rūp se"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "estructuralmente",
+          "roman": "estructuralmente"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "بشكل هيكلي",
+          "roman": "bishakl haykalī"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "מבחינה מבנית",
+          "roman": "mibiḥina mivnit"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "STRUCTURE",
@@ -23416,27 +23416,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "结构 / 构造",
+          "roman": "jié gòu / gòu zào"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "संरचना",
+          "roman": "saṃracanā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "estructura",
+          "roman": "estructura"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "بنية / هيكل",
+          "roman": "bunya / haykal"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "מבנה",
+          "roman": "mivne"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SUBASSEMBLY",
@@ -23450,27 +23450,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "子组件",
+          "roman": "zǐ zǔ jiàn"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "उप-संयोजन",
+          "roman": "up-sañyojan"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "subconjunto",
+          "roman": "subconjunto"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "تجميعة فرعية",
+          "roman": "tajmīʿa farʿiyya"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "תת-מכלול",
+          "roman": "tat-mikhlol"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SUBSEQUENT",
@@ -23484,27 +23484,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "随后的",
+          "roman": "suí hòu de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "बाद का",
+          "roman": "bād kā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "posterior",
+          "roman": "posterior"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "لاحق",
+          "roman": "lāḥiq"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "עוקב",
+          "roman": "ʿoqev"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SUBSEQUENTLY",
@@ -23518,27 +23518,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "随后",
+          "roman": "suí hòu"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "बाद में",
+          "roman": "bād mein"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "posteriormente",
+          "roman": "posteriormente"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "لاحقًا",
+          "roman": "lāḥiqan"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לאחר מכן",
+          "roman": "leʾaḥar mikhen"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SUBTRACT",
@@ -23552,27 +23552,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "减去",
+          "roman": "jiǎn qù"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "घटाना",
+          "roman": "ghaṭānā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "restar",
+          "roman": "restar"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يطرح",
+          "roman": "yaṭraḥ"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לחסר",
+          "roman": "laḥser"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SUCH",
@@ -23586,27 +23586,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "这样的 / 例如",
+          "roman": "zhè yàng de / lì rú"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "ऐसा",
+          "roman": "aisā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "tal / como",
+          "roman": "tal / como"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "مثل",
+          "roman": "mithl"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "כזה",
+          "roman": "kaze"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SUDDEN",
@@ -23620,27 +23620,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "突然的",
+          "roman": "tū rán de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "अचानक",
+          "roman": "acānak"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "repentino",
+          "roman": "repentino"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "مفاجئ",
+          "roman": "mufājiʾ"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "פתאומי",
+          "roman": "pitʾomi"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SUDDENLY",
@@ -23654,27 +23654,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "突然",
+          "roman": "tū rán"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "अचानक",
+          "roman": "acānak"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "repentinamente",
+          "roman": "repentinamente"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "فجأة",
+          "roman": "fajʾatan"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לפתע",
+          "roman": "lefetaʿ"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SUFFICIENT",
@@ -23688,27 +23688,27 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "足够的",
+          "roman": "zú gòu de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "पर्याप्त",
+          "roman": "paryāpt"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "suficiente",
+          "roman": "suficiente"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "كافٍ",
+          "roman": "kāfin"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "מספיק",
+          "roman": "maspiq"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "SUFFICIENTLY",
