@@ -219,12 +219,15 @@ finally{busy(false);$("#empty-state").hidden=true;}
 }
 function renderSaved(){
 $("#saved-count").textContent=saved.length+(saved.length===1?" WORD":" WORDS");
+$("#clear-saved").hidden=!saved.length;
 $("#saved-list").innerHTML=saved.length?saved.map(x=>'<div class="saved-item"><button class="saved-word" data-open="'+esc(x.word)+'">'+esc(x.word)+'</button><button class="remove" data-remove="'+esc(x.word)+'" aria-label="Remove '+esc(x.word)+'">×</button></div>').join(""):'<p class="muted">Words you save will appear here on this device.</p>';
 }
 $("#lookup-form").addEventListener("submit",e=>{e.preventDefault();lookup($("#word-input").value)});
 $("#previous-word").addEventListener("click",()=>{const i=dictionaryEntries.findIndex(entry=>entry.word.toLowerCase()===current?.word.toLowerCase());if(i>0)lookup(dictionaryEntries[i-1].word,true)});
 $("#next-word").addEventListener("click",()=>{const i=dictionaryEntries.findIndex(entry=>entry.word.toLowerCase()===current?.word.toLowerCase());if(i>=0&&i<dictionaryEntries.length-1)lookup(dictionaryEntries[i+1].word,true)});
 $("#save-word").addEventListener("click",()=>{if(!current)return;const found=saved.some(x=>x.word.toLowerCase()===current.word.toLowerCase());saved=found?saved.filter(x=>x.word.toLowerCase()!==current.word.toLowerCase()):[{word:current.word,savedAt:new Date().toISOString()},...saved];saveSaved();$("#save-word").setAttribute("aria-pressed",String(!found));$("#save-word").textContent=found?"☆ Save word":"★ Saved"});
+$("#clear-saved").addEventListener("click",()=>{if(!saved.length)return;if(!confirm("Remove all saved words?"))return;saved=[];saveSaved();if(current){$("#save-word").setAttribute("aria-pressed","false");$("#save-word").textContent="☆ Save word"}});
+document.addEventListener("keydown",e=>{if(e.key!=="/"||e.ctrlKey||e.metaKey||e.altKey)return;const tag=document.activeElement?.tagName;if(tag==="INPUT"||tag==="SELECT"||tag==="TEXTAREA")return;e.preventDefault();$("#word-input").focus();$("#word-input").select()});
 document.addEventListener("click",e=>{
 const suggestion=e.target.closest("[data-word]");if(suggestion){$("#word-input").value=suggestion.dataset.word;lookup(suggestion.dataset.word)}
 const listen=e.target.closest("[data-listen]");if(listen){const lang=LANGS.find(x=>x.code===listen.dataset.listen);if(lang)speak(listen.dataset.text,lang)}
