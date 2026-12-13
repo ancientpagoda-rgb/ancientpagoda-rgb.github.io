@@ -18,7 +18,7 @@ async function loadDictionary(){
     const controller=new AbortController();
     const timeout=setTimeout(()=>controller.abort(),20000);
     try{
-      const url=new URL("data/ste-dictionary.json?v=20261212b",document.baseURI);
+      const url=new URL("data/ste-dictionary.json?v=20261212c",document.baseURI);
       const response=await fetch(url,{cache:"no-store",signal:controller.signal});
       if(!response.ok)throw Error("Dictionary request failed (HTTP "+response.status+") at "+url.pathname+".");
       const contentType=response.headers.get("content-type")||"";
