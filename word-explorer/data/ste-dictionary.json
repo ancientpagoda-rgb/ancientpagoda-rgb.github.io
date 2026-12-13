@@ -3,10 +3,10 @@
   "issue": 9,
   "date": "2025-01-15",
   "source": "User-provided ASD-STE100 Issue 9 PDF",
-  "scope": "All 875 approved dictionary records are imported and grouped under 801 unique headwords. 15 headwords have draft translations. Other translations are pending.",
+  "scope": "All 875 approved dictionary records are imported and grouped under 801 unique headwords. 350 headwords have draft translations in all five languages. 451 headwords are pending.",
   "approvedEntryCount": 875,
   "uniqueHeadwordCount": 801,
-  "translatedHeadwords": 340,
+  "translatedHeadwords": 350,
   "languages": [
     "zh-CN",
     "hi",
@@ -12040,27 +12040,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "增加",
+          "roman": "zēngjiā"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "बढ़ाना; बढ़ना",
+          "roman": "baṛhānā; baṛhnā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "aumentar",
+          "roman": "aumentar"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يَزِيد؛ يُزِيد",
+          "roman": "yazīd; yuzīd"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לְהַגְדִּיל; לִגְדֹּל",
+          "roman": "lehagdil; ligdol",
+          "speech": "לְהַגְדִּיל; לִגְדֹּל"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "INCREMENT",
@@ -12074,27 +12075,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "增量；递增步长",
+          "roman": "zēngliàng; dìzēng bùcháng"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "वृद्धि; वृद्धि-चरण",
+          "roman": "vṛddhi; vṛddhi-caraṇ"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "incremento; paso de incremento",
+          "roman": "incremento; paso de incremento"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "زِيَادَة؛ خُطْوَة زِيَادَة",
+          "roman": "ziyāda; khuṭwat ziyāda"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "תּוֹסֶפֶת; צַעַד הַגְדָּלָה",
+          "roman": "tosefet; tsa'ad hagdala",
+          "speech": "תּוֹסֶפֶת; צַעַד הַגְדָּלָה"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "INDEPENDENTLY",
@@ -12108,27 +12110,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "独立地",
+          "roman": "dúlì de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "स्वतंत्र रूप से",
+          "roman": "svatantra rūp se"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "de forma independiente",
+          "roman": "de forma independiente"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "بِشَكْلٍ مُسْتَقِلّ",
+          "roman": "bi-shaklin mustaqill"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "בְּאֹפֶן עַצְמָאִי",
+          "roman": "be'ofen atzma'i",
+          "speech": "בְּאֹפֶן עַצְמָאִי"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "INDICATION",
@@ -12142,27 +12145,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "指示；迹象",
+          "roman": "zhǐshì; jìxiàng"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "संकेत",
+          "roman": "saṅket"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "indicación",
+          "roman": "indicación"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "إِشَارَة؛ دَلَالَة",
+          "roman": "ishāra; dalāla"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "סִימָן; הַצְבָּעָה",
+          "roman": "siman; hatsba'a",
+          "speech": "סִימָן; הַצְבָּעָה"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "INFLATE",
@@ -12176,27 +12180,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "充气；膨胀",
+          "roman": "chōngqì; péngzhàng"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "फुलाना; फूलना",
+          "roman": "phulānā; phūlnā"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "inflar; hincharse",
+          "roman": "inflar; hincharse"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "يَنْفُخ؛ يَنْتَفِخ",
+          "roman": "yanfukh; yantafikh"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "לְנַפֵּחַ; לְהִתְנַפֵּחַ",
+          "roman": "lenapeakh; lehitnapeakh",
+          "speech": "לְנַפֵּחַ; לְהִתְנַפֵּחַ"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "INFORMATION",
@@ -12210,27 +12215,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "信息",
+          "roman": "xìnxī"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "जानकारी",
+          "roman": "jānkārī"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "información",
+          "roman": "información"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "مَعْلُومَات",
+          "roman": "maʿlūmāt"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "מֵידָע",
+          "roman": "meida",
+          "speech": "מֵידָע"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "INITIAL",
@@ -12244,27 +12250,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "初始的",
+          "roman": "chūshǐ de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "प्रारंभिक",
+          "roman": "prārambhik"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "inicial",
+          "roman": "inicial"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "أَوَّلِيّ",
+          "roman": "awwaliyy"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "הַתְחַלְתִּי",
+          "roman": "hatḥalti",
+          "speech": "הַתְחַלְתִּי"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "INITIALLY",
@@ -12278,27 +12285,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "起初",
+          "roman": "qǐchū"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "शुरुआत में",
+          "roman": "śurūāt meṃ"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "inicialmente",
+          "roman": "inicialmente"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "فِي الْبِدَايَة",
+          "roman": "fī al-bidāya"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "בַּתְּחִלָּה",
+          "roman": "batḥila",
+          "speech": "בַּתְּחִלָּה"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "INJURY",
@@ -12312,27 +12320,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "人身伤害",
+          "roman": "rénshēn shānghài"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "चोट",
+          "roman": "choṭ"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "lesión",
+          "roman": "lesión"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "إِصَابَة",
+          "roman": "iṣāba"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "פְּגִיעָה",
+          "roman": "pegi'a",
+          "speech": "פְּגִיעָה"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "INNER",
@@ -12346,27 +12355,28 @@
       ],
       "translations": {
         "zh-CN": {
-          "text": "",
-          "roman": ""
+          "text": "内部的；靠近中心的",
+          "roman": "nèibù de; kàojìn zhōngxīn de"
         },
         "hi": {
-          "text": "",
-          "roman": ""
+          "text": "भीतरी; केंद्र के निकट",
+          "roman": "bhītarī; kendra ke nikaṭ"
         },
         "es": {
-          "text": "",
-          "roman": ""
+          "text": "interior; más cercano al centro",
+          "roman": "interior; más cercano al centro"
         },
         "ar": {
-          "text": "",
-          "roman": ""
+          "text": "دَاخِلِيّ؛ أَقْرَب إِلَى الْمَرْكَز",
+          "roman": "dākhilī; aqrab ilā al-markaz"
         },
         "he": {
-          "text": "",
-          "roman": ""
+          "text": "פְּנִימִי; קָרוֹב יוֹתֵר לַמֶּרְכָּז",
+          "roman": "pnimi; qarov yoter la-merkaz",
+          "speech": "פְּנִימִי; קָרוֹב יוֹתֵר לַמֶּרְכָּז"
         }
       },
-      "translationStatus": "pending"
+      "translationStatus": "model-generated-unreviewed"
     },
     {
       "word": "INPUT",
