@@ -12,7 +12,7 @@ The dictionary is being rebuilt around ASD-STE100 Issue 9 (2025-01-15).
 - The English definition shown is the approved meaning from the standard.
 - Chinese (Mandarin, Simplified), Hindi, Spanish, Arabic and Hebrew translations are generated against that meaning, not against an unrestricted English headword.
 - No generic translation API is used as a fallback.
-- The local JSON corpus is being populated and checked in batches. The current dataset is an initial 15-entry batch, not the complete 875-word list.
+- The local JSON corpus is populated and checked in batches: 801 unique headwords (875 approved forms), of which 360 have draft translations and 441 are still pending.
 - Translation status is model-generated and not independently certified. Review is still required.
 
 ## Features
@@ -20,7 +20,9 @@ The dictionary is being rebuilt around ASD-STE100 Issue 9 (2025-01-15).
 - Local controlled-vocabulary lookup
 - Native-script display and right-to-left layout for Arabic and Hebrew
 - Browser speech playback through the Web Speech API
+- IPA and romanization pulled from Wiktionary when the entry has a matching language section
 - English etymology lookup through Wiktionary, separate from the STE definition
+- Shareable word links (`?word=...`) and a translation-coverage filter in the browse view
 - Saved vocabulary stored locally in the browser
 - Responsive desktop and mobile layout
 
@@ -30,7 +32,7 @@ The dictionary is being rebuilt around ASD-STE100 Issue 9 (2025-01-15).
 - Etymology: Wiktionary (https://www.wiktionary.org/)
 - Audio: browser-native speech synthesis; available voices depend on the user's browser and operating system
 
-The current translation batch is not independently certified. IPA and detailed pronunciation data have not yet been added to the local STE entries. Saved words are stored in local browser storage and are not synchronized between devices.
+The current translation batch is not independently certified. IPA and romanization are fetched from Wiktionary at lookup time when available; they are not stored in the local STE entries. Saved words are stored in local browser storage and are not synchronized between devices.
 
 ## Local development
 
