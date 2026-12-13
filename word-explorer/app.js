@@ -27,7 +27,7 @@ async function loadDictionary(){
       try{data=JSON.parse(body)}catch{throw Error("The dictionary URL returned non-JSON content ("+(contentType||"unknown content type")+"). Check that data/ste-dictionary.json is deployed beside index.html.");}
       if(!Array.isArray(data.entries)||!data.entries.length)throw Error("The dictionary file has no word entries.");
       const el=$("#dictionary-status");
-      if(el)el.textContent=data.uniqueHeadwordCount+" headwords · "+data.approvedEntryCount+" approved records · "+data.translatedHeadwords+" draft translations";
+      if(el)el.textContent=data.uniqueHeadwordCount+" headwords · "+data.approvedFormCount+" approved forms · "+data.translatedHeadwords+" draft translations";
       return data;
     }catch(error){
       const message=error.name==="AbortError"?"The dictionary request timed out after 20 seconds.":"Dictionary load failed: "+(error.message||"unknown error");
