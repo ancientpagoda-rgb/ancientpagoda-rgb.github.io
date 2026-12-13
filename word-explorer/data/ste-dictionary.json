@@ -11997,11 +11997,11 @@
     {
       "word": "INCORRECTLY",
       "pos": "adv",
-      "definition": "adv: In an incorrect manner GE: 282 / 434>",
+      "definition": "adv: In an incorrect manner",
       "senses": [
         {
           "pos": "adv",
-          "definition": "In an incorrect manner GE: 282 / 434>"
+          "definition": "In an incorrect manner"
         }
       ],
       "translations": {
@@ -12381,11 +12381,11 @@
     {
       "word": "INPUT",
       "pos": "n",
-      "definition": "n: The data, power, or energy put into equipment or a system GE: 285 / 434>",
+      "definition": "n: The data, power, or energy put into equipment or a system",
       "senses": [
         {
           "pos": "n",
-          "definition": "The data, power, or energy put into equipment or a system GE: 285 / 434>"
+          "definition": "The data, power, or energy put into equipment or a system"
         }
       ],
       "translations": {
@@ -12483,11 +12483,11 @@
     {
       "word": "INSTALLATION",
       "pos": "n",
-      "definition": "n: The procedure which stalls an item",
+      "definition": "n: The procedure which installs an item",
       "senses": [
         {
           "pos": "n",
-          "definition": "The procedure which stalls an item"
+          "definition": "The procedure which installs an item"
         }
       ],
       "translations": {
@@ -12653,11 +12653,11 @@
     {
       "word": "INTERCHANGE",
       "pos": "v",
-      "definition": "v: To put or use each of o things in the place of No. ther without change GE: 287 / 434>",
+      "definition": "v: To put or use each of two things in the place of the other without change",
       "senses": [
         {
           "pos": "v",
-          "definition": "To put or use each of o things in the place of No. ther without change GE: 287 / 434>"
+          "definition": "To put or use each of two things in the place of the other without change"
         }
       ],
       "translations": {
